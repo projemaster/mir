@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a192f">
+  <title>Sanayi Dağıtım Hatlarında Gerilim Düşümü ve İletken Kesit Analizi</title>
+  <meta name="description" content="Uzun kablo hatlarında yüzde gerilim düşümü sınırları ve iletken kesit optimizasyonu.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/gerilim-dusumu-iletken-kesit-analizleri.html">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:title" content="Sanayi Dağıtım Hatlarında Gerilim Düşümü ve İletken Kesit Analizi">
+  <meta property="og:description" content="Uzun kablo hatlarında yüzde gerilim düşümü sınırları ve iletken kesit optimizasyonu.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/gerilim-dusumu-iletken-kesit-analizleri.html">
+  <meta property="og:image" content="https://www.mirelektrikproje.com.tr/images/og-cover.jpg">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Mir Elektrik Proje Ofisi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sanayi Dağıtım Hatlarında Gerilim Düşümü ve İletken Kesit Analizi">
+  <meta name="twitter:description" content="Uzun kablo hatlarında yüzde gerilim düşümü sınırları ve iletken kesit optimizasyonu.">
+  <meta name="twitter:image" content="https://www.mirelektrikproje.com.tr/images/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23d97706' font-family='Arial,sans-serif' font-weight='bold' font-size='26'%3EM%C4%B0R%3C/text%3E%3C/svg%3E">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Sanayi Dağıtım Hatlarında Gerilim Düşümü ve İletken Kesit Analizi",
+  "description": "Uzun kablo hatlarında yüzde gerilim düşümü sınırları ve iletken kesit optimizasyonu.",
+  "image": "https://www.mirelektrikproje.com.tr/images/og-cover.jpg",
+  "datePublished": "2026-01-15",
+  "dateModified": "2026-12-09",
+  "author": {
+    "@type": "Organization",
+    "name": "Mir Elektrik Proje Ofisi"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mir Elektrik Proje Ofisi"
+  },
+  "mainEntityOfPage": "https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/gerilim-dusumu-iletken-kesit-analizleri.html"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Ana Sayfa",
+      "item": "https://www.mirelektrikproje.com.tr/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Teknik Blog",
+      "item": "https://www.mirelektrikproje.com.tr/blog/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Sanayi Dağıtım Hatlarında Gerilim Düşümü ve İletken Kesit Analizi",
+      "item": "https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/gerilim-dusumu-iletken-kesit-analizleri.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a href="#ana-icerik" class="skip-link">İçeriğe Atla</a>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a href="/index.html" class="brand-logo" aria-label="Mir Elektrik Proje Ofisi Ana Sayfa">
+      <span class="logo-badge">MİR</span>
+      <div class="brand-text">
+        <span class="brand-name">MİR ELEKTRİK</span>
+        <span class="brand-tagline">Proje Ofisi &bull; UEDAŞ Yetkili</span>
+      </div>
+    </a>
+
+    <button class="menu-toggle" aria-expanded="false" aria-label="Menüyü Aç/Kapat">
+      &#9776; Menü
+    </button>
+
+    <nav class="site-nav" aria-label="Ana Menü">
+      <ul class="nav-list">
+        <li><a href="/index.html" class="nav-link">Ana Sayfa</a></li>
+        
+        <li class="has-dropdown">
+          <a href="/hizmetler/index.html" class="nav-link" aria-haspopup="true">Hizmetler &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="/hizmetler/elektrik/index.html" class="dropdown-item"><strong>Elektrik Projeleri</strong></a>
+            <a href="/hizmetler/topraklama-ve-paratoner-projesi.html" class="dropdown-item">&bull; Topraklama ve Paratoner</a>
+            <a href="/hizmetler/guc-artirimi-trafo-og.html" class="dropdown-item">&bull; Güç Artırımı, Trafo &amp; OG</a>
+            <a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html" class="dropdown-item">&bull; Fabrika Elektrik Tesisat</a>
+            <a href="/hizmetler/kompanzasyon-ve-harmonik-filtre.html" class="dropdown-item">&bull; Kompanzasyon &amp; Harmonik</a>
+            
+            <a href="/hizmetler/yangin-itfaiye/index.html" class="dropdown-item"><strong>Yangın ve İtfaiye</strong></a>
+            <a href="/hizmetler/yangin-algilama-ve-ihbar.html" class="dropdown-item">&bull; Yangın Algılama &amp; İhbar</a>
+            <a href="/hizmetler/itfaiye-onay-proje-dosyasi.html" class="dropdown-item">&bull; İtfaiye Onay Dosyası</a>
+            <a href="/hizmetler/fabrika-yangin-guvenligi-paketi.html" class="dropdown-item">&bull; Yangın Güvenliği Paketi</a>
+
+            <a href="/hizmetler/revizyon-asbuilt/index.html" class="dropdown-item"><strong>Revizyon ve As-Built</strong></a>
+            <a href="/hizmetler/as-built-projelendirme.html" class="dropdown-item">&bull; As-Built Projelendirme</a>
+            <a href="/hizmetler/revizyon-projeleri.html" class="dropdown-item">&bull; Revizyon Projeleri</a>
+            <a href="/hizmetler/makine-yerlesimi-elektrik-besleme.html" class="dropdown-item">&bull; Makine Besleme Altyapısı</a>
+
+            <a href="/hizmetler/koordinasyon/index.html" class="dropdown-item"><strong>Proje Koordinasyonu &amp; Destek</strong></a>
+            <a href="/hizmetler/elektrik-mekanik-proje-koordinasyonu.html" class="dropdown-item">&bull; Elektrik-Mekanik Koordinasyon</a>
+            <a href="/hizmetler/yurt-disi-projeler-elektrik-cizimi.html" class="dropdown-item">&bull; Yurt Dışı Proje Çizimi</a>
+            <a href="/hizmetler/bursa-disi-firmalara-proje-destegi.html" class="dropdown-item">&bull; Bursa Dışı Proje Desteği</a>
+          </div>
+        </li>
+
+        <li><a href="/osb/index.html" class="nav-link">OSB'ler</a></li>
+        <li><a href="/sektorler/index.html" class="nav-link">Sektörler</a></li>
+
+        <li class="has-dropdown">
+          <a href="/blog/index.html" class="nav-link" aria-haspopup="true">Yönetmelik &amp; Blog &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="/yonetmelik/index.html" class="dropdown-item"><strong>Yönetmelik Kütüphanesi</strong></a>
+            <a href="/blog/index.html" class="dropdown-item">Teknik Makaleler</a>
+            <a href="/blog/gerilim-dusumu-hesaplama-araci.html" class="dropdown-item">Gerilim Düşümü Hesaplayıcı</a>
+            <a href="/pid-bedeli-hesaplama.html" class="dropdown-item">PİD Bedeli Hesaplama Aracı</a>
+          </div>
+        </li>
+
+        <li><a href="/iletisim.html" class="nav-link">İletişim</a></li>
+      </ul>
+
+      <a href="/iletisim.html#teklif" class="btn-cta">Teklif Al</a>
+    </nav>
+  </div>
+</header>
+
+
+  <main id="ana-icerik">
+    
+        <section class="page-hero">
+          <div class="container">
+            <div class="badge-tag">📘 HESAPLAMALAR & ARAÇLAR &bull; MİR ELEKTRİK BİLGİ BANKASI</div>
+            <h1>Sanayi Dağıtım Hatlarında Gerilim Düşümü ve İletken Kesit Analizi</h1>
+            <p>Uzun kablo hatlarında yüzde gerilim düşümü sınırları ve iletken kesit optimizasyonu.</p>
+          </div>
+        </section>
+
+        <div class="container" style="margin-top: 2.25rem;">
+          <div class="breadcrumb">
+            <a href="/index.html">Ana Sayfa</a> &raquo;
+            <a href="/blog/index.html">Teknik Blog</a> &raquo;
+            <span>Sanayi Dağıtım Hatlarında Gerilim Düşümü ve İletken Kesit Analizi</span>
+          </div>
+
+          <div class="kisaca-box">
+            <div class="kisaca-title">Kısaca: Bu Rehber Ne Sağlar?</div>
+            <p>
+              Uzun kablo hatlarında yüzde gerilim düşümü sınırları ve iletken kesit optimizasyonu. Bu teknik inceleme, Bursa Organize Sanayi Bölgeleri ve endüstriyel tesis projelerinde yürürlükteki yönetmelikler çerçevesinde doğru teknik kararlar almanız için Mir Elektrik Proje Ofisi tarafından hazırlanmıştır.
+            </p>
+          </div>
+
+          
+    <nav class="toc-box" aria-label="İçindekiler">
+      <div class="toc-title">Bu Teknik Rehberde Neler Var?</div>
+      <ol class="toc-list">
+        <li><a href="#bolum-1">Bölüm 1: Gerilim Düşümü Temel Kavramlar</a></li><li><a href="#bolum-2">Bölüm 2: İletken Kesit Tayini ve Seçim Kriterleri</a></li><li><a href="#bolum-3">Bölüm 3: Kablo Isınma ve Ortam Düzeltme Katsayıları</a></li><li><a href="#bolum-4">Bölüm 4: Özel Uygulamalar (GES, Şantiye, Yol Aydınlatma)</a></li><li><a href="#bolum-5">Bölüm 5: İleri Analiz ve Mukavemet Hesapları</a></li><li><a href="#bolum-6">Bölüm 6: Yönetmelik ve Dağıtım Şirketi Kriterleri</a></li><li><a href="#bolum-7">Bölüm 7: Pratik Tablolar ve Örnek Proje Hesaplamaları</a></li><li><a href="#bolum-8">Bölüm 8: Raporlama ve Dokümantasyon</a></li><li><a href="#bolum-9">Bölüm 9: Sık Yapılan Hatalar ve Çözümleri</a></li><li><a href="#bolum-10">Bölüm 10: İleri Konular (Yüksek Frekans, Transformatör)</a></li>
+      </ol>
+    </nav>
+    
+
+          <article class="article-body">
+            
+
+
+
+    <div class="container">
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div style="background: white; border-radius: 32px; padding: 40px; margin: 40px 0; box-shadow: 0 15px 35px rgba(0,0,0,0.05); border-left: 6px solid #ffb347;">
+            <p style="font-size: 1.15rem; margin-bottom: 20px; color: #0a2a44; font-weight: 500;">⚡ Bir elektrik tesisatında kablo kesiti seçimi, sadece akım taşıma kapasitesine göre yapılmaz. Gerilim düşümü, kısa devre dayanımı, mekanik mukavemet, ekonomik optimizasyon ve ısınma limitleri gibi en az 5 farklı kriter aynı anda sağlanmalıdır.</p>
+            
+            <p style="font-size: 1.05rem; margin-bottom: 15px;"><strong>Gerilim düşümü</strong> hesabı, enerjinin kaynaktan yüke iletimi sırasında oluşan voltaj kaybını ifade eder. TS 4915 ve IEC 60364'e göre aydınlatma devrelerinde %1.5, motor devrelerinde %3, toplam tesisatta %5'i geçmemelidir.</p>
+            
+            <p style="font-size: 1.05rem; margin-bottom: 15px;"><strong>İletken kesit mukavemeti</strong> ise kablonun mekanik dayanımı, kısa devre anında ısınmaya karşı direnci, uzun süreli akım taşıma kapasitesi ve ekonomik optimizasyonu içerir. Özellikle uzun hatlarda (şantiye, güneş enerji santralleri, yol aydınlatması) gerilim düşümü kesiti belirleyen ana faktör haline gelir.</p>
+            
+            <p style="font-size: 1.05rem; margin-bottom: 0;">Bu teknik rehberde, <strong>50 maddede</strong> gerilim düşümü hesaplama yöntemlerini, iletken kesit tayinini, farklı sistemler (DC/AC/tek faz/üç faz) için formülleri, pratik örnekleri, dağıtım şirketi kriterlerini ve profesyonel raporlama tekniklerini bulacaksınız.</p>
+        </div>
+        
+        
+        
+        
+        
+        <h2 id="bolum-1" class="section-title"><i class="fas fa-chart-line" style="margin-right: 10px;"></i> Bölüm 1: Gerilim Düşümü Temel Kavramlar</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Gerilim düşümü nedir, hangi durumlarda oluşur?</h3>
+                <p>Gerilim düşümü, bir iletkenden akım geçtiğinde iletkenin direnci nedeniyle uçlar arasında oluşan voltaj farkıdır. Uzun hatlar, yüksek akımlar, küçük kesitler, düşük güç faktörü gerilim düşümünü artırır. Kaynaktan uzaklaştıkça gerilim azalır, bu durum cihazların verimsiz çalışmasına, motorların tork kaybına, aydınlatmaların loş yanmasına yol açar.</p>
+                <div class="formula">ΔU = I × R × cosφ + I × X × sinφ</div>
+                <span class="badge">Temel Kavram</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Gerilim düşümü için izin verilen maksimum değerler nelerdir?</h3>
+                <p>TS 4915 ve Elektrik İç Tesisleri Yönetmeliği'ne göre: Aydınlatma devrelerinde %1.5, motor ve priz devrelerinde %3, toplam tesisatta (kaynak ile en uzak nokta arası) %5'i geçmemelidir. IEC 60364-5-52 standardı da benzer limitler verir. Dağıtım şirketleri (UEDAŞ, BEDAŞ) genelde %5 sınırını arar.</p>
+                <div class="example">Örnek: 220V bir aydınlatma devresinde maksimum düşüm: 220 × 0.015 = 3.3 V</div>
+                <span class="badge">Limit</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Gerilim düşümü hesabı neden yapılır?</h3>
+                <p>Üç ana nedeni vardır: 1) Cihazların anma geriliminde çalışmasını sağlamak (verimlilik), 2) Kablo kesitini optimize etmek (ekonomi), 3) Yönetmeliklere uygunluğu belgelemek (proje onayı). Aşırı gerilim düşümü motorlarda tork kaybına, ısıtıcılarda ısı düşüşüne, elektronik cihazlarda arızaya neden olur.</p>
+                <span class="badge">Amaç</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>DC sistemlerde gerilim düşümü formülü nedir?</h3>
+                <p>DC sistemlerde reaktans olmadığı için hesap basittir: ΔU = 2 × I × R × L (gidiş-dönüş toplamı). R = ρ × L / S (ρ: özdirenç, bakır için 0.0178 Ω·mm²/m, alüminyum için 0.0285). Genelde fotovoltaik (GES) sistemlerde, akü beslemelerinde, otomotiv uygulamalarında kullanılır.</p>
+                <div class="formula">ΔU = 2 × I × ρ × L / S</div>
+                <span class="badge">DC</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Tek fazlı AC sistemlerde gerilim düşümü formülü nedir?</h3>
+                <p>Tek fazlı AC'de hem direnç hem reaktans etkilidir. Pratikte güç faktörü 1'e yakın ise (aydınlatma, ısıtma) basit formül: ΔU = 2 × I × L × (Rcosφ + Xsinφ). Yaklaşık formül: ΔU = 2 × I × L × ρ / S (cosφ=1 varsayımıyla). Kesin hesap için kablo reaktansı da eklenir.</p>
+                <div class="formula">ΔU ≈ 2 × I × L × ρ / S  (cosφ≈1 için)</div>
+                <span class="badge">AC Tek Faz</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Üç fazlı sistemlerde gerilim düşümü formülü nedir?</h3>
+                <p>Üç fazlı dengeli yüklerde hat gerilimi düşümü: ΔU = √3 × I × L × (Rcosφ + Xsinφ). Yaklaşık formül (cosφ≈1, X ihmal): ΔU = √3 × I × L × ρ / S. Faz-nötr arası düşüm ise tek fazdaki gibidir. Genelde hat gerilimi düşümü kullanılır.</p>
+                <div class="formula">ΔU = √3 × I × L × ρ / S  (yaklaşık)</div>
+                <span class="badge">Üç Faz</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-2" class="section-title"><i class="fas fa-ruler" style="margin-right: 10px;"></i> Bölüm 2: İletken Kesit Tayini ve Seçim Kriterleri</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>İletken kesit seçiminde hangi kriterler kullanılır?</h3>
+                <p>Beş temel kriter: 1) Akım taşıma kapasitesi (ısınma), 2) Gerilim düşümü, 3) Kısa devre dayanımı (termik ve dinamik), 4) Mekanik mukavemet (kopma dayanımı), 5) Ekonomik kesit (ileriye dönük). Ayrıca döşeme şekli, ortam sıcaklığı, topraklama koşulları da dikkate alınır.</p>
+                <span class="badge">Kriterler</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Akım taşıma kapasitesi (ampasite) nasıl belirlenir?</h3>
+                <p>Kablo üretici kataloglarında veya IEC 60364-5-52 tablolarında, kablo tipi, döşeme şekli (havada, toprakta, boruda), ortam sıcaklığı ve yan yana kablo sayısına göre verilir. Seçilen kesit, yük akımından büyük olmalıdır. Ayrıca indirgeme katsayıları uygulanır.</p>
+                <div class="example">Örnek: 3×2.5 mm² NYM kablo havada 27 A, boruda 21 A taşır.</div>
+                <span class="badge">Ampasite</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Gerilim düşümüne göre kesit hesabı nasıl yapılır?</h3>
+                <p>İzin verilen maksimum gerilim düşümü (%e) biliniyorsa, gerekli kesit: S = (2 × I × L × ρ) / (ΔU) (DC/tek faz) veya S = (√3 × I × L × ρ) / (ΔU) (üç faz). ΔU = (%e × U) / 100. Hesaplanan kesit, ampasite için gereken kesitten büyükse, gerilim düşümü kesiti belirler.</p>
+                <div class="formula">S = (2 × I × L × ρ) / (e × U / 100)</div>
+                <span class="badge">Gerilim Düşümü</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Kısa devre dayanımı için kesit kontrolü nasıl yapılır?</h3>
+                <p>Kablo, kısa devre anında oluşan termik enerjiye dayanmalıdır. Gerekli minimum kesit: S_min = (I_k × √t) / k. I_k: kısa devre akımı (A), t: arıza süresi (s), k: kablo sabiti (bakır için 115, alüminyum için 76). Seçilen kesit bu değerden büyük olmalıdır.</p>
+                <div class="formula">S_min ≥ (I_k × √t) / k</div>
+                <span class="badge">Kısa Devre</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Mekanik mukavemet için minimum kesitler nelerdir?</h3>
+                <p>TS 4915'e göre: Aydınlatma tesisatında 1.5 mm², priz tesisatında 2.5 mm², zayıf akım tesisatında 0.5 mm² minimumdur. Özel durumlarda (şantiye, sarkıt tesisat) kesit artırılır. IEC 60364'te de benzer limitler vardır.</p>
+                <span class="badge">Mekanik</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Ekonomik kesit hesabı nedir, neden önemlidir?</h3>
+                <p>Uzun hatlarda (enerji nakil hatları, büyük tesisler) işletme maliyeti (kayıplar) ve yatırım maliyeti optimize edilir. IEC 60287'ye göre yapılır. Daha büyük kesit, ilk yatırımı artırır ama kayıpları azaltır. 10-20 yıllık işletme maliyeti ile yatırım maliyeti karşılaştırılarak optimum kesit bulunur.</p>
+                <span class="badge">Ekonomik</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-3" class="section-title"><i class="fas fa-temperature-high" style="margin-right: 10px;"></i> Bölüm 3: Kablo Isınma ve Ortam Düzeltme Katsayıları</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Ortam sıcaklığına göre indirgeme katsayıları nelerdir?</h3>
+                <p>Kabloların akım taşıma kapasitesi 30°C ortam sıcaklığı için verilir. Daha yüksek sıcaklıklarda katsayı uygulanır. Örnek: 35°C'de k1=0.94, 40°C'de k1=0.87, 45°C'de k1=0.79 (PVC yalıtkan için). XLPE kablolarda bu değerler daha iyidir.</p>
+                <span class="badge">Sıcaklık</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Yan yana döşenen kablolarda indirgeme katsayıları</h3>
+                <p>Birden çok kablo yan yana döşendiğinde ısınma artar. Havada: 3 kablo için k2=0.70, 6 kablo için k2=0.55. Toprakta: 3 kablo için k2=0.80, 6 kablo için k2=0.65. Katsayılar IEC 60364-5-52 Tablo B.52.17'de verilir.</p>
+                <span class="badge">Yan Yana</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Toprak sıcaklığı ve ısıl direnç katsayısı</h3>
+                <p>Toprak sıcaklığı 20°C için verilir. Daha sıcak topraklarda k3 uygulanır. Ayrıca toprağın ısıl direnci (1.5 K·m/W standart) farklıysa k4 katsayısı eklenir. Kuru toprakta ısıl direnç yüksek, ıslak toprakta düşüktür.</p>
+                <span class="badge">Toprak</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Harmonik akımların kablo ısınmasına etkisi</h3>
+                <p>Harmonikler (özellikle 3. harmonik) nötr iletkeninde aşırı akıma neden olur. Üç fazlı sistemlerde nötr iletkeni kesiti faz iletkeniyle aynı veya daha büyük seçilir. Harmonik yüklerde indirgeme katsayısı uygulanır (genelde 0.86).</p>
+                <span class="badge">Harmonik</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Döşeme şekline göre akım taşıma kapasitesi farkları</h3>
+                <p>Aynı kablo havada, toprakta, boruda, tavada farklı akım taşır. Örnek: 3×2.5 mm² NYY havada 32 A, toprakta 38 A, boruda 27 A. Kablo seçiminde döşeme şekli belirlenmeli ve ona göre hesap yapılmalıdır.</p>
+                <span class="badge">Döşeme</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-4" class="section-title"><i class="fas fa-solar-panel" style="margin-right: 10px;"></i> Bölüm 4: Özel Uygulamalar (GES, Şantiye, Yol Aydınlatma)</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Güneş enerji santrallerinde (GES) DC kablo kesit hesabı</h3>
+                <p>GES'te panellerden invertera giden DC kablolarda gerilim düşümü kritiktir. Genelde %1-1.5 sınırı konur. Hesap: S = (2 × I × L × ρ) / (ΔU). Uzun mesafeler (500 m+) için kesit büyür. Ayrıca yüksek DC gerilim (1000V) avantaj sağlar.</p>
+                <div class="formula">S ≥ (2 × I × L × 0.0178) / (U × 0.015)</div>
+                <span class="badge">GES</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Yol aydınlatmasında gerilim düşümü hesabı</h3>
+                <p>Yol aydınlatmaları uzun hatlar olduğu için gerilim düşümü belirleyicidir. Direkler eşit aralıklı, yükler dağıtılmıştır. Toplam uzunluk ve toplam güce göre eşdeğer mesafe yöntemi kullanılır. Genelde %5 sınırı konur. Trafoyu orta noktaya koymak avantaj sağlar.</p>
+                <span class="badge">Yol Aydınlatma</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Şantiye sahalarında geçici tesisat kesit hesabı</h3>
+                <p>Şantiyelerde sık taşınan, darbelere maruz kalan kablolar için mekanik mukavemet öne çıkar. Kauçuk kablolar (H07RN-F) tercih edilir. Gerilim düşümü hesabı yapılır, ancak uzatma kabloları sık kullanıldığı için %5 limiti aşılmamalıdır.</p>
+                <span class="badge">Şantiye</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Motor besleme hatlarında gerilim düşümü</h3>
+                <p>Motor kalkış anında akım 5-7 kat arttığı için gerilim düşümü de artar. Kalkış anındaki gerilim düşümü %10-15'i geçmemelidir. Ayrıca motor çalışırken %3 sınırı vardır. Bu nedenle motor hatlarında kesit seçiminde kalkış akımı da dikkate alınır.</p>
+                <span class="badge">Motor</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-5" class="section-title"><i class="fas fa-microchip" style="margin-right: 10px;"></i> Bölüm 5: İleri Analiz ve Mukavemet Hesapları</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Transformatör çıkışından en uzak noktaya gerilim düşümü</h3>
+                <p>Toplam tesisatta kaynak (trafo) ile en uzak nokta arası gerilim düşümü %5'i geçmemelidir. Bu hesap, trafo çıkışı, ana pano, tali pano ve son noktaya kadar tüm kabloları kapsar. Her bir bölümün düşümü toplanır.</p>
+                <div class="formula">ΔU_toplam = ΔU1 + ΔU2 + ΔU3 ≤ %5</div>
+                <span class="badge">Toplam</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Kısa devre anında iletkende oluşan termik zorlanma</h3>
+                <p>Kısa devre anında akım çok yükselir, kablo ısınır. İzin verilen maksimum sıcaklık (PVC için 160°C, XLPE için 250°C) aşılmamalıdır. Hesaplanan S_min, seçilen kesitten küçük olmalıdır. Aksi halde kablo erir, yangın çıkar.</p>
+                <span class="badge">Termik</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Dinamik zorlanma (kısa devrede manyetik kuvvetler)</h3>
+                <p>Kısa devrede iletkenler arasında büyük manyetik kuvvetler oluşur. Bu kuvvetler iletkenleri birbirinden ayırmaya, koparmaya çalışır. Özellikle bara sistemlerinde hesaplanır. Kablo tavalarında sabitleme önemlidir.</p>
+                <span class="badge">Dinamik</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Alüminyum iletken ile bakır iletken karşılaştırması</h3>
+                <p>Alüminyum daha hafif ve ucuzdur, ancak özdirenci yüksek (0.0285) ve mekanik mukavemeti düşüktür. Bakırın özdirenci 0.0178'dir. Aynı direnç için alüminyum kesiti 1.6 kat büyük olmalıdır. Alüminyumda ek oksitlenme sorunu vardır, özel ek malzemesi gerekir.</p>
+                <span class="badge">Bakır vs Alüminyum</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Yüksek rakımda kablo kesit hesabı</h3>
+                <p>Yüksek rakımda hava daha soğuk ama yoğunluğu düşük olduğu için soğutma etkisi azalır. 2000 m üzeri tesislerde akım taşıma kapasitesi %10-15 düşürülmelidir. IEC 60364'te rakım düzeltme katsayıları verilir.</p>
+                <span class="badge">Rakım</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-6" class="section-title"><i class="fas fa-gavel" style="margin-right: 10px;"></i> Bölüm 6: Yönetmelik ve Dağıtım Şirketi Kriterleri</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>TS 4915 Elektrik Tesislerinde Yük Kesit Hesabı</h3>
+                <p>TS 4915, kablo kesit hesabı için temel standarttır. Akım taşıma kapasitesi tabloları, gerilim düşümü formülleri, düzeltme katsayıları, mekanik dayanım limitleri bu standartta verilir. Proje raporlarında TS 4915'e atıf yapılır.</p>
+                <span class="badge">TS 4915</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>IEC 60364-5-52 standardı kablo kesit seçimi</h3>
+                <p>IEC 60364-5-52, uluslararası standarttır. Kablo tiplerine göre akım taşıma kapasitesi tabloları (B.52.1 - B.52.13), döşeme şekilleri, indirgeme katsayıları detaylıdır. Avrupa'da ve Türkiye'de referans alınır.</p>
+                <span class="badge">IEC 60364</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>UEDAŞ teknik şartnamesinde gerilim düşümü kriterleri</h3>
+                <p>UEDAŞ, proje onay sürecinde gerilim düşümü raporu ister. Genelde %5 sınırı aranır. Ayrıca abone bağlantı hatlarında (trafo-pano arası) %2-3 limiti vardır. Kesin değerler için UEDAŞ'ın güncel "Bağlantı Teknik Kriterleri" dokümanına bakılmalıdır.</p>
+                <span class="badge">UEDAŞ</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>EPDK lisanssız elektrik üretim yönetmeliğinde kablo kesit hesabı</h3>
+                <p>Lisanssız GES projelerinde, üretim tesisinin iç tesisatı için de aynı standartlar geçerlidir. Ancak şebeke bağlantı hattında (trafoya kadar) dağıtım şirketinin belirlediği kablo kesiti kullanılır. Gerilim düşümü kayıpları proje fizibilitesini etkiler.</p>
+                <span class="badge">EPDK</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-7" class="section-title"><i class="fas fa-table" style="margin-right: 10px;"></i> Bölüm 7: Pratik Tablolar ve Örnek Proje Hesaplamaları</h2>
+        
+        
+        <div class="comparison-table">
+            <h3 style="margin-bottom: 20px; color: #0a2a44;">📊 Bakır Kablolar İçin Pratik Gerilim Düşümü Tablosu (A·km başına % U)</h3>
+            <div class="table-wrap"><table>
+                <thead>
+                    <tr>
+                        <th>Kesit (mm²)</th>
+                        <th>Tek Faz (cosφ=1)</th>
+                        <th>Tek Faz (cosφ=0.8)</th>
+                        <th>Üç Faz (cosφ=1)</th>
+                        <th>Üç Faz (cosφ=0.8)</th>
+                        <th>Maksimum Güvenli Mesafe*</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1.5</td><td>3.10 %/A·km</td><td>3.52 %/A·km</td><td>2.68 %/A·km</td><td>3.05 %/A·km</td><td>28 m @ 16A</td></tr>
+                    <tr><td>2.5</td><td>1.86 %/A·km</td><td>2.11 %/A·km</td><td>1.61 %/A·km</td><td>1.83 %/A·km</td><td>47 m @ 16A</td></tr>
+                    <tr><td>4</td><td>1.16 %/A·km</td><td>1.32 %/A·km</td><td>1.01 %/A·km</td><td>1.14 %/A·km</td><td>75 m @ 16A</td></tr>
+                    <tr><td>6</td><td>0.77 %/A·km</td><td>0.88 %/A·km</td><td>0.67 %/A·km</td><td>0.76 %/A·km</td><td>113 m @ 16A</td></tr>
+                    <tr><td>10</td><td>0.46 %/A·km</td><td>0.53 %/A·km</td><td>0.40 %/A·km</td><td>0.46 %/A·km</td><td>188 m @ 16A</td></tr>
+                    <tr><td>16</td><td>0.29 %/A·km</td><td>0.33 %/A·km</td><td>0.25 %/A·km</td><td>0.29 %/A·km</td><td>300 m @ 16A</td></tr>
+                    <tr><td>25</td><td>0.18 %/A·km</td><td>0.21 %/A·km</td><td>0.16 %/A·km</td><td>0.18 %/A·km</td><td>480 m @ 16A</td></tr>
+                    <tr><td>35</td><td>0.13 %/A·km</td><td>0.15 %/A·km</td><td>0.11 %/A·km</td><td>0.13 %/A·km</td><td>670 m @ 16A</td></tr>
+                </tbody>
+            </table></div>
+            <p style="margin-top: 15px; font-size: 0.9rem; color: #64748b;">*Maksimum mesafe: 16A devrede %1 gerilim düşümü için yaklaşık değer. Kesin hesap yapılmalıdır.</p>
+        </div>
+        
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Örnek 1: 100 m mesafedeki 7 kW motor beslemesi</h3>
+                <p>Motor: 7 kW, 380V, cosφ=0.85, I=P/(√3×U×cosφ)=7000/(1.73×380×0.85)=12.5 A. Gerilim düşümü %3 = 11.4V. Gerekli kesit: S = (√3×I×L×ρ)/ΔU = (1.73×12.5×100×0.0178)/11.4 = 3.4 mm² → 4 mm² seçilir. Ampasite kontrolü: 4 mm² kablo 30 A taşır, yeterli.</p>
+                <span class="badge">Örnek 1</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Örnek 2: 200 m mesafedeki 2.5 kW aydınlatma devresi</h3>
+                <p>Aydınlatma: 2.5 kW, 220V, I=2500/220=11.4 A. Gerilim düşümü %1.5 = 3.3V. S = (2×I×L×ρ)/ΔU = (2×11.4×200×0.0178)/3.3 = 24.6 mm². Bu kesit büyük, besleme noktasını ortaya taşımak veya gerilim yükseltmek gerekir (örneğin 400V dönüştürücü).</p>
+                <span class="badge">Örnek 2</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Örnek 3: 500 m mesafedeki 50 kW GES DC hattı</h3>
+                <p>GES: 50 kW, 1000V DC, I=50000/1000=50 A. Gerilim düşümü %1 = 10V. S = (2×I×L×ρ)/ΔU = (2×50×500×0.0178)/10 = 89 mm² → 95 mm² kablo seçilir. Ampasite kontrolü: 95 mm² kablo 250 A taşır, yeterli.</p>
+                <span class="badge">Örnek 3</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Örnek 4: 30 m mesafedeki 100 A ana pano beslemesi</h3>
+                <p>Ana pano: 100 A, 380V, cosφ=0.9. Gerilim düşümü %2 = 7.6V. S = (√3×I×L×ρ)/ΔU = (1.73×100×30×0.0178)/7.6 = 12.2 mm² → 16 mm² seçilir. Kısa devre kontrolü: 10 kA, 0.1 s için S_min = (10000×√0.1)/115 = 27.5 mm² → 35 mm² gerekli. Kesiti 35 mm² alırız.</p>
+                <span class="badge">Örnek 4</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Örnek 5: Toprakta döşenen 150 m, 63 A hat</h3>
+                <p>63 A, 380V, cosφ=0.85, toprak sıcaklığı 25°C (k1=0.95), yan yana 3 kablo (k2=0.8). Düzeltilmiş akım: 63/(0.95×0.8)=83 A. Tablodan 25 mm² kablo 90 A taşır, yeterli. Gerilim düşümü: S = (1.73×63×150×0.0178)/ΔU → ΔU= (1.73×63×150×0.0178)/25 = 10.3V (%2.7) sınırlar içinde.</p>
+                <span class="badge">Örnek 5</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-8" class="section-title"><i class="fas fa-file-alt" style="margin-right: 10px;"></i> Bölüm 8: Raporlama ve Dokümantasyon</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Gerilim düşümü raporunda bulunması gerekenler</h3>
+                <p>Raporda: Her bir hat için mesafe, akım, kesit, malzeme (bakır/alüminyum), döşeme şekli, gerilim düşümü (volt ve yüzde), limit değer, uygunluk onayı. Toplam tesisat için özet tablo, en uzun hat için ayrıntılı hesap. Raporda IEC 60364 veya TS 4915'e atıf yapılır.</p>
+                <span class="badge">Rapor</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Kablo kesit hesap raporu formatı</h3>
+                <p>Her hat için: Hat kodu, başlangıç/bitiş noktası, yük türü (aydınlatma, priz, motor), güç (kW), akım (A), mesafe (m), gerilim (V), cosφ, seçilen kesit, gerilim düşümü (%), limit, sonuç. Ayrıca ampasite kontrolü: Kablo tipi, döşeme şekli, düzeltme katsayıları, taşıma kapasitesi.</p>
+                <span class="badge">Format</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Dağıtım şirketine sunulacak gerilim düşümü raporu</h3>
+                <p>UEDAŞ, AYEDAŞ gibi şirketler, proje onayında abone bağlantı noktasından en uzak noktaya kadar gerilim düşümü hesabı ister. Raporda trafo gücü, hat uzunluğu, kablo kesitleri, beklenen talep gücü, gerilim düşümü yüzdesi tablo halinde sunulur. Onaylı proje paftaları ile uyumlu olmalıdır.</p>
+                <span class="badge">Dağıtım</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Excel ile otomatik gerilim düşümü hesaplama</h3>
+                <p>Profesyonel ofislerde Excel tabloları kullanılır. Tabloda: Hat bilgileri girilir, formüllerle kesit önerilir, gerilim düşümü hesaplanır, ampasite kontrolü yapılır, uygunluk otomatik gösterilir. Makrolarla özet rapor oluşturulur. Simaris, Ecodial, Caneco gibi yazılımlar da entegre hesap yapar.</p>
+                <span class="badge">Excel</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Yazılımlarla (Simaris, Ecodial) gerilim düşümü analizi</h3>
+                <p>Siemens Simaris, Schneider Ecodial, ABB DOC gibi yazılımlar, projenin tamamını tarar, en kötü durum senaryolarını bulur, otomatik rapor üretir. Ayrıca selektivite, kısa devre analizi, trafo seçimi de yapar. Büyük projelerde vazgeçilmezdir.</p>
+                <span class="badge">Yazılım</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-9" class="section-title"><i class="fas fa-exclamation-triangle" style="margin-right: 10px;"></i> Bölüm 9: Sık Yapılan Hatalar ve Çözümleri</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Hata 1: Sadece ampasiteye göre kesit seçimi</h3>
+                <p>En sık hata, sadece akım taşıma kapasitesine bakıp gerilim düşümünü ihmal etmektir. Özellikle uzun hatlarda (50 m üzeri) gerilim düşümü kesiti belirler. Çözüm: Her zaman ampasite ve gerilim düşümü birlikte kontrol edilmeli, büyük olan kesit seçilmelidir.</p>
+                <span class="badge">Hata 1</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Hata 2: Döşeme şeklini ve katsayıları dikkate almamak</h3>
+                <p>Kablo havada, toprakta, boruda farklı akım taşır. Katsayılar uygulanmazsa kablo aşırı ısınır, yangın riski oluşur. Çözüm: IEC 60364 tablolarından doğru katsayılar alınmalı, seçilen kesit düzeltilmiş akımı taşıyabilmelidir.</p>
+                <span class="badge">Hata 2</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Hata 3: Kısa devre dayanımını kontrol etmemek</h3>
+                <p>Kısa devre anında kablo ısınır, yalıtım eriyebilir. Özellikle trafo çıkışı gibi yüksek kısa devre akımı olan noktalarda S_min kontrolü şarttır. Çözüm: Kısa devre analizi yapılmalı, S_min ≥ (Ik×√t)/k formülüyle kontrol edilmeli.</p>
+                <span class="badge">Hata 3</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Hata 4: Nötr iletkeni kesitini ihmal etmek</h3>
+                <p>Harmonik yüklerde (bilgisayar, led aydınlatma) nötrden faz akımı kadar hatta daha fazla akım geçebilir. Çözüm: Harmonik yük oranı yüksekse nötr kesiti faz kesitiyle aynı veya bir büyük seçilmeli (3. harmonik >%33 ise).</p>
+                <span class="badge">Hata 4</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Hata 5: Farklı gerilim seviyelerini karıştırmak</h3>
+                <p>Faz-nötr (220V) ile faz-faz (380V) gerilim düşümü formülleri farklıdır. Ayrıca DC sistemlerde farklı formül kullanılır. Çözüm: Doğru formül seçilmeli, birimlere dikkat edilmeli.</p>
+                <span class="badge">Hata 5</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Hata 6: Dağıtık yüklerde eşdeğer mesafeyi yanlış hesaplamak</h3>
+                <p>Yol aydınlatması gibi eşit aralıklı yüklerde gerilim düşümü, toplam yükün yarı mesafedeymiş gibi hesaplanır. Doğru yöntem: Her bir yükün ayrı ayrı hesabı veya eşdeğer mesafe yöntemidir.</p>
+                <span class="badge">Hata 6</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-10" class="section-title"><i class="fas fa-flask" style="margin-right: 10px;"></i> Bölüm 10: İleri Konular (Yüksek Frekans, Transformatör)</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Yüksek frekansta (harmonik) deri etkisi ve yakınlık etkisi</h3>
+                <p>Yüksek frekanslarda (özellikle harmoniklerde) akım iletkenin dış yüzeyinde akar (deri etkisi). Bu, direnci artırır. Yakınlık etkisi de eklenir. 400 Hz üzeri uygulamalarda (gemi, uçak) bu etkiler dikkate alınmalı, kesit büyütülmeli.</p>
+                <span class="badge">Deri Etkisi</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Transformatör empedansının gerilim düşümüne etkisi</h3>
+                <p>Trafo iç empedansı da gerilim düşümüne katkıda bulunur. Özellikle trafo çıkışında hemen yük varsa bu dikkate alınmalıdır. Trafo gerilim düşümü: ΔU_trafo = (P × uk%) / (100 × S_trafo) × (X/R oranı) ile hesaplanır.</p>
+                <span class="badge">Trafo</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Uzun iletim hatlarında yük kaybı ve kompanzasyon</h3>
+                <p>Çok uzun hatlarda (≥1 km) hat kapasitansı ve endüktansı önem kazanır. Ferranti etkisi, yük kaybı hesaplanır. Orta gerilim hatlarında kompanzasyon ile kayıplar azaltılır.</p>
+                <span class="badge">Uzun Hat</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Sonuç: Doğru kesit seçimi için kontrol listesi</h3>
+                <p>1) Yük akımını hesapla, 2) Amp site kontrolü (düzeltme katsayılarıyla), 3) Gerilim düşümü hesabı (limitlerle karşılaştır), 4) Kısa devre dayanımı kontrolü, 5) Mekanik mukavemet kontrolü (minimum kesit), 6) Nötr kesit kontrolü (harmonik varsa), 7) Ekonomik optimizasyon (uzun hatlar), 8) Tüm koşulları sağlayan en büyük kesiti seç.</p>
+                <span class="badge">Kontrol</span>
+            </div>
+        </div>
+        
+         
+
+        
+        
+        <section style="margin: 50px 0; text-align: center;">
+            <p style="font-style: italic; font-size: 1.2rem; color: #0a2a44;">"Doğru kesit seçimi, güvenli ve ekonomik tesisatın temelidir. Gerilim düşümü ihmal edilmez."</p>
+            <p style="margin-top: 30px;"><strong>Mir Elektrik Proje</strong> - 2007'den beri Bursa, Balıkesir, Çanakkale ve Yalova'da yetkili elektrik proje hizmeti.</p>
+            <div style="margin-top: 20px;">
+                <a href="https://wa.me/905462522515" style="color: #0a2a44; margin: 0 10px; font-size: 1.5rem;"></a>
+                <a href="mailto:ebru@mirelektrikproje.com.tr" style="color: #0a2a44; margin: 0 10px; font-size: 1.5rem;"></a>
+                <a href="https://www.linkedin.com/in/mirelektrikbursa" style="color: #0a2a44; margin: 0 10px; font-size: 1.5rem;"></a>
+                <a href="https://www.instagram.com/mirelektrik" style="color: #0a2a44; margin: 0 10px; font-size: 1.5rem;"></a>
+            </div>
+        </section>
+    </div>
+
+
+          </article>
+
+          <section style="margin: 3rem 0;">
+            <h2>İlgili Endüstriyel Proje Hizmetlerimiz</h2>
+            <div class="grid-2col">
+              
+            <div class="card-item">
+              <h3 class="card-title" style="font-size: 1.1rem;">As-Built Projelendirme</h3>
+              <p class="card-desc">Çalışan fabrikada fiili tesisatın yerinde taranarak projelendirilmesi.</p>
+              <a href="/hizmetler/as-built-projelendirme.html" class="card-link">Hizmet Detaylarını İnceleyin &rarr;</a>
+            </div>
+            
+            <div class="card-item">
+              <h3 class="card-title" style="font-size: 1.1rem;">Revizyon Projeleri</h3>
+              <p class="card-desc">Yeni makine ekleme, pano değişimi ve %20 kapasite artışı sonrası güncel tek hat şemaları.</p>
+              <a href="/hizmetler/revizyon-projeleri.html" class="card-link">Hizmet Detaylarını İnceleyin &rarr;</a>
+            </div>
+            
+            </div>
+          </section>
+
+          
+    <section class="sources-box" aria-label="Resmî Kaynaklar ve Yasal Dayanaklar">
+      <div class="sources-title">Resmî Kaynaklar ve Yasal Dayanaklar</div>
+      <ul class="sources-list">
+        <li><strong>Elektrik Tesisleri Proje Yönetmeliği</strong> (Enerji ve Tabii Kaynaklar Bakanlığı &ndash; 16.12.2009 / 27434) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12989&MevzuatTur=7&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>Elektrik Kuvvetli Akım Tesisleri Yönetmeliği</strong> (Resmî Gazete &ndash; 30.11.2000 / 24246) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4947&MevzuatTur=7&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>Binaların Yangından Korunması Hakkında Yönetmelik</strong> (Resmî Gazete / Çevre, Şehircilik ve İklim Değişikliği Bakanlığı &ndash; 19.12.2007 / 26735 (ve güncel değişiklikleri)) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=200712937&MevzuatTur=3&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>TS HD 60364 Alçak Gerilim Elektrik Tesisleri Standartları</strong> (Türk Standardları Enstitüsü (TSE) &ndash; TSE Teknik Standardı) &mdash; <a href="https://www.tse.org.tr" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li>
+      </ul>
+    </section>
+    
+
+          <section style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff; padding: 2.5rem 1.75rem; border-radius: var(--radius-lg); text-align: center; margin: 3rem 0;">
+            <h2 style="color: #ffffff; margin-top: 0;">Fabrikanız İçin Yerinde Teknik Keşif Talep Edin</h2>
+            <p style="color: #cbd5e1; max-width: 650px; margin: 0 auto 1.5rem;">
+              Tesisinizin revizyon, güç artırımı, as-built veya yangın algılama projeleri için doğrudan UEDAŞ yetkili proje ofisimizle görüşün.
+            </p>
+            <a href="/iletisim.html#teklif" class="btn-cta">Ücretsiz Keşif ve Teklif İsteyin &rarr;</a>
+          </section>
+        </div>
+        
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- 1. Kolon: Kurumsal Kimlik -->
+      <div class="footer-col">
+        <h4>Mir Elektrik Proje Ofisi</h4>
+        <p>Mevcut ve çalışan sanayi tesisleri, fabrikalar ve organize sanayi bölgeleri için UEDAŞ yetkili elektrik tesisat, güç artırımı, yangın algılama ve as-built revizyon proje ofisi.</p>
+        <p><em>Paket proje kapsamında elektrik, mekanik ve yangın söndürme projeleri uzman iş ortaklarımızla tek elden koordine edilir.</em></p>
+      </div>
+
+      <!-- 2. Kolon: Ana Hizmetler -->
+      <div class="footer-col">
+        <h4>Temel Proje Hizmetleri</h4>
+        <ul>
+          <li><a href="/hizmetler/topraklama-ve-paratoner-projesi.html">Topraklama ve Paratoner Projesi</a></li>
+          <li><a href="/hizmetler/guc-artirimi-trafo-og.html">Güç Artırımı, Trafo ve OG</a></li>
+          <li><a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html">Fabrika Elektrik Tesisat Projeleri</a></li>
+          <li><a href="/hizmetler/yangin-algilama-ve-ihbar.html">Yangın Algılama ve İhbar Projesi</a></li>
+          <li><a href="/hizmetler/itfaiye-onay-proje-dosyasi.html">İtfaiye Onay Proje Dosyası</a></li>
+          <li><a href="/hizmetler/as-built-projelendirme.html">As-Built Projelendirme</a></li>
+          <li><a href="/hizmetler/revizyon-projeleri.html">Revizyon Projeleri</a></li>
+          <li><a href="/hizmetler/makine-yerlesimi-elektrik-besleme.html">Makine Besleme Altyapısı</a></li>
+        </ul>
+      </div>
+
+      <!-- 3. Kolon: Sanayi & Bölge -->
+      <div class="footer-col">
+        <h4>OSB &amp; Mevzuat</h4>
+        <ul>
+          <li><a href="/osb/index.html">Hizmet Verilen Tüm OSB'ler</a></li>
+          <li><a href="/sektorler/index.html">Endüstriyel Sektörler</a></li>
+          <li><a href="/yonetmelik/index.html">Yönetmelik Kütüphanesi</a></li>
+          <li><a href="/blog/gerilim-dusumu-hesaplama-araci.html">Gerilim Düşümü Hesaplayıcı</a></li>
+          <li><a href="/pid-bedeli-hesaplama.html">PİD Bedeli Hesaplama Aracı</a></li>
+          <li><a href="/referanslar.html">Referans Projeler</a></li>
+        </ul>
+      </div>
+
+      <!-- 4. Kolon: İletişim & Kurumsal -->
+      <div class="footer-col">
+        <h4>İletişim &amp; Yasal</h4>
+        <ul>
+          <li><strong>Konum:</strong> Bursa &bull; Osmangazi</li>
+          <li><strong>Yetki:</strong> UEDAŞ Yetkili Elektrik Firması</li>
+          <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="/iletisim.html">İletişim Bilgileri</a></li>
+          <li><a href="/kvkk.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="/gizlilik.html">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; Mir Elektrik Proje Ofisi. Tüm hakları saklıdır. Yalnızca endüstriyel tesisler ve organize sanayi bölgeleri projelendirme hizmetleri sunulmaktadır.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Sabit Mobil İletişim Çubuğu -->
+<div class="mobile-action-bar" aria-label="Hızlı İletişim">
+  <div class="mobile-action-buttons">
+    <a href="tel:05462522515" class="btn-mobile btn-mobile-call" aria-label="Telefonla Arayın">&#128222; Ara</a>
+    <a href="https://wa.me/905462522515" class="btn-mobile btn-mobile-wa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp'tan Yazın">&#128172; WhatsApp</a>
+    <a href="/iletisim.html#teklif" class="btn-mobile btn-mobile-quote" aria-label="Teklif Formunu Açın">&#9997; Teklif Al</a>
+  </div>
+</div>
+
+<script src="/js/main.js" defer></script>
+
+</body>
+</html>

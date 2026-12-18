@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a192f">
+  <title>Fabrikalarda Kurulu Güç ve Talep Gücü Hesaplama Esasları</title>
+  <meta name="description" content="Eşzamanlılık katsayıları, motor yük faktörleri ve sözleşme gücü optimizasyonu.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/kurulu-guc-talep-gucu-hesaplama.html">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:title" content="Fabrikalarda Kurulu Güç ve Talep Gücü Hesaplama Esasları">
+  <meta property="og:description" content="Eşzamanlılık katsayıları, motor yük faktörleri ve sözleşme gücü optimizasyonu.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/kurulu-guc-talep-gucu-hesaplama.html">
+  <meta property="og:image" content="https://www.mirelektrikproje.com.tr/images/og-cover.jpg">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Mir Elektrik Proje Ofisi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fabrikalarda Kurulu Güç ve Talep Gücü Hesaplama Esasları">
+  <meta name="twitter:description" content="Eşzamanlılık katsayıları, motor yük faktörleri ve sözleşme gücü optimizasyonu.">
+  <meta name="twitter:image" content="https://www.mirelektrikproje.com.tr/images/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23d97706' font-family='Arial,sans-serif' font-weight='bold' font-size='26'%3EM%C4%B0R%3C/text%3E%3C/svg%3E">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Fabrikalarda Kurulu Güç ve Talep Gücü Hesaplama Esasları",
+  "description": "Eşzamanlılık katsayıları, motor yük faktörleri ve sözleşme gücü optimizasyonu.",
+  "image": "https://www.mirelektrikproje.com.tr/images/og-cover.jpg",
+  "datePublished": "2026-01-15",
+  "dateModified": "2026-12-09",
+  "author": {
+    "@type": "Organization",
+    "name": "Mir Elektrik Proje Ofisi"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mir Elektrik Proje Ofisi"
+  },
+  "mainEntityOfPage": "https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/kurulu-guc-talep-gucu-hesaplama.html"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Ana Sayfa",
+      "item": "https://www.mirelektrikproje.com.tr/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Teknik Blog",
+      "item": "https://www.mirelektrikproje.com.tr/blog/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Fabrikalarda Kurulu Güç ve Talep Gücü Hesaplama Esasları",
+      "item": "https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/kurulu-guc-talep-gucu-hesaplama.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a href="#ana-icerik" class="skip-link">İçeriğe Atla</a>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a href="/index.html" class="brand-logo" aria-label="Mir Elektrik Proje Ofisi Ana Sayfa">
+      <span class="logo-badge">MİR</span>
+      <div class="brand-text">
+        <span class="brand-name">MİR ELEKTRİK</span>
+        <span class="brand-tagline">Proje Ofisi &bull; UEDAŞ Yetkili</span>
+      </div>
+    </a>
+
+    <button class="menu-toggle" aria-expanded="false" aria-label="Menüyü Aç/Kapat">
+      &#9776; Menü
+    </button>
+
+    <nav class="site-nav" aria-label="Ana Menü">
+      <ul class="nav-list">
+        <li><a href="/index.html" class="nav-link">Ana Sayfa</a></li>
+        
+        <li class="has-dropdown">
+          <a href="/hizmetler/index.html" class="nav-link" aria-haspopup="true">Hizmetler &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="/hizmetler/elektrik/index.html" class="dropdown-item"><strong>Elektrik Projeleri</strong></a>
+            <a href="/hizmetler/topraklama-ve-paratoner-projesi.html" class="dropdown-item">&bull; Topraklama ve Paratoner</a>
+            <a href="/hizmetler/guc-artirimi-trafo-og.html" class="dropdown-item">&bull; Güç Artırımı, Trafo &amp; OG</a>
+            <a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html" class="dropdown-item">&bull; Fabrika Elektrik Tesisat</a>
+            <a href="/hizmetler/kompanzasyon-ve-harmonik-filtre.html" class="dropdown-item">&bull; Kompanzasyon &amp; Harmonik</a>
+            
+            <a href="/hizmetler/yangin-itfaiye/index.html" class="dropdown-item"><strong>Yangın ve İtfaiye</strong></a>
+            <a href="/hizmetler/yangin-algilama-ve-ihbar.html" class="dropdown-item">&bull; Yangın Algılama &amp; İhbar</a>
+            <a href="/hizmetler/itfaiye-onay-proje-dosyasi.html" class="dropdown-item">&bull; İtfaiye Onay Dosyası</a>
+            <a href="/hizmetler/fabrika-yangin-guvenligi-paketi.html" class="dropdown-item">&bull; Yangın Güvenliği Paketi</a>
+
+            <a href="/hizmetler/revizyon-asbuilt/index.html" class="dropdown-item"><strong>Revizyon ve As-Built</strong></a>
+            <a href="/hizmetler/as-built-projelendirme.html" class="dropdown-item">&bull; As-Built Projelendirme</a>
+            <a href="/hizmetler/revizyon-projeleri.html" class="dropdown-item">&bull; Revizyon Projeleri</a>
+            <a href="/hizmetler/makine-yerlesimi-elektrik-besleme.html" class="dropdown-item">&bull; Makine Besleme Altyapısı</a>
+
+            <a href="/hizmetler/koordinasyon/index.html" class="dropdown-item"><strong>Proje Koordinasyonu &amp; Destek</strong></a>
+            <a href="/hizmetler/elektrik-mekanik-proje-koordinasyonu.html" class="dropdown-item">&bull; Elektrik-Mekanik Koordinasyon</a>
+            <a href="/hizmetler/yurt-disi-projeler-elektrik-cizimi.html" class="dropdown-item">&bull; Yurt Dışı Proje Çizimi</a>
+            <a href="/hizmetler/bursa-disi-firmalara-proje-destegi.html" class="dropdown-item">&bull; Bursa Dışı Proje Desteği</a>
+          </div>
+        </li>
+
+        <li><a href="/osb/index.html" class="nav-link">OSB'ler</a></li>
+        <li><a href="/sektorler/index.html" class="nav-link">Sektörler</a></li>
+
+        <li class="has-dropdown">
+          <a href="/blog/index.html" class="nav-link" aria-haspopup="true">Yönetmelik &amp; Blog &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="/yonetmelik/index.html" class="dropdown-item"><strong>Yönetmelik Kütüphanesi</strong></a>
+            <a href="/blog/index.html" class="dropdown-item">Teknik Makaleler</a>
+            <a href="/blog/gerilim-dusumu-hesaplama-araci.html" class="dropdown-item">Gerilim Düşümü Hesaplayıcı</a>
+            <a href="/pid-bedeli-hesaplama.html" class="dropdown-item">PİD Bedeli Hesaplama Aracı</a>
+          </div>
+        </li>
+
+        <li><a href="/iletisim.html" class="nav-link">İletişim</a></li>
+      </ul>
+
+      <a href="/iletisim.html#teklif" class="btn-cta">Teklif Al</a>
+    </nav>
+  </div>
+</header>
+
+
+  <main id="ana-icerik">
+    
+        <section class="page-hero">
+          <div class="container">
+            <div class="badge-tag">📘 HESAPLAMALAR & ARAÇLAR &bull; MİR ELEKTRİK BİLGİ BANKASI</div>
+            <h1>Fabrikalarda Kurulu Güç ve Talep Gücü Hesaplama Esasları</h1>
+            <p>Eşzamanlılık katsayıları, motor yük faktörleri ve sözleşme gücü optimizasyonu.</p>
+          </div>
+        </section>
+
+        <div class="container" style="margin-top: 2.25rem;">
+          <div class="breadcrumb">
+            <a href="/index.html">Ana Sayfa</a> &raquo;
+            <a href="/blog/index.html">Teknik Blog</a> &raquo;
+            <span>Fabrikalarda Kurulu Güç ve Talep Gücü Hesaplama Esasları</span>
+          </div>
+
+          <div class="kisaca-box">
+            <div class="kisaca-title">Kısaca: Bu Rehber Ne Sağlar?</div>
+            <p>
+              Eşzamanlılık katsayıları, motor yük faktörleri ve sözleşme gücü optimizasyonu. Bu teknik inceleme, Bursa Organize Sanayi Bölgeleri ve endüstriyel tesis projelerinde yürürlükteki yönetmelikler çerçevesinde doğru teknik kararlar almanız için Mir Elektrik Proje Ofisi tarafından hazırlanmıştır.
+            </p>
+          </div>
+
+          
+    <nav class="toc-box" aria-label="İçindekiler">
+      <div class="toc-title">Bu Teknik Rehberde Neler Var?</div>
+      <ol class="toc-list">
+        <li><a href="#bolum-1">Kurulu Güç (Bağlı Güç) Tanımı ve Temel Kavramlar</a></li><li><a href="#bolum-2">Talep Gücü (Eş Zamanlı Güç) Tanımı ve Yöntemler</a></li><li><a href="#bolum-3">Yönetmelik, Dağıtım Şirketleri ve Karşılaştırmalı Tablo</a></li><li><a href="#bolum-4">Örnek Proje Hesaplamaları ve Karşılaştırmalı Tablo</a></li>
+      </ol>
+    </nav>
+    
+
+          <article class="article-body">
+            
+
+
+
+    <div class="container">
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="infographic-grid">
+            <div class="infographic-card">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxxrG1pvFO23-KYh22d_L1NrNln3E5JIuYV5UV0rNL2jXMziikaO_JqmSmjBOergBshQCqAlLtmqoGfyqlBz41zkCxkkQRJYHmzIcW5RJ5LO72OE2w5SK46jpqlnFFS1Rcr28GBut8uPPLvrvFaghEIpXlwfGO_diOcx1tNsT_AtGHOuSUml7KjQw6lmA/s320/y%C3%BCkselen%20katlar.jpg" alt="Kurulu güç ve talep gücü hesaplama şeması" loading="lazy" decoding="async">
+                <div class="infographic-caption">Şekil 1: Kurulu güçten talep gücüne geçiş şeması</div>
+            </div>
+        </div>
+        
+        
+        
+        
+        
+        <div style="background: white; border-radius: 32px; padding: 40px; margin: 40px 0; box-shadow: 0 10px 30px rgba(0,0,0,0.03);">
+            <p style="font-size: 1.1rem; margin-bottom: 20px;">Bir binanın veya tesisin elektrik projesini hazırlarken yapılan en temel hesaplamaların başında <strong>kurulu güç (bağlı güç) ve talep gücü (eşzamanlı güç) hesabı</strong> gelir. Kurulu güç, tesiste bulunan tüm elektrikli cihazların etiket güçlerinin (nameplate) toplamıdır. Ancak tüm cihazlar aynı anda çalışmayacağı için, şebekeden veya trafodan çekilecek gerçek güç olan talep gücünün ayrıca hesaplanması gerekir.</p>
+            
+            <p style="font-size: 1.1rem; margin-bottom: 20px;">Talep gücü hesabında kullanılan <strong>eşzamanlılık katsayısı (demand factor)</strong>, tesisin türüne (konut, ofis, fabrika, AVM) ve kullanım amacına göre değişir. Dağıtım şirketleri (UEDAŞ, AYEDAŞ, BEDAŞ vb.) ve yönetmelikler, farklı tesis tipleri için standart katsayılar yayınlamıştır. Talep gücü, trafo gücü seçiminde, kablo kesit hesaplarında, gerilim düşümü analizlerinde ve bağlantı bedeli belirlenmesinde temel girdidir.</p>
+            
+            <p style="font-size: 1.1rem; margin-bottom: 0;">Bu rehberde, kurulu güç hesaplama prensiplerinden başlayarak, tüm yük grupları (aydınlatma, priz, motor, asansör, mutfak vb.) için ayrıntılı hesaplama yöntemlerini, talep gücüne geçişte kullanılan eşzamanlılık katsayılarını, farklı bina tipleri için özel uygulamaları, yönetmelik ve dağıtım şirketi standartlarını ve 4 farklı bina tipi için karşılaştırmalı örnek proje hesaplarını bulacaksınız.</p>
+        </div>
+        
+        
+        
+        
+        
+        
+        
+        
+        <h2 id="bolum-1" class="section-title"><i class="fas fa-database" style="margin-right: 10px;"></i> Kurulu Güç (Bağlı Güç) Tanımı ve Temel Kavramlar</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Kurulu Güç (Bağlı Güç) Tanımı ve Temel Kavramlar</h3>
+                <p>Kurulu güç, bir tesiste bulunan tüm elektrikli cihazların etiket (nameplate) güçlerinin, eşzamanlılık dikkate alınmadan toplanmasıyla elde edilen değerdir. Birimi kW (aktif güç) veya kVA (görünür güç) olabilir. Projenin başlangıç noktasıdır, ancak şebeke veya trafo seçiminde doğrudan kullanılmaz, talep gücüne dönüştürülür.</p>
+                <span class="badge">Kurulu Güç</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Kurulu Güç Hesaplama Prensipleri</h3>
+                <p>Kurulu güç hesaplanırken tüm cihazlar tek tek listelenir, etiket güçleri (kW, W, HP) toplanır. Farklı birimler standart birime çevrilir: 1 HP ≈ 0.746 kW. Aydınlatma, priz, motor, ısıtma, asansör, mutfak gibi tüm yük grupları ayrı ayrı hesaplanıp toplanır. Her grubun toplamı, tesisin toplam kurulu gücünü verir.</p>
+                <span class="badge">Prensip</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Aydınlatma Yüklerinin Kurulu Güç Hesabı</h3>
+                <p>Aydınlatma kurulu gücü, armatür tipine göre belirlenir. Her armatürün etiket gücü (W) ile armatür adedi çarpılır. Balast veya sürücü kayıpları için genelde %10-15 eklenir. Led armatürlerde kayıp daha düşüktür. Floresan armatürlerde balast kaybı %15-20 olabilir. Toplam, watt (kW) cinsinden ifade edilir.</p>
+                <span class="badge">Aydınlatma</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Priz Yüklerinin Kurulu Güç Hesabı</h3>
+                <p>Prizlerde standart bir değer ataması yapılır. TS 4915'e göre priz başına 200-300 VA alınır. Ancak projelerde genellikle priz başına 2000-3000 VA (2-3 kW) değer atanır. Ofislerde bilgisayar yükü fazla olduğu için priz başına 300-500 W ek yük eklenebilir. Toplam priz gücü, priz sayısı × birim değer ile hesaplanır.</p>
+                <span class="badge">Priz</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Motor Yüklerinin Kurulu Güç Hesabı</h3>
+                <p>Motorların etiket gücü (kW veya HP) toplanır. Motorun çalışma gerilimi (220V, 380V) ve cosφ değeri de not edilir. Birden çok motor varsa, aynı anda çalışma durumları dikkate alınmaz (bu talep gücü hesabında yapılır). Motorların verimi ve yol verme akımı bu aşamada değil, kısa devre ve gerilim düşümü hesaplarında önem kazanır.</p>
+                <span class="badge">Motor</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Isıtma ve Soğutma Cihazlarının Kurulu Güç Hesabı</h3>
+                <p>Isıtma cihazları (elektrikli radyatör, yerden ısıtma, elektrikli kazan) ve soğutma cihazları (klima, chiller, soğutma grubu) ayrı ayrı listelenir. Her cihazın etiket gücü toplanır. Klimaların elektriksel gücü, soğutma kapasitesinden (BTU/h) farklıdır. 12000 BTU/h klima yaklaşık 1.2 kW elektrik çeker. Kombinin elektrikli kısmı (sirkülasyon pompası, kontrol) genelde 100-300 W eklenir.</p>
+                <span class="badge">HVAC</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Asansör ve Yürüyen Merdiven Kurulu Güç Hesabı</h3>
+                <p>Asansör kurulu gücü, motor gücü, kabin aydınlatması, kontrol devreleri ve varsa ek donanımların (kapı motoru, fan) toplamıdır. Asansör motor gücü, kabin hızı, kapasite ve kat sayısına göre değişir (genelde 5-15 kW). Yürüyen merdivenlerde motor gücü (7-15 kW) ve aydınlatma eklenir. Asansörün talep gücü hesabı ayrıdır, kurulu güçte tüm bileşenler toplanır.</p>
+                <span class="badge">Asansör</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Mutfak ve Beyaz Eşya Yükleri Kurul Güç Hesabı</h3>
+                <p>Mutfak yükleri: Elektrikli ocak (5-10 kW), fırın (2-4 kW), buzdolabı (0.5-1 kW), çamaşır makinesi (2-3 kW), bulaşık makinesi (2-3 kW), mikrodalga (1 kW), davlumbaz (0.2 kW). Endüstriyel mutfaklarda bu değerler çok daha yüksektir. Tüm cihazların etiket güçleri toplanır. Anlık yüksek güç çeken cihazlar (elektrikli ocak) ayrı not edilir.</p>
+                <span class="badge">Mutfak</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Özel Yükler (UPS, Jeneratör, Kaynak Makinesi vb.)</h3>
+                <p>UPS'in nominal gücü (kVA) ve verimi dikkate alınır. Jeneratör, beslediği yüklerin toplamı kadar kurulu güce sahiptir. Kaynak makineleri, başlangıç akımı yüksek olduğu için nominal güçleri toplanırken ilgili standartlara göre (TS EN 60974) sınıflandırılır. Kesintisiz güç kaynağı beslemeleri, batarya şarj akımı gibi özel durumlar da hesaplara eklenir.</p>
+                <span class="badge">Özel</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Toplam Kurulu Güç Toplama Yöntemleri</h3>
+                <p>En basit yöntem, tüm alt grupların doğrudan toplanmasıdır. Ancak bazı yükler farklı birimlerde (HP, kW, kVA) olabilir. Önce tümü aynı birime (kW) çevrilir: HP × 0.746 = kW; kVA × cosφ = kW. Toplam kurulu güç, tüm grupların toplamıdır. Bu değer, proje raporunda "Kurulu Güç (kW/kVA)" olarak belirtilir. Dağıtım şirketine başvuruda bu değer istenir.</p>
+                <span class="badge">Toplam</span>
+            </div>
+        </div>
+        
+        
+        
+        
+        
+        <h2 id="bolum-2" class="section-title"><i class="fas fa-chart-line" style="margin-right: 10px;"></i> Talep Gücü (Eş Zamanlı Güç) Tanımı ve Yöntemler</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Talep Gücü (Eş Zamanlı Güç) Tanımı</h3>
+                <p>Talep gücü, bir tesiste aynı anda çalışması beklenen maksimum gerçek güçtür. Birimi kW (aktif güç) veya kVA (görünür güç) olabilir. Kurulu gücün tamamı aynı anda çalışmadığı için talep gücü, kurulu güçten küçüktür. Trafo gücü seçimi, bağlantı bedeli, kablo kesitleri talep gücüne göre hesaplanır.</p>
+                <span class="badge">Talep Gücü</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Talep Gücü Hesaplama Yöntemleri – Genel Sınıflandırma</h3>
+                <p>Talep gücü hesabında başlıca yöntemler: Eşzamanlılık katsayısı yöntemi (en yaygın), blok yöntem (büyük tesislerde bölge/bina bazlı), standart yükleme faktörleri (VA/m²), ölçüm bazlı yöntem (mevcut tesiste 15 dk maksimum kayıt). Seçilen yöntem, tesisin türüne, büyüklüğüne ve proje aşamasına bağlıdır.</p>
+                <span class="badge">Yöntem</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Eş Zamanlılık Katsayısı (Demand Factor) Yöntemi</h3>
+                <p>En yaygın yöntem: Talep Gücü = Kurulu Güç × Eşzamanlılık Katsayısı. Katsayı, yük tipine ve tesis türüne göre 0 ile 1 arasında değişir. Örneğin konutlarda 0.6, ofislerde 0.7, endüstride 0.8 kullanılır. Bu yöntem basit ve hızlıdır, ancak doğru katsayı seçimi için yönetmelikler ve dağıtım şirketi tabloları dikkate alınmalıdır.</p>
+                <span class="badge">Katsayı</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Konutlarda Eş Zamanlılık Katsayısı Uygulaması</h3>
+                <p>Konutlarda her dairenin kurulu gücü 10-15 kW civarındadır. Ancak tüm dairelerin aynı anda maksimum yükte çalışması beklenmez. Eşzamanlılık katsayısı daire sayısına göre kademeli azalır. Örneğin 10 dairede 0.45, 50 dairede 0.30 katsayı uygulanır. Bu katsayılar dağıtım şirketlerinin (UEDAŞ, BEDAŞ) tablolarında verilir.</p>
+                <span class="badge">Konut</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>8 kW / 8 kVA Altı Konut Talep Gücü Hesabı</h3>
+                <p>Küçük konutlarda (8 kW/8 kVA altı) dağıtım şirketleri genellikle %60 katsayı uygular. Örneğin 7 kW kurulu gücü olan bir daire için talep gücü 4.2 kW alınır. Bu değer, bağlantı gücü (abone gücü) olarak da kullanılır. Dairenin ısıtma sistemi elektrikli ise bu oran %80-90'a çıkabilir.</p>
+                <span class="badge">8 kW</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>8 kW Üzeri Konut ve Küçük İşyerleri Talep Hesabı</h3>
+                <p>İlk 8 kW için %60, kalan kısım için %40-50 katsayı uygulanır. Örnek: Kurulu gücü 20 kW olan bir konut için talep gücü = 8×0.60 + 12×0.40 = 4.8 + 4.8 = 9.6 kW. Bu yöntem, büyük konutlarda ve küçük işyerlerinde (kuaför, büfe, mağaza) sıklıkla kullanılır. Katsayılar dağıtım şirketine göre değişebilir.</p>
+                <span class="badge">Büyük Konut</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Apartman Ortak Alanları Talep Gücü Hesabı</h3>
+                <p>Apartmanlarda ortak alan yükleri: asansör (5-15 kW), hidrofor (2-7 kW), merdiven aydınlatması, yangın pompası (10-30 kW), bahçe aydınlatması, otopark havalandırma (5-15 kW). Bu yükler aynı anda çalışmayabilir. Genel katsayı 0.6-0.8 arasındadır. Asansör ve yangın pompası gibi kritik yükler ayrı değerlendirilir.</p>
+                <span class="badge">Ortak Alan</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Ticari Binalarda (Ofis, Mağaza) Eş Zamanlılık Katsayısı</h3>
+                <p>Ofis binalarında, aydınlatma ve priz yükleri için katsayı 0.6-0.8 arasındadır. Bilgisayar ve ofis ekipmanları yoğun olduğu için priz yükleri yüksek katsayılıdır. Klimalar için ayrı katsayı (0.5-0.7) uygulanır. Mağazalarda aydınlatma katsayısı daha yüksektir (0.8-0.9). Genel talep gücü, her grubun ayrı katsayı ile çarpılıp toplanmasıyla bulunur.</p>
+                <span class="badge">Ofis</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Alışveriş Merkezleri Talep Gücü Hesabı</h3>
+                <p>AVM'lerde farklı bloklar (mağazalar, ortak alan, otopark, yemek alanı, sinema) ayrı ayrı değerlendirilir. Mağazalar için 0.7-0.8, ortak alan aydınlatması için 0.9, otopark havalandırma için 0.5-0.7, soğutma sistemleri (chiller) için 0.8-0.9 katsayı uygulanır. Toplam talep gücü, blokların toplamı ile bulunur. Soğutma sistemleri genelde aynı anda çalışır.</p>
+                <span class="badge">AVM</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Endüstriyel Tesislerde Eş Zamanlılık Katsayısı</h3>
+                <p>Sürekli çalışan makinelerde (konveyör, pompa, kompresör) katsayı 0.85-1.00 arasıdır. Vardiyalı üretim yapan tesislerde, aynı anda çalışan makine sayısına göre katsayı 0.60-0.80 alınır. Kaynak makineleri gibi kısa süreli çalışan yükler için ayrı katsayı (0.2-0.4) uygulanır. Endüstri tesislerinde talep gücü hesabı, üretim prosesine göre özelleşir.</p>
+                <span class="badge">Endüstri</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Blok Talep Yöntemi (Block Demand Method)</h3>
+                <p>Büyük tesislerde (kampüs, fabrika, AVM) her blok (kat, bina, bölüm) ayrı bir yük grubu olarak ele alınır. Her bloğun kurulu gücü hesaplanır, kendi eşzamanlılık katsayısı uygulanır. Blok talep güçleri toplanır, ana trafo için toplam talep gücü bulunur. Bu yöntem, tesisin farklı bölümlerinin farklı çalışma saatleri olması durumunda daha doğru sonuç verir.</p>
+                <span class="badge">Blok</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Standart Yükleme Faktörleri Yöntemi (VA/m²)</h3>
+                <p>Dağıtım şirketleri, proje aşamasında tesisin kullanım amacına göre birim alan başına düşen güç değerleri (VA/m²) yayınlar. Örneğin ofisler için 80-100 VA/m², mağazalar için 120-150 VA/m², konutlar için 50-70 VA/m² gibi. Toplam alan ile bu değer çarpılarak talep gücü hesaplanır. Bu yöntem, ön projelerde ve ön başvurularda sık kullanılır.</p>
+                <span class="badge">VA/m²</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Ölçüm Bazlı Talep Gücü Belirleme (Gerçek Ölçüm)</h3>
+                <p>Mevcut bir tesiste yapılacak proje değişikliğinde, tesisin en az 15 dk veya 30 dk'lık ortalama maksimum güç kayıtları (talep eğrileri) incelenir. Bu değer, mevcut talep gücünü gösterir. Yeni eklenecek yükler için ayrı katsayı uygulanır. Ölçüm bazlı yöntem, en doğru sonucu verir ancak geçmiş veri gerektirir.</p>
+                <span class="badge">Ölçüm</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Talep Faktörü ile Kullanım Faktörü Arasındaki Fark</h3>
+                <p>Talep faktörü (demand factor) = Maksimum talep / Kurulu güç. Aynı anda çalışma oranını gösterir. Kullanım faktörü (utilization factor) = Kullanılan güç / Anma gücü. Bir cihazın ne kadar verimli kullanıldığını gösterir. Örneğin motor %50 yükte çalışıyorsa kullanım faktörü 0.5'tir. Talep faktörü tesis bazlı, kullanım faktörü cihaz bazlıdır.</p>
+                <span class="badge">Faktör</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Çeşitlilik Faktörü (Diversity Factor)</h3>
+                <p>Çeşitlilik faktörü = Tüm grupların talep güçleri toplamı / Toplam talep gücü. Birden fazla tesisin aynı trafoya bağlı olması durumunda, tüm tesislerin maksimum talebi aynı anda oluşmaz. Bu faktör 1'den büyüktür. Trafo gücü hesabında kullanılır. Örneğin 10 daireli bir apartmanda, her dairenin talep gücü toplamı 50 kW iken, çeşitlilik faktörü 1.2 ile trafo gücü 60 kVA seçilir.</p>
+                <span class="badge">Çeşitlilik</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Trafo Gücü Hesabında Talep Gücünün Kullanımı</h3>
+                <p>Trafo gücü (kVA) = Talep gücü (kW) / cosφ. Genellikle %80-90 doluluk hedeflenir. Örneğin talep gücü 150 kW, cosφ 0.85 ise görünür güç 176 kVA eder. %85 dolulukla 200 kVA trafo seçilir. Trafo seçiminde ayrıca genişleme payı (%10-20) ve darbe yükleri (en büyük motorun kalkışı) dikkate alınır.</p>
+                <span class="badge">Trafo</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Bağlantı Gücü (Abone Gücü) ile Talep Gücü İlişkisi</h3>
+                <p>Bağlantı gücü, abonenin dağıtım şirketiyle sözleşmesinde belirlenen maksimum güçtür. Genellikle kurulu güç × sabit katsayı ile belirlenir. Talep gücü, gerçek maksimum çekişi gösterir. Bağlantı gücü talep gücünden yüksek olmalıdır. Aksi halde aşım cezaları oluşur. Abone gücü arttıkça bağlantı bedeli de artar.</p>
+                <span class="badge">Abone</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Reaktif Güç ve cosφ Etkisi Talep Hesabında</h3>
+                <p>Talep gücü genellikle aktif güç (kW) cinsinden hesaplanır. Ancak trafo, kablo ve şalter seçiminde görünür güç (kVA) kullanılır. Görünür güç = Aktif güç / cosφ. cosφ düşükse görünür güç yükseleceğinden iletkenler ve trafo daha büyük seçilir. Kompanzasyon ile cosφ yükseltilerek talep gücü (kVA) düşürülebilir.</p>
+                <span class="badge">cosφ</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Gerilim Düşümü Hesabında Talep Gücünün Rolü</h3>
+                <p>Gerilim düşümü hesabı, talep gücü üzerinden yapılır. Kurulu güç değil, aynı anda çalışması beklenen güç (talep gücü) kullanılır. Özellikle uzun hatlarda, talep gücüne göre yapılan hesapla kablo kesiti belirlenir. Formül: ΔU = (P_talep × L) / (k × S × U). Talep gücü ne kadar doğru hesaplanırsa, kesit seçimi de o kadar sağlıklı olur.</p>
+                <span class="badge">Gerilim Düşümü</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Darbe Gerilim Düşümü ve Talep Gücü İlişkisi</h3>
+                <p>En büyük motorun kalkış akımı, talep gücü içinde ayrıca değerlendirilmelidir. Motor kalkış anında (genelde 5-7 katı akım) gerilim düşümü hesaplanır. Bu darbe gerilim düşümü %8-10'u geçmemelidir. Talep gücü hesabında bu motor yükü ayrı bir katsayı ile değil, direkt kalkış akımı ile değerlendirilir. Genellikle en büyük motor için ek kontrol yapılır.</p>
+                <span class="badge">Darbe</span>
+            </div>
+        </div>
+        
+        
+        
+        
+        
+        <h2 id="bolum-3" class="section-title"><i class="fas fa-gavel" style="margin-right: 10px;"></i> Yönetmelik, Dağıtım Şirketleri ve Karşılaştırmalı Tablo</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Dağıtım Şirketlerine Göre Farklı Talep Katsayıları</h3>
+                <p>UEDAŞ (Bursa, Balıkesir, Çanakkale, Yalova), AYEDAŞ (Anadolu Yakası), BEDAŞ (İstanbul Avrupa), CK Boğaziçi gibi dağıtım şirketlerinin talep katsayı tabloları birbirinden farklıdır. Örneğin UEDAŞ'ta 10 daire için 0.45 katsayı uygulanırken, AYEDAŞ'ta bu 0.50 olabilir. Proje yapılacak bölgenin dağıtım şirketinin güncel teknik şartnamesi dikkate alınmalıdır.</p>
+                <span class="badge">Dağıtım</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Elektrik İç Tesisleri Yönetmeliği Talep Gücü Yaklaşımı</h3>
+                <p>1984 tarihli Elektrik İç Tesisleri Yönetmeliği'nde talep gücü ile ilgili genel prensipler (eşzamanlılık katsayısı, yük grupları) tanımlanmıştır. Ancak güncel uygulamalarda dağıtım şirketlerinin yayınladığı daha detaylı tablolar kullanılır. 2023'te güncellenen taslak yönetmelikte talep katsayıları daha net tanımlanmış, enerji verimliliği kriterleri eklenmiştir.</p>
+                <span class="badge">Yönetmelik</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>EMO ve EPDK Talep Gücü Standartları</h3>
+                <p>EMO (EMO) mesleki denetim kılavuzlarında, talep gücü hesaplama yöntemleri ve örnek projeler yer alır. EPDK (Enerji Piyasası Düzenleme Kurumu) ise dağıtım şirketlerinin bağlantı görüşü formatlarını ve talep katsayılarının alt-üst limitlerini belirler. EPDK'nın son yönetmelik değişiklikleri takip edilmelidir.</p>
+                <span class="badge">EMO/EPDK</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Yenilenebilir Enerji Tesislerinde Talep Gücü Yaklaşımı</h3>
+                <p>GES veya RES projelerinde, tüketim tesisi (fabrika, çiftlik) için talep gücü normal yöntemlerle hesaplanır. Üretim tarafı ise ayrıdır. Ancak lisanssız üretimde, üretim gücü tüketim talep gücünü geçemez. Bu nedenle GES projesi yapmadan önce tesisin talep gücünün doğru hesaplanması, kurulacak GES gücünün belirlenmesinde kritiktir.</p>
+                <span class="badge">GES</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Jeneratör Boyutlandırmada Talep Gücü Kullanımı</h3>
+                <p>Jeneratör seçiminde, beslenecek kritik yüklerin talep gücü esas alınır. Jeneratör gücü ≥ Talep gücü × (1 + %20-30 yedek). Ayrıca en büyük motorun kalkış akımı jeneratörün anlık güç kapasitesini (genelde %200-300) aşmamalıdır. Jeneratör seçiminde talep gücü yanında, devreye girme sırası (step-by-step) da dikkate alınır.</p>
+                <span class="badge">Jeneratör</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Kompanzasyon Sonrası Talep Gücü Değişimi</h3>
+                <p>Kompanzasyon ile cosφ yükseltildiğinde, aktif güç (kW) sabit kalırken görünür güç (kVA) düşer. Talep gücü (kVA) = Aktif talep gücü (kW) / yeni cosφ. Bu nedenle trafo gücü seçiminde kompanzasyon sonrası görünür güç kullanılır. Ayrıca kompanzasyon panosu gücü de talep gücüne bağlı olarak hesaplanır (Q_c = P × (tanφ1 - tanφ2)).</p>
+                <span class="badge">Kompanzasyon</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Hatalı Talep Gücü Hesabının Sonuçları</h3>
+                <p>Talep gücü gereğinden düşük hesaplanırsa: Trafo küçük seçilir → aşırı yüklenir, ömrü kısalır, gerilim düşümü artar, sigortalar sık atar. Gereğinden yüksek hesaplanırsa: Trafo büyük seçilir → gereksiz yatırım, yüksek bağlantı bedeli, düşük yükte çalışma nedeniyle verimsizlik. Hatalı talep gücü ayrıca gerilim düşümü, kısa devre analizi ve enerji maliyetlerini de etkiler.</p>
+                <span class="badge">Hata</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Yazılım ve Excel ile Talep Gücü Hesaplama</h3>
+                <p>Profesyonel proje ofislerinde Excel tabloları (yük envanteri, katsayılar, otomatik toplam) kullanılır. Her yük grubu ayrı satırda listelenir, katsayı uygulanır, talep gücü otomatik hesaplanır. Simaris (Siemens), Ecodial (Schneider), Caneco gibi yazılımlar da talep gücü, trafo seçimi, gerilim düşümü ve kısa devre hesaplarını entegre yapar. Bu yazılımlar raporlama için de kullanılır.</p>
+                <span class="badge">Yazılım</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Güncel Değişiklikler ve 2025–2026 Uygulamaları</h3>
+                <p>2025-2026 döneminde, dağıtım şirketlerinin talep katsayı tablolarında güncellemeler olmuştur. Elektrikli araç şarj istasyonları, ısı pompaları, batarya depolama sistemleri gibi yeni yük tipleri için katsayılar tanımlanmıştır. EPDK'nın "Lisanssız Elektrik Üretimi Yönetmeliği"ndeki değişiklikler, talep gücü hesabını dolaylı etkilemektedir. Projelerde en güncel sirkülerler kullanılmalıdır.</p>
+                <span class="badge">2026</span>
+            </div>
+        </div>
+        
+        
+        
+        
+        
+        <h2 id="bolum-4" class="section-title"><i class="fas fa-table" style="margin-right: 10px;"></i> Örnek Proje Hesaplamaları ve Karşılaştırmalı Tablo</h2>
+        
+        <div class="comparison-table">
+            <div class="table-wrap"><table>
+                <thead>
+                    <tr>
+                        <th>Bina Tipi</th>
+                        <th>Kurulu Güç (kW)</th>
+                        <th>Hesap Yöntemi / Katsayı</th>
+                        <th>Talep Gücü (kW)</th>
+                        <th>Seçilen Trafo (kVA)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Konut (10 daire)</strong></td>
+                        <td>120 kW (10×12 kW)</td>
+                        <td>UEDAŞ tablosu: ilk 8 kW için %60, kalan için %40, ortak alanlar eklendi</td>
+                        <td>58.4 kW</td>
+                        <td>80 kVA</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ofis (500 m²)</strong></td>
+                        <td>65 kW</td>
+                        <td>Standart yükleme 100 VA/m² → 50 kW + ek yükler</td>
+                        <td>48 kW</td>
+                        <td>63 kVA</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Fabrika (2000 m²)</strong></td>
+                        <td>350 kW</td>
+                        <td>0.75 eşzamanlılık + kompanzasyon sonrası</td>
+                        <td>262 kW</td>
+                        <td>400 kVA</td>
+                    </tr>
+                    <tr>
+                        <td><strong>AVM (10.000 m²)</strong></td>
+                        <td>1200 kW</td>
+                        <td>Blok yöntem: mağazalar 0.7, ortak alan 0.9, soğutma 0.8</td>
+                        <td>820 kW</td>
+                        <td>1000 kVA</td>
+                    </tr>
+                </tbody>
+            </table></div>
+            <p style="margin-top: 15px; font-size: 0.9rem; color: #64748b;">* Tablodaki değerler örnek amaçlıdır. Kesin hesaplamalar için dağıtım şirketinin güncel katsayıları ve proje detayları kullanılmalıdır.</p>
+        </div>
+        
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Örnek Proje Hesaplamaları ve Karşılaştırmalı Tablo</h3>
+                <p>Yukarıdaki tabloda 4 farklı bina tipi için adım adım hesaplama karşılaştırması yapılmıştır. Konut hesabında UEDAŞ'ın kademeli katsayı yöntemi, ofiste standart VA/m² yöntemi, fabrikada eşzamanlılık katsayısı, AVM'de blok yöntem kullanılmıştır. Her projenin kendi özel koşullarına göre en uygun yöntem seçilmeli ve dağıtım şirketi onayı alınmalıdır.</p>
+                <span class="badge">Örnek</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Hızlı Hesaplama İpuçları</h3>
+                <p>Konutlarda: Daire başına 8-10 kW kurulu güç, 0.4-0.5 talep katsayısı. Ofislerde: m² başına 80-100 VA, 0.7-0.8 katsayı. Fabrikalarda: Kurulu gücün %70-80'i talep gücü. AVM'lerde: 120-150 VA/m², 0.7-0.8 katsayı. Bu değerler ön projelerde fikir verir, ancak kesin proje için yönetmelik ve dağıtım şirketi tabloları kullanılmalıdır.</p>
+                <span class="badge">İpucu</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Talep Gücü Hesabında Sık Yapılan Hatalar</h3>
+                <p>En sık yapılan hatalar: 1) Tüm yüklere aynı katsayı uygulamak (aydınlatma-priz ayrı olmalı). 2) Katsayıları dağıtım şirketi tablosundan değil, tahmini almak. 3) En büyük motor kalkış akımını hesaba katmamak. 4) Reaktif güç kompanzasyonunu dikkate almamak. 5) Gelecekteki yük artışını ihmal etmek. 6) Ortak alanları ayrı hesaplamamak.</p>
+                <span class="badge">Hata</span>
+            </div>
+        </div>
+        
+        
+
+        
+        
+        <section style="margin: 50px 0; text-align: center;">
+            <p style="font-style: italic; font-size: 1.2rem;">"Doğru hesaplanmış talep gücü, güvenli ve ekonomik bir elektrik tesisatının ilk adımıdır."</p>
+            <p style="margin-top: 20px;"><strong>Mir Elektrik Proje</strong> - 2007'den beri Bursa, Balıkesir, Çanakkale ve Yalova'da yetkili elektrik proje hizmeti. <br>📞 0546 252 2515 | ✉️ ebru@mirelektrikproje.com.tr | 📍 Doğanbey Mah. Burçin 3 İş Merkezi No:906 Osmangazi/Bursa</p>
+        </section>
+    </div>
+
+
+          </article>
+
+          <section style="margin: 3rem 0;">
+            <h2>İlgili Endüstriyel Proje Hizmetlerimiz</h2>
+            <div class="grid-2col">
+              
+            <div class="card-item">
+              <h3 class="card-title" style="font-size: 1.1rem;">Güç Artırımı, Trafo ve OG Projeleri</h3>
+              <p class="card-desc">Sözleşme gücü artırımı, trafo merkezi revizyonu ve UEDAŞ/OSB bağlantı projeleri.</p>
+              <a href="/hizmetler/guc-artirimi-trafo-og.html" class="card-link">Hizmet Detaylarını İnceleyin &rarr;</a>
+            </div>
+            
+            <div class="card-item">
+              <h3 class="card-title" style="font-size: 1.1rem;">Kompanzasyon ve Harmonik Filtre</h3>
+              <p class="card-desc">Reaktif ceza ve kondansatör rezonans riskine karşı filtreli kompanzasyon projesi.</p>
+              <a href="/hizmetler/kompanzasyon-ve-harmonik-filtre.html" class="card-link">Hizmet Detaylarını İnceleyin &rarr;</a>
+            </div>
+            
+            </div>
+          </section>
+
+          
+    <section class="sources-box" aria-label="Resmî Kaynaklar ve Yasal Dayanaklar">
+      <div class="sources-title">Resmî Kaynaklar ve Yasal Dayanaklar</div>
+      <ul class="sources-list">
+        <li><strong>Elektrik Tesisleri Proje Yönetmeliği</strong> (Enerji ve Tabii Kaynaklar Bakanlığı &ndash; 16.12.2009 / 27434) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12989&MevzuatTur=7&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>Elektrik Kuvvetli Akım Tesisleri Yönetmeliği</strong> (Resmî Gazete &ndash; 30.11.2000 / 24246) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4947&MevzuatTur=7&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>Binaların Yangından Korunması Hakkında Yönetmelik</strong> (Resmî Gazete / Çevre, Şehircilik ve İklim Değişikliği Bakanlığı &ndash; 19.12.2007 / 26735 (ve güncel değişiklikleri)) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=200712937&MevzuatTur=3&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>TS HD 60364 Alçak Gerilim Elektrik Tesisleri Standartları</strong> (Türk Standardları Enstitüsü (TSE) &ndash; TSE Teknik Standardı) &mdash; <a href="https://www.tse.org.tr" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li>
+      </ul>
+    </section>
+    
+
+          <section style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff; padding: 2.5rem 1.75rem; border-radius: var(--radius-lg); text-align: center; margin: 3rem 0;">
+            <h2 style="color: #ffffff; margin-top: 0;">Fabrikanız İçin Yerinde Teknik Keşif Talep Edin</h2>
+            <p style="color: #cbd5e1; max-width: 650px; margin: 0 auto 1.5rem;">
+              Tesisinizin revizyon, güç artırımı, as-built veya yangın algılama projeleri için doğrudan UEDAŞ yetkili proje ofisimizle görüşün.
+            </p>
+            <a href="/iletisim.html#teklif" class="btn-cta">Ücretsiz Keşif ve Teklif İsteyin &rarr;</a>
+          </section>
+        </div>
+        
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- 1. Kolon: Kurumsal Kimlik -->
+      <div class="footer-col">
+        <h4>Mir Elektrik Proje Ofisi</h4>
+        <p>Mevcut ve çalışan sanayi tesisleri, fabrikalar ve organize sanayi bölgeleri için UEDAŞ yetkili elektrik tesisat, güç artırımı, yangın algılama ve as-built revizyon proje ofisi.</p>
+        <p><em>Paket proje kapsamında elektrik, mekanik ve yangın söndürme projeleri uzman iş ortaklarımızla tek elden koordine edilir.</em></p>
+      </div>
+
+      <!-- 2. Kolon: Ana Hizmetler -->
+      <div class="footer-col">
+        <h4>Temel Proje Hizmetleri</h4>
+        <ul>
+          <li><a href="/hizmetler/topraklama-ve-paratoner-projesi.html">Topraklama ve Paratoner Projesi</a></li>
+          <li><a href="/hizmetler/guc-artirimi-trafo-og.html">Güç Artırımı, Trafo ve OG</a></li>
+          <li><a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html">Fabrika Elektrik Tesisat Projeleri</a></li>
+          <li><a href="/hizmetler/yangin-algilama-ve-ihbar.html">Yangın Algılama ve İhbar Projesi</a></li>
+          <li><a href="/hizmetler/itfaiye-onay-proje-dosyasi.html">İtfaiye Onay Proje Dosyası</a></li>
+          <li><a href="/hizmetler/as-built-projelendirme.html">As-Built Projelendirme</a></li>
+          <li><a href="/hizmetler/revizyon-projeleri.html">Revizyon Projeleri</a></li>
+          <li><a href="/hizmetler/makine-yerlesimi-elektrik-besleme.html">Makine Besleme Altyapısı</a></li>
+        </ul>
+      </div>
+
+      <!-- 3. Kolon: Sanayi & Bölge -->
+      <div class="footer-col">
+        <h4>OSB &amp; Mevzuat</h4>
+        <ul>
+          <li><a href="/osb/index.html">Hizmet Verilen Tüm OSB'ler</a></li>
+          <li><a href="/sektorler/index.html">Endüstriyel Sektörler</a></li>
+          <li><a href="/yonetmelik/index.html">Yönetmelik Kütüphanesi</a></li>
+          <li><a href="/blog/gerilim-dusumu-hesaplama-araci.html">Gerilim Düşümü Hesaplayıcı</a></li>
+          <li><a href="/pid-bedeli-hesaplama.html">PİD Bedeli Hesaplama Aracı</a></li>
+          <li><a href="/referanslar.html">Referans Projeler</a></li>
+        </ul>
+      </div>
+
+      <!-- 4. Kolon: İletişim & Kurumsal -->
+      <div class="footer-col">
+        <h4>İletişim &amp; Yasal</h4>
+        <ul>
+          <li><strong>Konum:</strong> Bursa &bull; Osmangazi</li>
+          <li><strong>Yetki:</strong> UEDAŞ Yetkili Elektrik Firması</li>
+          <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="/iletisim.html">İletişim Bilgileri</a></li>
+          <li><a href="/kvkk.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="/gizlilik.html">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; Mir Elektrik Proje Ofisi. Tüm hakları saklıdır. Yalnızca endüstriyel tesisler ve organize sanayi bölgeleri projelendirme hizmetleri sunulmaktadır.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Sabit Mobil İletişim Çubuğu -->
+<div class="mobile-action-bar" aria-label="Hızlı İletişim">
+  <div class="mobile-action-buttons">
+    <a href="tel:05462522515" class="btn-mobile btn-mobile-call" aria-label="Telefonla Arayın">&#128222; Ara</a>
+    <a href="https://wa.me/905462522515" class="btn-mobile btn-mobile-wa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp'tan Yazın">&#128172; WhatsApp</a>
+    <a href="/iletisim.html#teklif" class="btn-mobile btn-mobile-quote" aria-label="Teklif Formunu Açın">&#9997; Teklif Al</a>
+  </div>
+</div>
+
+<script src="/js/main.js" defer></script>
+
+</body>
+</html>

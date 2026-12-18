@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a192f">
+  <title>Sanayi Tesislerinde Temel Topraklama ve Eşpotansiyel Kuşaklama</title>
+  <meta name="description" content="Temel demiri topraklama irtibatları, çevre ihata iletkeni ve ana eşpotansiyel bara hesapları.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/temel-elektrik-hesaplamalari.html">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:title" content="Sanayi Tesislerinde Temel Topraklama ve Eşpotansiyel Kuşaklama">
+  <meta property="og:description" content="Temel demiri topraklama irtibatları, çevre ihata iletkeni ve ana eşpotansiyel bara hesapları.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/temel-elektrik-hesaplamalari.html">
+  <meta property="og:image" content="https://www.mirelektrikproje.com.tr/images/og-cover.jpg">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Mir Elektrik Proje Ofisi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sanayi Tesislerinde Temel Topraklama ve Eşpotansiyel Kuşaklama">
+  <meta name="twitter:description" content="Temel demiri topraklama irtibatları, çevre ihata iletkeni ve ana eşpotansiyel bara hesapları.">
+  <meta name="twitter:image" content="https://www.mirelektrikproje.com.tr/images/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23d97706' font-family='Arial,sans-serif' font-weight='bold' font-size='26'%3EM%C4%B0R%3C/text%3E%3C/svg%3E">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Sanayi Tesislerinde Temel Topraklama ve Eşpotansiyel Kuşaklama",
+  "description": "Temel demiri topraklama irtibatları, çevre ihata iletkeni ve ana eşpotansiyel bara hesapları.",
+  "image": "https://www.mirelektrikproje.com.tr/images/og-cover.jpg",
+  "datePublished": "2026-01-15",
+  "dateModified": "2026-12-09",
+  "author": {
+    "@type": "Organization",
+    "name": "Mir Elektrik Proje Ofisi"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mir Elektrik Proje Ofisi"
+  },
+  "mainEntityOfPage": "https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/temel-elektrik-hesaplamalari.html"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Ana Sayfa",
+      "item": "https://www.mirelektrikproje.com.tr/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Teknik Blog",
+      "item": "https://www.mirelektrikproje.com.tr/blog/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Sanayi Tesislerinde Temel Topraklama ve Eşpotansiyel Kuşaklama",
+      "item": "https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/temel-elektrik-hesaplamalari.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a href="#ana-icerik" class="skip-link">İçeriğe Atla</a>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a href="/index.html" class="brand-logo" aria-label="Mir Elektrik Proje Ofisi Ana Sayfa">
+      <span class="logo-badge">MİR</span>
+      <div class="brand-text">
+        <span class="brand-name">MİR ELEKTRİK</span>
+        <span class="brand-tagline">Proje Ofisi &bull; UEDAŞ Yetkili</span>
+      </div>
+    </a>
+
+    <button class="menu-toggle" aria-expanded="false" aria-label="Menüyü Aç/Kapat">
+      &#9776; Menü
+    </button>
+
+    <nav class="site-nav" aria-label="Ana Menü">
+      <ul class="nav-list">
+        <li><a href="/index.html" class="nav-link">Ana Sayfa</a></li>
+        
+        <li class="has-dropdown">
+          <a href="/hizmetler/index.html" class="nav-link" aria-haspopup="true">Hizmetler &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="/hizmetler/elektrik/index.html" class="dropdown-item"><strong>Elektrik Projeleri</strong></a>
+            <a href="/hizmetler/topraklama-ve-paratoner-projesi.html" class="dropdown-item">&bull; Topraklama ve Paratoner</a>
+            <a href="/hizmetler/guc-artirimi-trafo-og.html" class="dropdown-item">&bull; Güç Artırımı, Trafo &amp; OG</a>
+            <a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html" class="dropdown-item">&bull; Fabrika Elektrik Tesisat</a>
+            <a href="/hizmetler/kompanzasyon-ve-harmonik-filtre.html" class="dropdown-item">&bull; Kompanzasyon &amp; Harmonik</a>
+            
+            <a href="/hizmetler/yangin-itfaiye/index.html" class="dropdown-item"><strong>Yangın ve İtfaiye</strong></a>
+            <a href="/hizmetler/yangin-algilama-ve-ihbar.html" class="dropdown-item">&bull; Yangın Algılama &amp; İhbar</a>
+            <a href="/hizmetler/itfaiye-onay-proje-dosyasi.html" class="dropdown-item">&bull; İtfaiye Onay Dosyası</a>
+            <a href="/hizmetler/fabrika-yangin-guvenligi-paketi.html" class="dropdown-item">&bull; Yangın Güvenliği Paketi</a>
+
+            <a href="/hizmetler/revizyon-asbuilt/index.html" class="dropdown-item"><strong>Revizyon ve As-Built</strong></a>
+            <a href="/hizmetler/as-built-projelendirme.html" class="dropdown-item">&bull; As-Built Projelendirme</a>
+            <a href="/hizmetler/revizyon-projeleri.html" class="dropdown-item">&bull; Revizyon Projeleri</a>
+            <a href="/hizmetler/makine-yerlesimi-elektrik-besleme.html" class="dropdown-item">&bull; Makine Besleme Altyapısı</a>
+
+            <a href="/hizmetler/koordinasyon/index.html" class="dropdown-item"><strong>Proje Koordinasyonu &amp; Destek</strong></a>
+            <a href="/hizmetler/elektrik-mekanik-proje-koordinasyonu.html" class="dropdown-item">&bull; Elektrik-Mekanik Koordinasyon</a>
+            <a href="/hizmetler/yurt-disi-projeler-elektrik-cizimi.html" class="dropdown-item">&bull; Yurt Dışı Proje Çizimi</a>
+            <a href="/hizmetler/bursa-disi-firmalara-proje-destegi.html" class="dropdown-item">&bull; Bursa Dışı Proje Desteği</a>
+          </div>
+        </li>
+
+        <li><a href="/osb/index.html" class="nav-link">OSB'ler</a></li>
+        <li><a href="/sektorler/index.html" class="nav-link">Sektörler</a></li>
+
+        <li class="has-dropdown">
+          <a href="/blog/index.html" class="nav-link" aria-haspopup="true">Yönetmelik &amp; Blog &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="/yonetmelik/index.html" class="dropdown-item"><strong>Yönetmelik Kütüphanesi</strong></a>
+            <a href="/blog/index.html" class="dropdown-item">Teknik Makaleler</a>
+            <a href="/blog/gerilim-dusumu-hesaplama-araci.html" class="dropdown-item">Gerilim Düşümü Hesaplayıcı</a>
+            <a href="/pid-bedeli-hesaplama.html" class="dropdown-item">PİD Bedeli Hesaplama Aracı</a>
+          </div>
+        </li>
+
+        <li><a href="/iletisim.html" class="nav-link">İletişim</a></li>
+      </ul>
+
+      <a href="/iletisim.html#teklif" class="btn-cta">Teklif Al</a>
+    </nav>
+  </div>
+</header>
+
+
+  <main id="ana-icerik">
+    
+        <section class="page-hero">
+          <div class="container">
+            <div class="badge-tag">📘 YANGIN & TOPRAKLAMA &bull; MİR ELEKTRİK BİLGİ BANKASI</div>
+            <h1>Sanayi Tesislerinde Temel Topraklama ve Eşpotansiyel Kuşaklama</h1>
+            <p>Temel demiri topraklama irtibatları, çevre ihata iletkeni ve ana eşpotansiyel bara hesapları.</p>
+          </div>
+        </section>
+
+        <div class="container" style="margin-top: 2.25rem;">
+          <div class="breadcrumb">
+            <a href="/index.html">Ana Sayfa</a> &raquo;
+            <a href="/blog/index.html">Teknik Blog</a> &raquo;
+            <span>Sanayi Tesislerinde Temel Topraklama ve Eşpotansiyel Kuşaklama</span>
+          </div>
+
+          <div class="kisaca-box">
+            <div class="kisaca-title">Kısaca: Bu Rehber Ne Sağlar?</div>
+            <p>
+              Temel demiri topraklama irtibatları, çevre ihata iletkeni ve ana eşpotansiyel bara hesapları. Bu teknik inceleme, Bursa Organize Sanayi Bölgeleri ve endüstriyel tesis projelerinde yürürlükteki yönetmelikler çerçevesinde doğru teknik kararlar almanız için Mir Elektrik Proje Ofisi tarafından hazırlanmıştır.
+            </p>
+          </div>
+
+          
+    <nav class="toc-box" aria-label="İçindekiler">
+      <div class="toc-title">Bu Teknik Rehberde Neler Var?</div>
+      <ol class="toc-list">
+        <li><a href="#bolum-1">Güç Hesaplamaları (P, Q, S)</a></li><li><a href="#bolum-2">Kısa Devre Analizi</a></li><li><a href="#bolum-3">İletken ve Dağıtım Hesaplamaları [Uygulama Katmanı]</a></li><li><a href="#bolum-4">Koruma ve Güvenlik Sistemleri [Emniyet Katmanı]</a></li><li><a href="#bolum-5">Teknik Raporlama ve Standartlar [Dokümantasyon Katmanı]</a></li><li><a href="#bolum-6">As-Built Proje ve Saha Uyumluluk Kütüphanesi</a></li>
+      </ol>
+    </nav>
+    
+
+          <article class="article-body">
+            
+
+
+
+    <div class="container">
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="infographic-grid">
+            <div class="infographic-card">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxxrG1pvFO23-KYh22d_L1NrNln3E5JIuYV5UV0rNL2jXMziikaO_JqmSmjBOergBshQCqAlLtmqoGfyqlBz41zkCxkkQRJYHmzIcW5RJ5LO72OE2w5SK46jpqlnFFS1Rcr28GBut8uPPLvrvFaghEIpXlwfGO_diOcx1tNsT_AtGHOuSUml7KjQw6lmA/s320/y%C3%BCkselen%20katlar.jpg" alt="Temel elektrik hesaplamaları şeması" loading="lazy" decoding="async">
+                <div class="infographic-caption">Şekil 1: Elektrik hesaplamaları katmanlı yapı</div>
+            </div>
+        </div>
+        
+        
+        
+        
+        
+        <div style="background: white; border-radius: 32px; padding: 40px; margin: 40px 0; box-shadow: 0 10px 30px rgba(0,0,0,0.03);">
+            <p style="font-size: 1.1rem; margin-bottom: 20px;">Elektrik projelerinin güvenli, verimli ve yönetmeliklere uygun olabilmesi için bir dizi <strong>temel elektrik hesaplaması</strong> yapılması zorunludur. Bu hesaplamalar, projenin "olmazsa olmaz" matematiksel altlığını oluşturur ve hem tasarım aşamasında hem de uygulama sonrasında referans alınır.</p>
+            <p style="font-size: 1.1rem; margin-bottom: 20px;">Hesaplamalar katmanlı bir yapıda ele alınır: <strong>Güç hesaplamaları (P, Q, S)</strong> ile tesisin enerji ihtiyacı belirlenir, <strong>kısa devre analizi</strong> ile arıza anındaki dayanım kontrol edilir, <strong>kablo kesit tayini ve gerilim düşümü</strong> ile enerjinin kayıpsız iletilmesi sağlanır, <strong>topraklama ve yıldırımdan korunma</strong> hesapları ile can ve mal güvenliği temin edilir, <strong>aydınlatma hesapları</strong> ile konfor ve verimlilik optimize edilir.</p>
+            <p style="font-size: 1.1rem; margin-bottom: 20px;">Tüm bu hesaplamaların sonuçları, resmi makamlara (Belediye, UEDAŞ, EMO) sunulmak üzere <strong>teknik raporlar</strong> halinde düzenlenir. Bu rehberde, bir elektrik projesinde yapılması gereken temel hesaplamaları ve raporlama standartlarını kısa ve teknik cevaplarla bulabilirsiniz.</p>
+        </div>
+        
+        
+        <h2 id="bolum-1" class="section-title"><i class="fas fa-bolt" style="margin-right: 10px;"></i> Güç Hesaplamaları (P, Q, S)</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Güç Hesaplamaları (P, Q, S): Aktif, reaktif ve görünür güç arasındaki ilişki?</h3>
+                <p>Aktif güç (P) iş yapan güçtür (kW). Reaktif güç (Q) manyetik alan oluşturan güçtür (kVAr). Görünür güç (S) ise aktif ve reaktif gücün vektörel toplamıdır (kVA). Aralarındaki ilişki: $S^2 = P^2 + Q^2$ ve $P = S \cdot \cos\varphi$ ile ifade edilir.</p>
+                <span class="badge">Güç</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Güç Faktörü (Cosφ) Düzeltme: Tesisin verimliliğini artırmak için kompanzasyon ihtiyacı hesabı?</h3>
+                <p>Düşük güç faktörü, şebekeden daha fazla reaktif güç çekilmesine yol açar. Gerekli kompanzasyon gücü $Q_c = P \cdot (\tan\varphi_1 - \tan\varphi_2)$ formülüyle hesaplanır. Örneğin 100 kW tesis için cosφ 0.7'den 0.95'e çıkarılırken yaklaşık 65 kVAr kondansatör gerekir.</p>
+                <span class="badge">Kompanzasyon</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Talep Faktörü ve Eşzamanlılık Katsayısı: Binanın gerçekte ne kadar güç çekeceğinin tahmini?</h3>
+                <p>Tüm cihazlar aynı anda çalışmaz. Talep faktörü, kurulu gücün ne kadarının aynı anda kullanılacağını gösterir (0.5-0.8). Eşzamanlılık katsayısı ise farklı yük gruplarının aynı anda çalışma olasılığıdır. Bu katsayılarla proje gücü hesaplanır.</p>
+                <span class="badge">Talep</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-2" class="section-title"><i class="fas fa-bomb" style="margin-right: 10px;"></i> Kısa Devre Analizi</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Kısa Devre Analizi: Arıza anında sistemin dayanması gereken maksimum akım değerleri?</h3>
+                <p>Kısa devre anında akım aniden yükselir. Bu akımın tepe değeri, termik ve dinamik zorlanmalara neden olur. Analizle, panoların, şalterlerin ve kabloların bu akıma dayanıp dayanamayacağı kontrol edilir. Genelde simetrik ve asimetrik kısa devre akımları hesaplanır.</p>
+                <span class="badge">Kısa Devre</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Trafo Kaynaklı Kısa Devre Akımı: Şebeke girişindeki dinamik zorlanmaların hesabı?</h3>
+                <p>Trafo çıkışındaki kısa devre akımı, trafo gücüne ve kısa devre gerilimine (uk%) bağlıdır. Formül: $I_k = \frac{S_{trafo} \cdot 100}{\sqrt{3} \cdot U \cdot u_k\%}$. Örneğin 1000 kVA trafo, %6 uk ile 24 kA kısa devre akımı üretir.</p>
+                <span class="badge">Trafo</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Cihaz Dayanım Kapasiteleri (kA): Şalterlerin bu akımı kesip kesemeyeceğinin kontrolü?</h3>
+                <p>Her şalterin (kompakt şalter, minyatür kesici) bir kısa devre kesme kapasitesi (kA) vardır. Hesaplanan kısa devre akımı, şalterin kesme kapasitesinden düşük olmalıdır. Aksi halde şalter arızayı kesemez, kaynak yapar ve yangın çıkabilir.</p>
+                <span class="badge">Şalter</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-3" class="section-title"><i class="fas fa-ruler" style="margin-right: 10px;"></i> İletken ve Dağıtım Hesaplamaları [Uygulama Katmanı]</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Kablo Kesit Tayini: Akım taşıma kapasitesine göre güvenli iletken seçimi?</h3>
+                <p>Kablo kesiti, üzerinden geçen akımı ısınmadan taşıyabilmelidir. Her kablo tipi için belirli bir akım taşıma kapasitesi (I_taşıma) vardır. Seçilen kesit, yük akımından büyük olmalıdır. Ayrıca mekanik dayanım ve gerilim düşümü de kontrol edilir.</p>
+                <span class="badge">Kablo</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Ortam Sıcaklığı ve Isıl Etki: Kablonun döşendiği yere göre kapasitesinin düşürülmesi (K katsayıları)?</h3>
+                <p>Kabloların akım taşıma kapasitesi, ortam sıcaklığı 30°C için verilir. Daha yüksek sıcaklıklarda bu değer düşer. Ayrıca toprakta, havada, boru içinde veya kablo tavasında döşenme durumuna göre indirgeme katsayıları uygulanır. Bu katsayılar IEC 60364 standardında tablolar halinde verilir.</p>
+                <span class="badge">Isıl</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Gerilim Düşümü (%e): Enerjinin kaynaktan yüke giderken yolda kaybolmaması için mesafe kontrolü?</h3>
+                <p>Gerilim düşümü, kablo boyunca oluşan voltaj kaybıdır. İzin verilen maksimum değer %1-5 arasındadır (yük tipine göre). Hesaplanan değer bu sınırı aşarsa kablo kesiti büyütülür veya besleme noktası yakınlaştırılır.</p>
+                <span class="badge">Gerilim Düşümü</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Üç Fazlı Sistemlerde Gerilim Düşümü Formülü?</h3>
+                <div class="formula">$\frac{100 \cdot P \cdot L}{k \cdot S \cdot U^2}$</div>
+                <p>P: güç (kW), L: mesafe (m), S: kesit (mm²), U: faz-faz gerilimi (V), k: iletken sabiti (bakır için 56). Bu formülle gerilim düşümü yüzdesi hesaplanır. Genellikle bu değerin %1-2 arasında kalması istenir.</p>
+                <span class="badge">Formül</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Akım Taşıma Kapasiteleri: Kablonun toprakta, tavada veya boruda olmasına göre değişen limitler?</h3>
+                <p>Kablo döşeme şekli, ısı dağılımını etkiler. Toprak altında döşenen kablo daha iyi soğurken, boru içindeki kablo daha çok ısınır. Her döşeme tipi için indirgeme katsayıları (K) kullanılır. Örneğin 3x4 mm² NYY kablo tavada 35 A akım taşırken toprakta 42 A taşır.</p>
+                <span class="badge">Taşıma</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-4" class="section-title"><i class="fas fa-shield-alt" style="margin-right: 10px;"></i> Koruma ve Güvenlik Sistemleri [Emniyet Katmanı]</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Topraklama Sistemi Tasarımı: Hata akımlarının güvenle toprağa iletilmesi?</h3>
+                <p>Topraklama sistemi, arıza anında oluşan kaçak akımı toprağa güvenle aktarır. Amaç, dokunma gerilimlerini güvenli seviyeye indirmektir. Topraklama direnci (R) olabildiğince düşük olmalıdır (genelde ≤ 2-10 Ω).</p>
+                <span class="badge">Topraklama</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Toprak Özgül Direnci Ölçümü: Toprağın iletkenlik yapısının analizi?</h3>
+                <p>Topraklama hesabına başlamadan önce toprağın özgül direnci (ρ) ölçülür. Wenner metodu ile 4 elektrot toprağa çakılır, aralarındaki direnç ölçülür. Formül: $ρ = 2 \cdot π \cdot a \cdot R$ (a: elektrot aralığı, R: ölçülen direnç). Değer toprak tipine göre 10-10000 Ωm arasında değişir.</p>
+                <span class="badge">Özdirenç</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Elektrot ve Şerit Hesabı: İstenen direnç değerini $(R \le 2 \Omega)$ sağlamak için gereken malzeme miktarı?</h3>
+                <p>Bir topraklama çubuğunun direnci $R = \frac{ρ}{2 \cdot π \cdot L} \cdot \ln(\frac{4L}{d})$ ile hesaplanır. Birden çok çubuk paralel bağlanarak toplam direnç düşürülür. Şerit elektrotlarda ise boy ve derinliğe göre hesap yapılır. Amaç, standartlarda belirtilen direnç değerine ulaşmaktır.</p>
+                <span class="badge">Elektrot</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Toprak Özgül Direnci Analizi: Wenner metodu ile toprağın özdirencinin belirlenmesi (ρ)?</h3>
+                <p>Wenner metodunda 4 eşit aralıklı elektrot dizilir. Dıştakilerden akım verilir, içtekilerden gerilim ölçülür. Ölçülen R değeri ile özdirenç $ρ = 2πaR$ formülüyle hesaplanır (a: elektrot aralığı). Bu değer topraklama sisteminin tasarımında kullanılır.</p>
+                <span class="badge">Wenner</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Topraklama Yayılma Direnci Hesabı: Çubuk, şerit veya levha elektrotlar için direnç formülleri?</h3>
+                <p>Dikey çubuk için $R = \frac{ρ}{2πL} \ln \frac{4L}{d}$, yatay şerit için $R = \frac{ρ}{2πL} \ln \frac{2L^2}{wd}$, levha için $R = \frac{ρ}{4r}$ (r eşdeğer yarıçap). Birden çok elektrot kullanılıyorsa paralel bağlantı formülleriyle toplam direnç hesaplanır.</p>
+                <span class="badge">Yayılma</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Dokunma ve Adım Gerilimi Kontrolü: Arıza anında insan sağlığı için güvenli gerilim sınırlarının $(U_{L})$ hesabı?</h3>
+                <p>Dokunma gerilimi, bir insanın eliyle dokunduğu metal gövde ile ayakları arasındaki gerilimdir. Adım gerilimi ise iki ayak arasındaki gerilimdir. IEC 61936 standardında bu değerler, arıza süresine bağlı olarak (0.1-1 saniye için 80-200 V) sınırlandırılmıştır.</p>
+                <span class="badge">Gerilim</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Hata Döngü Empedansı $[Z_s]$: Koruma cihazlarının yeterli hızda açma yapıp yapmayacağının kontrolü?</h3>
+                <p>Hata döngü empedansı, arıza noktasından trafoya kadar olan devrenin empedansıdır. Bu değer, sigorta veya şalterin arıza akımını kesmesi için gerekli koşulu sağlar. $I_a ≤ U_0 / Z_s$ olmalıdır (Ia: koruma cihazının açma akımı).</p>
+                <span class="badge">Empedans</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Kaçak Akım Rölesi Selektivitesi: Ana pano ve tali panolar arasındaki eşik değer koordinasyonu?</h3>
+                <p>Selektivite, arıza olduğunda sadece arızalı bölgenin enerjisinin kesilmesidir. Ana pano 300 mA (yangın koruma), tali pano 30 mA (insan koruma) seçilerek kademeli koruma sağlanır. Ayrıca zaman gecikmeli (kısa süreli) rölelerle koordinasyon yapılır.</p>
+                <span class="badge">Selektivite</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Yıldırımdan Korunma Risk Analizi: IEC 62305 standardına göre binanın yıldırım risk seviyesinin belirlenmesi?</h3>
+                <p>IEC 62305'e göre yıldırım riski, binanın kullanım amacı, yapısal özellikleri, çevresel faktörler ve içindeki ekipmanların değerine göre hesaplanır. Risk seviyesi kabul edilebilir değerin üzerindeyse yıldırımdan korunma sistemi (LPS) zorunludur.</p>
+                <span class="badge">Risk</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Koruma Küresi ve Faraday Kafesi: Binanın geometrisine göre yakalama uçları yerleşimi?</h3>
+                <p>Yuvarlanan küre metodu (R=20-60 m) ile yakalama uçlarının koruma alanı belirlenir. Faraday kafesi prensibiyle çatı yüzeyine iletken ağ çekilir. Yüksek binalarda paratoner uçları, bina köşelerine ve çıkıntılı noktalara yerleştirilir.</p>
+                <span class="badge">Koruma Küresi</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Yuvarlanan Küre Metodu: Karmaşık çatı yapılarında yakalama uçlarının koruma alanlarının hesabı?</h3>
+                <p>Yuvarlanan küre metodu, çatı üzerinde sanal bir küre gezdirilir. Kürenin değdiği noktalar korumasız, değmediği noktalar koruma altındadır. Küre yarıçapı koruma seviyesine göre belirlenir (Seviye I için 20 m, Seviye IV için 60 m).</p>
+                <span class="badge">Yuvarlanan Küre</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Aşırı Gerilim Koruması (Parafudr): Tip 1, 2, 3 arasındaki farklar ve seçim kriterleri?</h3>
+                <p>Tip 1 parafudr, yıldırımın doğrudan etkisini (10/350 μs dalga) atlatır. Tip 2, ana pano girişinde anahtarlama ve indirekt etkileri (8/20 μs) sönümler. Tip 3 ise hassas cihazların yanında kullanılır. Seçim, bölgenin yıldırım yoğunluğuna göre yapılır.</p>
+                <span class="badge">Parafudr</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Parafudr Enerji Koordinasyonu: Tip-1, Tip-2 ve Tip-3 korumalar arasındaki kaskat bağlantı hesabı?</h3>
+                <p>Farklı tiplerdeki parafudrlar arasında mesafe bırakılarak (10-15 metre kablo) veya geçiş bobini kullanılarak enerji koordinasyonu sağlanır. Böylece yıldırım enerjisi kademeli olarak sönümlenir, hassas cihazlara ulaşan artık gerilim minimuma iner.</p>
+                <span class="badge">Koordinasyon</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Hata Akımı ve Kaçak Akım Koruma: İnsan çarpılmalarına karşı röle eşik değerleri (30mA / 300mA)?</h3>
+                <p>30 mA kaçak akım rölesi, insanları doğrudan temas (elektrik çarpması) riskine karşı korur. 300 mA kaçak akım rölesi ise yangın koruma amaçlıdır (kaçak akımın yangına yol açmasını önler). Her iki röle de Tip AC, A veya B olabilir.</p>
+                <span class="badge">Kaçak Akım</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Eşpotansiyel Bara Tasarımı: Tüm metal aksamların aynı potansiyele getirilmesi için iletken kesitleri?</h3>
+                <p>Ana eşpotansiyel baraya, tüm metal tesisat (su, doğalgaz, kalorifer), topraklama iletkenleri, bina donatıları bağlanır. İletken kesiti, tesisin ana besleme iletkeni kesitinin yarısı kadar ancak en az 6 mm², tercihen 10 mm² bakır olmalıdır.</p>
+                <span class="badge">Eşpotansiyel</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Statik Elektrik ve Deşarj Hesabı: Patlayıcı ortamlarda statik yükün güvenli tahliyesi?</h3>
+                <p>Patlayıcı ortamlar (ATEX bölgeleri) için statik elektriğin birikmesi önlenmelidir. Tüm iletken aksam topraklanır, iletken olmayan yüzeyler antistatik malzeme seçilir. Yıldırma hızı, toz fırtınası gibi statik üreteçler hesaplanarak gerekli önlemler alınır.</p>
+                <span class="badge">Statik</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-5" class="section-title"><i class="fas fa-file-alt" style="margin-right: 10px;"></i> Teknik Raporlama ve Standartlar [Dokümantasyon Katmanı]</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Proje Pafta Düzeni: Teknik çizimlerin standartlara uygun yerleşimi?</h3>
+                <p>Teknik paftalar, TS 12674'e göre düzenlenir. Antet, lejant, ölçek, kuzey işareti, revizyon tablosu gibi standart öğeleri içermelidir. Pafta boyutları genelde A3 veya A4 olur. Çizimler, okunabilir ve anlaşılır olmalı, gereksiz detaylardan kaçınılmalıdır.</p>
+                <span class="badge">Pafta</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Lejant ve Sembol Listesi: Çizimdeki işaretlerin uluslararası standarttaki karşılıkları?</h3>
+                <p>Lejant, çizimde kullanılan tüm sembollerin ne anlama geldiğini açıklar. Semboller IEC 60617 standardına uygun olmalıdır. Priz, anahtar, armatür, pano, sigorta, şalter gibi tüm elemanlar lejantta gösterilir. Bu, projenin herkes tarafından aynı şekilde anlaşılmasını sağlar.</p>
+                <span class="badge">Lejant</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Gerilim Düşümü ve Isınma Raporu: Kabloların güvenli sınırlar içinde olduğunun yazılı beyanı?</h3>
+                <p>Bu raporda, her bir kablo hattı için gerilim düşümü hesapları (genelde %1-2) ve akım taşıma kapasitesi kontrolleri tablo halinde sunulur. Kabloların ısınma limitleri (maksimum işletme sıcaklığı) aşılmadığı beyan edilir. Rapor, proje müellifi tarafından imzalanır.</p>
+                <span class="badge">Isınma</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Kısa Devre Dayanım Raporu: Panoların ve şalterlerin arıza anındaki mekanik dayanımı?</h3>
+                <p>Bu raporda, panoların kısa devre anında maruz kaldığı dinamik (tepe akımı) ve termik (I²t) zorlanmalar hesaplanır. Seçilen şalterlerin, kesicilerin ve baraların bu zorlanmalara dayanabildiği (kA cinsinden) belgelenir. Pano tip test raporları bu beyana eklenir.</p>
+                <span class="badge">Kısa Devre</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Aydınlatma Hesap Raporu: Dialux veya benzeri yazılımlarla yapılan lüks seviyesi analizleri?</h3>
+                <p>Aydınlatma raporu, Dialux veya Relux yazılımlarıyla hazırlanır. Her mahal için ortalama aydınlık düzeyi (lx), düzgünlük (uniformity) ve kamaşma indeksi (UGR) hesaplanır. TS EN 12464-1'de belirtilen değerlerle karşılaştırılır ve uygunluk beyan edilir.</p>
+                <span class="badge">Aydınlatma</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Keşif, Metraj ve Teknik Şartname: Kullanılacak malzemelerin miktarı ve kalite standartları?</h3>
+                <p>Keşif ve metraj listesi, projede kullanılacak tüm malzemelerin (kablo, pano, armatür, priz, anahtar) miktarını birim fiyat analizine uygun şekilde listeler. Teknik şartname ise bu malzemelerin sahip olması gereken teknik özellikleri, test standartlarını ve montaj kurallarını tanımlar.</p>
+                <span class="badge">Metraj</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>İşletme ve Bakım (O&M;) El Kitabı: Tesisin periyodik test ve kontrol takviminin oluşturulması?</h3>
+                <p>O&M; el kitabı, tesisin güvenli ve verimli işletilmesi için gerekli talimatları içerir. Periyodik kontrollerin (topraklama ölçümü, kaçak akım testi, termal kamera kontrolü) hangi aralıklarla yapılacağı, bakım prosedürleri, yedek parça listeleri ve acil durum talimatları bu kitapta yer alır.</p>
+                <span class="badge">Bakım</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>As-Built Proje Hazırlığı: Uygulama sonrası sahadaki son durumun paftalara işlenmesi?</h3>
+                <p>As-built (uygulama sonrası) proje, sahada yapılan tüm değişiklikleri (kablo rotaları, pano yerleri, ekipman konumları) güncelleyerek son durumu gösterir. Bu proje, işletme ve bakım için temel referans belgedir. Resmi makamlara sunulan nihai projedir.</p>
+                <span class="badge">As-Built</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Yasal Mevzuat ve Yönetmelik Uyumu: EMO ve ETKB yönetmeliklerine tam bağlılık raporu?</h3>
+                <p>Projenin, Elektrik İç Tesisleri Yönetmeliği, Elektrik Tesislerinde Topraklamalar Yönetmeliği, Enerji Verimliliği Kanunu, EMO mesleki denetim şartları gibi tüm yasal mevzuata uygun olarak hazırlandığını beyan eden rapordur. Proje müellifi ve firma kaşesiyle onaylanır.</p>
+                <span class="badge">Mevzuat</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-6" class="section-title"><i class="fas fa-hard-hat" style="margin-right: 10px;"></i> As-Built Proje ve Saha Uyumluluk Kütüphanesi</h2>
+        
+        <h3 class="subsection-title">Saha Ölçümleri ve Fiziksel Doğrulama 📏</h3>
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Ekipman Konumlarının Kesinleşmesi: Inverter, pano ve trafo yerleşimlerinin koordinatlı teyidi?</h3>
+                <p>Uygulama sırasında ekipman yerleri değişebilir. As-built projede, tüm panoların, inverterların, trafoların son konumları koordinatlı olarak (rölöve) paftaya işlenir. Bu, ileride yapılacak bakım veya ek tesisat için hayati önem taşır.</p>
+                <span class="badge">Konum</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Kablo Rotalarının İşlenmesi: Tavaların ve yeraltı borularının geçtiği gerçek yolların paftaya aktarımı?</h3>
+                <p>Projede öngörülen kablo rotaları sahada birebir uygulanamayabilir. As-built projede, kullanılan kablo tavalarının, yeraltı borularının, duvar geçişlerinin gerçek güzergahlı ölçülerek paftaya eklenir. Bu, ileride yapılacak kazılarda altyapıya zarar verilmesini önler.</p>
+                <span class="badge">Rota</span>
+            </div>
+        </div>
+        
+        <h3 class="subsection-title">Elektriksel Bağlantı Güncellemeleri 🔌</h3>
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Nihai Tek Hat Şeması: Bağlantı noktalarındaki terminal numaralarına kadar tüm detayların güncellenmesi?</h3>
+                <p>Tek hat şeması, sahadaki son bağlantı durumuna göre güncellenir. Sigorta, şalter, kontaktör etiketleri, terminal numaraları, kablo etiketleri birebir işlenir. Bu şema, arıza durumunda en hızlı müdahale imkanı sağlar.</p>
+                <span class="badge">Tek Hat</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Dizi [String] Gruplamaları: Hangi panel grubunun hangi MPPT girişine bağlandığının saha numaralarıyla eşleşmesi?</h3>
+                <p>GES projelerinde, hangi panel dizisinin (string) hangi inverter girişine (MPPT) bağlandığı saha numaralarıyla kayıt altına alınır. Bu, performans takibi ve arıza tespiti için gereklidir. As-built projede bu eşleme tablo halinde verilir.</p>
+                <span class="badge">String</span>
+            </div>
+        </div>
+        
+        <h3 class="subsection-title">Test, Devreye Alma ve Kabul Raporları 📝</h3>
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>İzolasyon Direnci ve Süreklilik Testleri: Tesisin elektriksel güvenliğinin ölçüm raporları?</h3>
+                <p>Kurulum tamamlandıktan sonra tüm kabloların izolasyon direnci (DC ve AC) ölçülür (≥1 MΩ). Koruma iletkenlerinin sürekliliği test edilir. Bu testler, tesisin güvenliğini belgeleyen ve geçici kabul için zorunlu olan raporlardır.</p>
+                <span class="badge">İzolasyon</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Termal Analiz ve Etiketleme: Panolardaki ve ek yerlerindeki ısınma kontrollerinin as-built dosyasına eklenmesi?</h3>
+                <p>Termal kamera ile panolar, ek noktaları ve kablolar kontrol edilir, anormal ısınan noktalar tespit edilir. Tüm sigorta, şalter, kablo etiketlerinin doğru ve okunaklı olduğu kontrol edilir. Termal görüntüler ve etiketleme fotoğrafları as-built dosyasına eklenir.</p>
+                <span class="badge">Termal</span>
+            </div>
+        </div>
+        
+       
+
+        
+        
+        <section style="margin: 50px 0; text-align: center;">
+            <p style="font-style: italic; font-size: 1.2rem;">"Hesapları doğru yapılmış bir proje, güvenli ve uzun ömürlü bir tesisatın teminatıdır."</p>
+            <p style="margin-top: 20px;"><strong>Mir Elektrik Proje</strong> - 2007'den beri Bursa, Balıkesir, Çanakkale ve Yalova'da yetkili elektrik proje hizmeti. <br>📞 0546 252 2515 | ✉️ ebru@mirelektrikproje.com.tr | 📍 Doğanbey Mah. Burçin 3 İş Merkezi No:906 Osmangazi/Bursa</p>
+        </section>
+    </div>
+
+
+          </article>
+
+          <section style="margin: 3rem 0;">
+            <h2>İlgili Endüstriyel Proje Hizmetlerimiz</h2>
+            <div class="grid-2col">
+              
+            <div class="card-item">
+              <h3 class="card-title" style="font-size: 1.1rem;">Topraklama ve Paratoner Projesi</h3>
+              <p class="card-desc">Temel topraklama, eşpotansiyel bara ve TS EN 62305 paratoner koruma zonu projeleri.</p>
+              <a href="/hizmetler/topraklama-ve-paratoner-projesi.html" class="card-link">Hizmet Detaylarını İnceleyin &rarr;</a>
+            </div>
+            
+            <div class="card-item">
+              <h3 class="card-title" style="font-size: 1.1rem;">Fabrika Elektrik Tesisat Projeleri</h3>
+              <p class="card-desc">Sanayi yapıları için kuvvetli ve zayıf akım uygulama projeleri.</p>
+              <a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html" class="card-link">Hizmet Detaylarını İnceleyin &rarr;</a>
+            </div>
+            
+            </div>
+          </section>
+
+          
+    <section class="sources-box" aria-label="Resmî Kaynaklar ve Yasal Dayanaklar">
+      <div class="sources-title">Resmî Kaynaklar ve Yasal Dayanaklar</div>
+      <ul class="sources-list">
+        <li><strong>Elektrik Tesisleri Proje Yönetmeliği</strong> (Enerji ve Tabii Kaynaklar Bakanlığı &ndash; 16.12.2009 / 27434) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12989&MevzuatTur=7&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>Elektrik Kuvvetli Akım Tesisleri Yönetmeliği</strong> (Resmî Gazete &ndash; 30.11.2000 / 24246) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4947&MevzuatTur=7&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>Binaların Yangından Korunması Hakkında Yönetmelik</strong> (Resmî Gazete / Çevre, Şehircilik ve İklim Değişikliği Bakanlığı &ndash; 19.12.2007 / 26735 (ve güncel değişiklikleri)) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=200712937&MevzuatTur=3&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>TS HD 60364 Alçak Gerilim Elektrik Tesisleri Standartları</strong> (Türk Standardları Enstitüsü (TSE) &ndash; TSE Teknik Standardı) &mdash; <a href="https://www.tse.org.tr" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li>
+      </ul>
+    </section>
+    
+
+          <section style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff; padding: 2.5rem 1.75rem; border-radius: var(--radius-lg); text-align: center; margin: 3rem 0;">
+            <h2 style="color: #ffffff; margin-top: 0;">Fabrikanız İçin Yerinde Teknik Keşif Talep Edin</h2>
+            <p style="color: #cbd5e1; max-width: 650px; margin: 0 auto 1.5rem;">
+              Tesisinizin revizyon, güç artırımı, as-built veya yangın algılama projeleri için doğrudan UEDAŞ yetkili proje ofisimizle görüşün.
+            </p>
+            <a href="/iletisim.html#teklif" class="btn-cta">Ücretsiz Keşif ve Teklif İsteyin &rarr;</a>
+          </section>
+        </div>
+        
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- 1. Kolon: Kurumsal Kimlik -->
+      <div class="footer-col">
+        <h4>Mir Elektrik Proje Ofisi</h4>
+        <p>Mevcut ve çalışan sanayi tesisleri, fabrikalar ve organize sanayi bölgeleri için UEDAŞ yetkili elektrik tesisat, güç artırımı, yangın algılama ve as-built revizyon proje ofisi.</p>
+        <p><em>Paket proje kapsamında elektrik, mekanik ve yangın söndürme projeleri uzman iş ortaklarımızla tek elden koordine edilir.</em></p>
+      </div>
+
+      <!-- 2. Kolon: Ana Hizmetler -->
+      <div class="footer-col">
+        <h4>Temel Proje Hizmetleri</h4>
+        <ul>
+          <li><a href="/hizmetler/topraklama-ve-paratoner-projesi.html">Topraklama ve Paratoner Projesi</a></li>
+          <li><a href="/hizmetler/guc-artirimi-trafo-og.html">Güç Artırımı, Trafo ve OG</a></li>
+          <li><a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html">Fabrika Elektrik Tesisat Projeleri</a></li>
+          <li><a href="/hizmetler/yangin-algilama-ve-ihbar.html">Yangın Algılama ve İhbar Projesi</a></li>
+          <li><a href="/hizmetler/itfaiye-onay-proje-dosyasi.html">İtfaiye Onay Proje Dosyası</a></li>
+          <li><a href="/hizmetler/as-built-projelendirme.html">As-Built Projelendirme</a></li>
+          <li><a href="/hizmetler/revizyon-projeleri.html">Revizyon Projeleri</a></li>
+          <li><a href="/hizmetler/makine-yerlesimi-elektrik-besleme.html">Makine Besleme Altyapısı</a></li>
+        </ul>
+      </div>
+
+      <!-- 3. Kolon: Sanayi & Bölge -->
+      <div class="footer-col">
+        <h4>OSB &amp; Mevzuat</h4>
+        <ul>
+          <li><a href="/osb/index.html">Hizmet Verilen Tüm OSB'ler</a></li>
+          <li><a href="/sektorler/index.html">Endüstriyel Sektörler</a></li>
+          <li><a href="/yonetmelik/index.html">Yönetmelik Kütüphanesi</a></li>
+          <li><a href="/blog/gerilim-dusumu-hesaplama-araci.html">Gerilim Düşümü Hesaplayıcı</a></li>
+          <li><a href="/pid-bedeli-hesaplama.html">PİD Bedeli Hesaplama Aracı</a></li>
+          <li><a href="/referanslar.html">Referans Projeler</a></li>
+        </ul>
+      </div>
+
+      <!-- 4. Kolon: İletişim & Kurumsal -->
+      <div class="footer-col">
+        <h4>İletişim &amp; Yasal</h4>
+        <ul>
+          <li><strong>Konum:</strong> Bursa &bull; Osmangazi</li>
+          <li><strong>Yetki:</strong> UEDAŞ Yetkili Elektrik Firması</li>
+          <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="/iletisim.html">İletişim Bilgileri</a></li>
+          <li><a href="/kvkk.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="/gizlilik.html">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; Mir Elektrik Proje Ofisi. Tüm hakları saklıdır. Yalnızca endüstriyel tesisler ve organize sanayi bölgeleri projelendirme hizmetleri sunulmaktadır.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Sabit Mobil İletişim Çubuğu -->
+<div class="mobile-action-bar" aria-label="Hızlı İletişim">
+  <div class="mobile-action-buttons">
+    <a href="tel:05462522515" class="btn-mobile btn-mobile-call" aria-label="Telefonla Arayın">&#128222; Ara</a>
+    <a href="https://wa.me/905462522515" class="btn-mobile btn-mobile-wa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp'tan Yazın">&#128172; WhatsApp</a>
+    <a href="/iletisim.html#teklif" class="btn-mobile btn-mobile-quote" aria-label="Teklif Formunu Açın">&#9997; Teklif Al</a>
+  </div>
+</div>
+
+<script src="/js/main.js" defer></script>
+
+</body>
+</html>

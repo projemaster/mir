@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Admin ve sistem dosyalarini engelle
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /classes/
+Disallow: /backup/
+Disallow: /test/
+Disallow: /private/
+Disallow: /logs/
+
+# Site Haritasi
+Sitemap: https://www.mirelektrikproje.com.tr/sitemap.xml

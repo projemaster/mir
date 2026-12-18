@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a192f">
+  <title>Gerilim Düşümü Hesaplama Aracı | Mir Elektrik</title>
+  <meta name="description" content="Tek faz ve üç faz sanayi tesisatları için online gerilim düşümü (%e), bakır/alüminyum kablo kesiti ve akım taşıma kapasitesi hesaplama aracı.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.mirelektrikproje.com.tr/blog/gerilim-dusumu-hesaplama-araci.html">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:title" content="Gerilim Düşümü Hesaplama Aracı | Mir Elektrik">
+  <meta property="og:description" content="Tek faz ve üç faz sanayi tesisatları için online gerilim düşümü (%e), bakır/alüminyum kablo kesiti ve akım taşıma kapasitesi hesaplama aracı.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.mirelektrikproje.com.tr/blog/gerilim-dusumu-hesaplama-araci.html">
+  <meta property="og:image" content="https://www.mirelektrikproje.com.tr/images/og-cover.jpg">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Mir Elektrik Proje Ofisi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gerilim Düşümü Hesaplama Aracı | Mir Elektrik">
+  <meta name="twitter:description" content="Tek faz ve üç faz sanayi tesisatları için online gerilim düşümü (%e), bakır/alüminyum kablo kesiti ve akım taşıma kapasitesi hesaplama aracı.">
+  <meta name="twitter:image" content="https://www.mirelektrikproje.com.tr/images/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23d97706' font-family='Arial,sans-serif' font-weight='bold' font-size='26'%3EM%C4%B0R%3C/text%3E%3C/svg%3E">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Gerilim Düşümü Hesaplama Aracı | Mir Elektrik",
+  "description": "Tek faz ve üç faz sanayi tesisatları için online gerilim düşümü (%e), bakır/alüminyum kablo kesiti ve akım taşıma kapasitesi hesaplama aracı.",
+  "url": "https://www.mirelektrikproje.com.tr/blog/gerilim-dusumu-hesaplama-araci.html",
+  "applicationCategory": "EngineeringApplication"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Ana Sayfa",
+      "item": "https://www.mirelektrikproje.com.tr/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Yönetmelik & Blog",
+      "item": "https://www.mirelektrikproje.com.tr/blog/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Gerilim Düşümü Hesaplama Aracı",
+      "item": "https://www.mirelektrikproje.com.tr/blog/gerilim-dusumu-hesaplama-araci.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Elektrik İç Tesisleri Yönetmeliği'ne göre gerilim düşümü sınırı nedir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aydınlatma devrelerinde maksimum %3, motor ve kuvvet devrelerinde (makine beslemelerinde) ise maksimum %5 gerilim düşümüne izin verilir; fabrika tasarımlarında genellikle %1.5-%3 aralığı hedeflenir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bakır ve alüminyum kablo iletken katsayısı (k) kaç alınır?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "20°C referansında bakır (Cu) iletken için k=56, alüminyum (Al) iletken için ise k=34-35 katsayısı kullanılır."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a href="#ana-icerik" class="skip-link">İçeriğe Atla</a>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a href="/index.html" class="brand-logo" aria-label="Mir Elektrik Proje Ofisi Ana Sayfa">
+      <span class="logo-badge">MİR</span>
+      <div class="brand-text">
+        <span class="brand-name">MİR ELEKTRİK</span>
+        <span class="brand-tagline">Proje Ofisi &bull; UEDAŞ Yetkili</span>
+      </div>
+    </a>
+
+    <button class="menu-toggle" aria-expanded="false" aria-label="Menüyü Aç/Kapat">
+      &#9776; Menü
+    </button>
+
+    <nav class="site-nav" aria-label="Ana Menü">
+      <ul class="nav-list">
+        <li><a href="/index.html" class="nav-link">Ana Sayfa</a></li>
+        
+        <li class="has-dropdown">
+          <a href="/hizmetler/index.html" class="nav-link" aria-haspopup="true">Hizmetler &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="/hizmetler/elektrik/index.html" class="dropdown-item"><strong>Elektrik Projeleri</strong></a>
+            <a href="/hizmetler/topraklama-ve-paratoner-projesi.html" class="dropdown-item">&bull; Topraklama ve Paratoner</a>
+            <a href="/hizmetler/guc-artirimi-trafo-og.html" class="dropdown-item">&bull; Güç Artırımı, Trafo &amp; OG</a>
+            <a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html" class="dropdown-item">&bull; Fabrika Elektrik Tesisat</a>
+            <a href="/hizmetler/kompanzasyon-ve-harmonik-filtre.html" class="dropdown-item">&bull; Kompanzasyon &amp; Harmonik</a>
+            
+            <a href="/hizmetler/yangin-itfaiye/index.html" class="dropdown-item"><strong>Yangın ve İtfaiye</strong></a>
+            <a href="/hizmetler/yangin-algilama-ve-ihbar.html" class="dropdown-item">&bull; Yangın Algılama &amp; İhbar</a>
+            <a href="/hizmetler/itfaiye-onay-proje-dosyasi.html" class="dropdown-item">&bull; İtfaiye Onay Dosyası</a>
+            <a href="/hizmetler/fabrika-yangin-guvenligi-paketi.html" class="dropdown-item">&bull; Yangın Güvenliği Paketi</a>
+
+            <a href="/hizmetler/revizyon-asbuilt/index.html" class="dropdown-item"><strong>Revizyon ve As-Built</strong></a>
+            <a href="/hizmetler/as-built-projelendirme.html" class="dropdown-item">&bull; As-Built Projelendirme</a>
+            <a href="/hizmetler/revizyon-projeleri.html" class="dropdown-item">&bull; Revizyon Projeleri</a>
+            <a href="/hizmetler/makine-yerlesimi-elektrik-besleme.html" class="dropdown-item">&bull; Makine Besleme Altyapısı</a>
+
+            <a href="/hizmetler/koordinasyon/index.html" class="dropdown-item"><strong>Proje Koordinasyonu &amp; Destek</strong></a>
+            <a href="/hizmetler/elektrik-mekanik-proje-koordinasyonu.html" class="dropdown-item">&bull; Elektrik-Mekanik Koordinasyon</a>
+            <a href="/hizmetler/yurt-disi-projeler-elektrik-cizimi.html" class="dropdown-item">&bull; Yurt Dışı Proje Çizimi</a>
+            <a href="/hizmetler/bursa-disi-firmalara-proje-destegi.html" class="dropdown-item">&bull; Bursa Dışı Proje Desteği</a>
+          </div>
+        </li>
+
+        <li><a href="/osb/index.html" class="nav-link">OSB'ler</a></li>
+        <li><a href="/sektorler/index.html" class="nav-link">Sektörler</a></li>
+
+        <li class="has-dropdown">
+          <a href="/blog/index.html" class="nav-link" aria-haspopup="true">Yönetmelik &amp; Blog &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="/yonetmelik/index.html" class="dropdown-item"><strong>Yönetmelik Kütüphanesi</strong></a>
+            <a href="/blog/index.html" class="dropdown-item">Teknik Makaleler</a>
+            <a href="/blog/gerilim-dusumu-hesaplama-araci.html" class="dropdown-item">Gerilim Düşümü Hesaplayıcı</a>
+            <a href="/pid-bedeli-hesaplama.html" class="dropdown-item">PİD Bedeli Hesaplama Aracı</a>
+          </div>
+        </li>
+
+        <li><a href="/iletisim.html" class="nav-link">İletişim</a></li>
+      </ul>
+
+      <a href="/iletisim.html#teklif" class="btn-cta">Teklif Al</a>
+    </nav>
+  </div>
+</header>
+
+
+  <main id="ana-icerik">
+    
+    <section class="page-hero">
+      <div class="container">
+        <div class="badge-tag">⚡ ENDÜSTRİYEL HESAPLAMA ARACI &bull; TS HD 60364 / İÇ TESİSAT</div>
+        <h1>Gerilim Düşümü Hesaplama Aracı</h1>
+        <p>
+          Fabrika ve üretim hatlarındaki tek fazlı ve üç fazlı besleme kabloları için yüzde gerilim düşümü (%e), minimum kablo kesiti ve akım değerlerini anında hesaplayın.
+        </p>
+      </div>
+    </section>
+
+    <div class="container" style="margin-top: 2.25rem;">
+      <div class="breadcrumb">
+        <a href="/index.html">Ana Sayfa</a> &raquo;
+        <a href="/blog/index.html">Blog</a> &raquo;
+        <span>Gerilim Düşümü Hesaplama Aracı</span>
+      </div>
+
+      <div class="kisaca-box">
+        <div class="kisaca-title">Kısaca: Gerilim Düşümü Neden Önemlidir?</div>
+        <p>
+          Uzun kablo güzergâhına sahip organize sanayi tesislerinde kablo kesiti yalnızca akım taşıma kapasitesine (amper) göre seçilirse hat sonunda voltaj düşer; CNC tezgâhları alarm verir ve motorlar aşırı ısınır. Bu araçla ön kontrol yapabilir; UEDAŞ/OSB onaylı resmi proje hesaplarınız için ofisimizle iletişime geçebilirsiniz.
+        </p>
+      </div>
+
+      <div style="background: #ffffff; border: 1px solid var(--c-border-subtle); border-radius: var(--radius-lg); padding: 2rem; box-shadow: var(--shadow-md); margin: 2rem 0;">
+        <div class="calculator-tabs" role="tablist">
+          <button type="button" class="calculator-tab active" onclick="showCalcTab(event, 'uc-faz')">Üç Faz (380/400V)</button>
+          <button type="button" class="calculator-tab" onclick="showCalcTab(event, 'tek-faz')">Tek Faz (220/230V)</button>
+          <button type="button" class="calculator-tab" onclick="showCalcTab(event, 'kesit-hesapla')">Gerekli Kesit Bul</button>
+          <button type="button" class="calculator-tab" onclick="showCalcTab(event, 'akim-hesapla')">Akımdan Düşüm</button>
+        </div>
+
+        <!-- ÜÇ FAZ -->
+        <div id="uc-faz" class="calculator-content active">
+          <h2 style="margin-top: 0;">Üç Fazlı (Trifaze) Gerilim Düşümü Hesabı</h2>
+          <div class="calc-form-grid">
+            <div class="calc-field">
+              <label for="uc-faz-l">Hat Uzunluğu (L) - metre</label>
+              <input type="number" id="uc-faz-l" value="150" min="1" step="1">
+            </div>
+            <div class="calc-field">
+              <label for="uc-faz-p">Aktif Güç (P) - kW</label>
+              <input type="number" id="uc-faz-p" value="20" min="0.1" step="0.1">
+            </div>
+            <div class="calc-field">
+              <label for="uc-faz-material">İletken Malzemesi</label>
+              <select id="uc-faz-material">
+                <option value="56">Bakır (k=56)</option>
+                <option value="34">Alüminyum (k=34)</option>
+              </select>
+            </div>
+            <div class="calc-field">
+              <label for="uc-faz-kesit">Kablo Kesiti (S) - mm²</label>
+              <select id="uc-faz-kesit">
+                <option value="1.5">1.5 mm²</option><option value="2.5">2.5 mm²</option><option value="4">4 mm²</option>
+                <option value="6">6 mm²</option><option value="10" selected>10 mm²</option><option value="16">16 mm²</option>
+                <option value="25">25 mm²</option><option value="35">35 mm²</option><option value="50">50 mm²</option>
+                <option value="70">70 mm²</option><option value="95">95 mm²</option><option value="120">120 mm²</option>
+                <option value="150">150 mm²</option><option value="185">185 mm²</option><option value="240">240 mm²</option>
+              </select>
+            </div>
+            <div class="calc-field">
+              <label for="uc-faz-gerilim">Hat Gerilimi (U) - V</label>
+              <select id="uc-faz-gerilim">
+                <option value="380">380 V</option>
+                <option value="400" selected>400 V</option>
+              </select>
+            </div>
+          </div>
+          <button type="button" class="btn-cta" onclick="hesaplaUcFaz()">Hesapla</button>
+          <div class="calc-results">
+            <div><div class="result-item-label">Gerilim Düşümü (V)</div><div class="result-value" id="uc-faz-v">-</div></div>
+            <div><div class="result-item-label">Gerilim Düşümü (%)</div><div class="result-value" id="uc-faz-yuzde">-</div></div>
+            <div><div class="result-item-label">Hat Akımı (I)</div><div class="result-value" id="uc-faz-akim">-</div></div>
+            <div><div class="result-item-label">Mevzuat Kontrolü</div><div class="result-value valid" id="uc-faz-durum">-</div></div>
+          </div>
+        </div>
+
+        <!-- TEK FAZ -->
+        <div id="tek-faz" class="calculator-content">
+          <h2 style="margin-top: 0;">Tek Fazlı (Monofaze) Gerilim Düşümü Hesabı</h2>
+          <div class="calc-form-grid">
+            <div class="calc-field">
+              <label for="tek-faz-l">Hat Uzunluğu (L) - metre</label>
+              <input type="number" id="tek-faz-l" value="40" min="1" step="1">
+            </div>
+            <div class="calc-field">
+              <label for="tek-faz-p">Aktif Güç (P) - kW</label>
+              <input type="number" id="tek-faz-p" value="5" min="0.1" step="0.1">
+            </div>
+            <div class="calc-field">
+              <label for="tek-faz-material">İletken Malzemesi</label>
+              <select id="tek-faz-material">
+                <option value="56">Bakır (k=56)</option>
+                <option value="34">Alüminyum (k=34)</option>
+              </select>
+            </div>
+            <div class="calc-field">
+              <label for="tek-faz-kesit">Kablo Kesiti (S) - mm²</label>
+              <select id="tek-faz-kesit">
+                <option value="1.5">1.5 mm²</option><option value="2.5">2.5 mm²</option><option value="4" selected>4 mm²</option>
+                <option value="6">6 mm²</option><option value="10">10 mm²</option><option value="16">16 mm²</option>
+                <option value="25">25 mm²</option><option value="35">35 mm²</option><option value="50">50 mm²</option>
+              </select>
+            </div>
+            <div class="calc-field">
+              <label for="tek-faz-gerilim">Faz-Nötr Gerilimi (Uo)</label>
+              <select id="tek-faz-gerilim">
+                <option value="220">220 V</option>
+                <option value="230" selected>230 V</option>
+              </select>
+            </div>
+          </div>
+          <button type="button" class="btn-cta" onclick="hesaplaTekFaz()">Hesapla</button>
+          <div class="calc-results">
+            <div><div class="result-item-label">Gerilim Düşümü (V)</div><div class="result-value" id="tek-faz-v">-</div></div>
+            <div><div class="result-item-label">Gerilim Düşümü (%)</div><div class="result-value" id="tek-faz-yuzde">-</div></div>
+            <div><div class="result-item-label">Hat Akımı (I)</div><div class="result-value" id="tek-faz-akim">-</div></div>
+            <div><div class="result-item-label">Mevzuat Kontrolü</div><div class="result-value valid" id="tek-faz-durum">-</div></div>
+          </div>
+        </div>
+
+        <!-- KESİT HESABI -->
+        <div id="kesit-hesapla" class="calculator-content">
+          <h2 style="margin-top: 0;">Hedef % Değerine Göre Standart Kesit Hesabı</h2>
+          <div class="calc-form-grid">
+            <div class="calc-field">
+              <label for="kesit-l">Hat Uzunluğu (L) - metre</label>
+              <input type="number" id="kesit-l" value="150" min="1" step="1">
+            </div>
+            <div class="calc-field">
+              <label for="kesit-p">Aktif Güç (P) - kW</label>
+              <input type="number" id="kesit-p" value="30" min="0.1" step="0.1">
+            </div>
+            <div class="calc-field">
+              <label for="kesit-material">İletken Malzemesi</label>
+              <select id="kesit-material">
+                <option value="56">Bakır (k=56)</option>
+                <option value="34">Alüminyum (k=34)</option>
+              </select>
+            </div>
+            <div class="calc-field">
+              <label for="kesit-hedef">Hedef Gerilim Düşümü (%)</label>
+              <input type="number" id="kesit-hedef" value="3" min="0.5" max="10" step="0.5">
+            </div>
+            <div class="calc-field">
+              <label for="kesit-tip">Sistem Tipi</label>
+              <select id="kesit-tip">
+                <option value="uc" selected>Üç Faz (400V)</option>
+                <option value="tek">Tek Faz (230V)</option>
+              </select>
+            </div>
+          </div>
+          <button type="button" class="btn-cta" onclick="hesaplaKesit()">Kesiti Bul</button>
+          <div class="calc-results">
+            <div><div class="result-item-label">Teorik Minimum Kesit</div><div class="result-value" id="kesit-gerekli">-</div></div>
+            <div><div class="result-item-label">Önerilen Standart Kesit</div><div class="result-value valid" id="kesit-onerilen">-</div></div>
+            <div><div class="result-item-label">Seçilen Kesitte Düşüm</div><div class="result-value" id="kesit-gd">-</div></div>
+          </div>
+        </div>
+
+        <!-- AKIMDAN HESAPLAMA -->
+        <div id="akim-hesapla" class="calculator-content">
+          <h2 style="margin-top: 0;">Akım (Amper) Değerinden Gerilim Düşümü Hesabı</h2>
+          <div class="calc-form-grid">
+            <div class="calc-field">
+              <label for="akim-l">Hat Uzunluğu (L) - metre</label>
+              <input type="number" id="akim-l" value="100" min="1" step="1">
+            </div>
+            <div class="calc-field">
+              <label for="akim-i">Akım (I) - Amper</label>
+              <input type="number" id="akim-i" value="50" min="0.1" step="0.1">
+            </div>
+            <div class="calc-field">
+              <label for="akim-material">İletken Malzemesi</label>
+              <select id="akim-material">
+                <option value="56">Bakır (k=56)</option>
+                <option value="34">Alüminyum (k=34)</option>
+              </select>
+            </div>
+            <div class="calc-field">
+              <label for="akim-kesit">Kablo Kesiti (S) - mm²</label>
+              <select id="akim-kesit">
+                <option value="4">4 mm²</option><option value="6">6 mm²</option><option value="10">10 mm²</option>
+                <option value="16" selected>16 mm²</option><option value="25">25 mm²</option><option value="35">35 mm²</option>
+                <option value="50">50 mm²</option><option value="70">70 mm²</option><option value="95">95 mm²</option><option value="120">120 mm²</option>
+              </select>
+            </div>
+            <div class="calc-field">
+              <label for="akim-tip">Sistem Tipi</label>
+              <select id="akim-tip">
+                <option value="uc" selected>Üç Faz (400V)</option>
+                <option value="tek">Tek Faz (230V)</option>
+              </select>
+            </div>
+          </div>
+          <button type="button" class="btn-cta" onclick="hesaplaAkim()">Hesapla</button>
+          <div class="calc-results">
+            <div><div class="result-item-label">Yaklaşık Güç (P)</div><div class="result-value" id="akim-guc">-</div></div>
+            <div><div class="result-item-label">Gerilim Düşümü (V)</div><div class="result-value" id="akim-v">-</div></div>
+            <div><div class="result-item-label">Gerilim Düşümü (%)</div><div class="result-value" id="akim-yuzde">-</div></div>
+            <div><div class="result-item-label">Durum</div><div class="result-value valid" id="akim-durum">-</div></div>
+          </div>
+        </div>
+      </div>
+
+      <article class="article-body">
+        <h2>Gerilim Düşümü Hesaplama Formülleri</h2>
+        <div class="formula">Tek Faz (Monofaze): %e = (200 &times; L &times; P) / (k &times; S &times; Uo&sup2;)</div>
+        <div class="formula">Üç Faz (Trifaze Dengeli Yük): %e = (100 &times; L &times; P) / (k &times; S &times; U&sup2;)</div>
+        <ul>
+          <li><strong>L:</strong> Hat uzunluğu (tek yön, metre)</li>
+          <li><strong>P:</strong> Aktif güç (kW)</li>
+          <li><strong>S:</strong> İletken kesiti (mm²)</li>
+          <li><strong>U / Uo:</strong> Hat gerilimi (380/400V faz-faz veya 220/230V faz-nötr)</li>
+          <li><strong>k:</strong> İletken katsayısı (Bakır için 56, Alüminyum için 34)</li>
+        </ul>
+
+        <h2>Standart Kablo Kesitleri ve Yaklaşık Akım Taşıma Değerleri</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kesit (mm²)</th><th>Bakır - Havada (A)</th><th>Bakır - Toprakta (A)</th><th>Alüminyum - Havada (A)</th><th>Alüminyum - Toprakta (A)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1.5</td><td>18</td><td>22</td><td>-</td><td>-</td></tr>
+              <tr><td>2.5</td><td>25</td><td>30</td><td>19</td><td>23</td></tr>
+              <tr><td>4</td><td>34</td><td>40</td><td>26</td><td>31</td></tr>
+              <tr><td>6</td><td>43</td><td>51</td><td>33</td><td>39</td></tr>
+              <tr><td>10</td><td>60</td><td>70</td><td>46</td><td>54</td></tr>
+              <tr><td>16</td><td>80</td><td>94</td><td>61</td><td>72</td></tr>
+              <tr><td>25</td><td>106</td><td>123</td><td>81</td><td>95</td></tr>
+              <tr><td>35</td><td>131</td><td>152</td><td>101</td><td>118</td></tr>
+              <tr><td>50</td><td>159</td><td>184</td><td>123</td><td>144</td></tr>
+              <tr><td>70</td><td>202</td><td>233</td><td>156</td><td>182</td></tr>
+              <tr><td>95</td><td>245</td><td>282</td><td>190</td><td>221</td></tr>
+              <tr><td>120</td><td>284</td><td>327</td><td>220</td><td>256</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size: 0.9rem; color: var(--c-slate-muted);">Not: Kesin proje hesabında kablo tavasındaki gruplama faktörü ve ortam sıcaklığı düzeltme katsayıları (derating) mutlaka uygulanmalıdır.</p>
+      </article>
+
+      <section class="faq-section">
+        <h2>Gerilim Düşümü Hakkında Sık Sorulanlar</h2>
+        <details class="faq-item"><summary class="faq-question">Elektrik İç Tesisleri Yönetmeliği'ne göre gerilim düşümü sınırı nedir?</summary><div class="faq-answer">Aydınlatma devrelerinde maksimum %3, motor ve kuvvet devrelerinde (makine beslemelerinde) ise maksimum %5 gerilim düşümüne izin verilir; fabrika tasarımlarında genellikle %1.5-%3 aralığı hedeflenir.</div></details>
+        <details class="faq-item"><summary class="faq-question">Bakır ve alüminyum kablo iletken katsayısı (k) kaç alınır?</summary><div class="faq-answer">20°C referansında bakır (Cu) iletken için k=56, alüminyum (Al) iletken için ise k=34-35 katsayısı kullanılır.</div></details>
+      </section>
+
+      
+    <section class="sources-box" aria-label="Resmî Kaynaklar ve Yasal Dayanaklar">
+      <div class="sources-title">Resmî Kaynaklar ve Yasal Dayanaklar</div>
+      <ul class="sources-list">
+        <li><strong>Elektrik Tesisleri Proje Yönetmeliği</strong> (Enerji ve Tabii Kaynaklar Bakanlığı &ndash; 16.12.2009 / 27434) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12989&MevzuatTur=7&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>TS HD 60364 Alçak Gerilim Elektrik Tesisleri Standartları</strong> (Türk Standardları Enstitüsü (TSE) &ndash; TSE Teknik Standardı) &mdash; <a href="https://www.tse.org.tr" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>UEDAŞ Dağıtım Şebekesi Teknik Bağlantı Şartları</strong> (Uludağ Elektrik Dağıtım A.Ş. &ndash; Kurum İçi Teknik Esaslar) &mdash; <a href="https://www.uedas.com.tr" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li>
+      </ul>
+    </section>
+    
+
+      <section style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff; padding: 2.75rem 1.75rem; border-radius: var(--radius-lg); text-align: center; margin: 3rem 0;">
+        <h2 style="color: #ffffff; margin-top: 0;">Fabrikanızın Hat ve Pano Hesaplarını Profesyonelce Hazırlayalım</h2>
+        <p style="color: #cbd5e1; max-width: 650px; margin: 0 auto 1.5rem;">Yeni makine hatları ve güç artırımı projelerinizde kablo kesit ve kısa devre hesaplarınızı UEDAŞ/OSB onayına hazır hale getirelim.</p>
+        <a href="/iletisim.html#teklif" class="btn-cta">Keşif ve Proje Teklifi İsteyin &rarr;</a>
+      </section>
+    </div>
+
+    <script>
+      function showCalcTab(event, tabId) {
+        document.querySelectorAll('.calculator-content').forEach(function(el){ el.classList.remove('active'); });
+        document.querySelectorAll('.calculator-tab').forEach(function(el){ el.classList.remove('active'); });
+        document.getElementById(tabId).classList.add('active');
+        event.currentTarget.classList.add('active');
+      }
+      function hesaplaTekFaz() {
+        var L = parseFloat(document.getElementById('tek-faz-l').value) || 0;
+        var P = parseFloat(document.getElementById('tek-faz-p').value) || 0;
+        var k = parseFloat(document.getElementById('tek-faz-material').value) || 56;
+        var S = parseFloat(document.getElementById('tek-faz-kesit').value) || 4;
+        var U = parseFloat(document.getElementById('tek-faz-gerilim').value) || 230;
+        var I = (P * 1000) / U;
+        var pct = (200 * L * P) / (k * S * U * U);
+        var dU = (pct / 100) * U;
+        document.getElementById('tek-faz-v').innerText = dU.toFixed(2) + ' V';
+        document.getElementById('tek-faz-yuzde').innerText = pct.toFixed(2) + '%';
+        document.getElementById('tek-faz-akim').innerText = I.toFixed(2) + ' A';
+        var st = document.getElementById('tek-faz-durum');
+        if (pct <= 5) { st.innerText = 'UYGUN (<=%5)'; st.className = 'result-value valid'; }
+        else { st.innerText = 'SINIR ÜSTÜ (>%5)'; st.className = 'result-value invalid'; }
+      }
+      function hesaplaUcFaz() {
+        var L = parseFloat(document.getElementById('uc-faz-l').value) || 0;
+        var P = parseFloat(document.getElementById('uc-faz-p').value) || 0;
+        var k = parseFloat(document.getElementById('uc-faz-material').value) || 56;
+        var S = parseFloat(document.getElementById('uc-faz-kesit').value) || 10;
+        var U = parseFloat(document.getElementById('uc-faz-gerilim').value) || 400;
+        var I = (P * 1000) / (1.732 * U);
+        var pct = (100 * L * P) / (k * S * U * U);
+        var dU = (pct / 100) * U;
+        document.getElementById('uc-faz-v').innerText = dU.toFixed(2) + ' V';
+        document.getElementById('uc-faz-yuzde').innerText = pct.toFixed(2) + '%';
+        document.getElementById('uc-faz-akim').innerText = I.toFixed(2) + ' A';
+        var st = document.getElementById('uc-faz-durum');
+        if (pct <= 5) { st.innerText = 'UYGUN (<=%5)'; st.className = 'result-value valid'; }
+        else { st.innerText = 'SINIR ÜSTÜ (>%5)'; st.className = 'result-value invalid'; }
+      }
+      function hesaplaKesit() {
+        var L = parseFloat(document.getElementById('kesit-l').value) || 0;
+        var P = parseFloat(document.getElementById('kesit-p').value) || 0;
+        var k = parseFloat(document.getElementById('kesit-material').value) || 56;
+        var hedef = parseFloat(document.getElementById('kesit-hedef').value) || 3;
+        var tip = document.getElementById('kesit-tip').value;
+        var U = (tip === 'tek') ? 230 : 400;
+        var katsayi = (tip === 'tek') ? 200 : 100;
+        var gerekliS = (katsayi * L * P) / (k * hedef * U * U);
+        var std = [1.5, 2.5, 4, 6, 10, 16, 25, 35, 50, 70, 95, 120, 150, 185, 240];
+        var sec = std.find(function(x){ return x >= gerekliS; }) || 240;
+        var pct = (katsayi * L * P) / (k * sec * U * U);
+        var dU = (pct / 100) * U;
+        document.getElementById('kesit-gerekli').innerText = gerekliS.toFixed(2) + ' mm²';
+        document.getElementById('kesit-onerilen').innerText = sec + ' mm²';
+        document.getElementById('kesit-gd').innerText = dU.toFixed(2) + ' V (' + pct.toFixed(2) + '%)';
+      }
+      function hesaplaAkim() {
+        var L = parseFloat(document.getElementById('akim-l').value) || 0;
+        var I = parseFloat(document.getElementById('akim-i').value) || 0;
+        var k = parseFloat(document.getElementById('akim-material').value) || 56;
+        var S = parseFloat(document.getElementById('akim-kesit').value) || 16;
+        var tip = document.getElementById('akim-tip').value;
+        var U = (tip === 'tek') ? 230 : 400;
+        var rho = (k === 56) ? 0.0178 : 0.0294;
+        var R = rho * L / S;
+        var dU = (tip === 'tek') ? 2 * I * R : 1.732 * I * R;
+        var pct = (dU / U) * 100;
+        var P = (tip === 'tek') ? (U * I / 1000) : (1.732 * U * I / 1000);
+        document.getElementById('akim-guc').innerText = P.toFixed(2) + ' kW';
+        document.getElementById('akim-v').innerText = dU.toFixed(2) + ' V';
+        document.getElementById('akim-yuzde').innerText = pct.toFixed(2) + '%';
+        var st = document.getElementById('akim-durum');
+        if (pct <= 5) { st.innerText = 'UYGUN (<=%5)'; st.className = 'result-value valid'; }
+        else { st.innerText = 'SINIR ÜSTÜ (>%5)'; st.className = 'result-value invalid'; }
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+        hesaplaUcFaz(); hesaplaTekFaz(); hesaplaKesit(); hesaplaAkim();
+      });
+    </script>
+    
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- 1. Kolon: Kurumsal Kimlik -->
+      <div class="footer-col">
+        <h4>Mir Elektrik Proje Ofisi</h4>
+        <p>Mevcut ve çalışan sanayi tesisleri, fabrikalar ve organize sanayi bölgeleri için UEDAŞ yetkili elektrik tesisat, güç artırımı, yangın algılama ve as-built revizyon proje ofisi.</p>
+        <p><em>Paket proje kapsamında elektrik, mekanik ve yangın söndürme projeleri uzman iş ortaklarımızla tek elden koordine edilir.</em></p>
+      </div>
+
+      <!-- 2. Kolon: Ana Hizmetler -->
+      <div class="footer-col">
+        <h4>Temel Proje Hizmetleri</h4>
+        <ul>
+          <li><a href="/hizmetler/topraklama-ve-paratoner-projesi.html">Topraklama ve Paratoner Projesi</a></li>
+          <li><a href="/hizmetler/guc-artirimi-trafo-og.html">Güç Artırımı, Trafo ve OG</a></li>
+          <li><a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html">Fabrika Elektrik Tesisat Projeleri</a></li>
+          <li><a href="/hizmetler/yangin-algilama-ve-ihbar.html">Yangın Algılama ve İhbar Projesi</a></li>
+          <li><a href="/hizmetler/itfaiye-onay-proje-dosyasi.html">İtfaiye Onay Proje Dosyası</a></li>
+          <li><a href="/hizmetler/as-built-projelendirme.html">As-Built Projelendirme</a></li>
+          <li><a href="/hizmetler/revizyon-projeleri.html">Revizyon Projeleri</a></li>
+          <li><a href="/hizmetler/makine-yerlesimi-elektrik-besleme.html">Makine Besleme Altyapısı</a></li>
+        </ul>
+      </div>
+
+      <!-- 3. Kolon: Sanayi & Bölge -->
+      <div class="footer-col">
+        <h4>OSB &amp; Mevzuat</h4>
+        <ul>
+          <li><a href="/osb/index.html">Hizmet Verilen Tüm OSB'ler</a></li>
+          <li><a href="/sektorler/index.html">Endüstriyel Sektörler</a></li>
+          <li><a href="/yonetmelik/index.html">Yönetmelik Kütüphanesi</a></li>
+          <li><a href="/blog/gerilim-dusumu-hesaplama-araci.html">Gerilim Düşümü Hesaplayıcı</a></li>
+          <li><a href="/pid-bedeli-hesaplama.html">PİD Bedeli Hesaplama Aracı</a></li>
+          <li><a href="/referanslar.html">Referans Projeler</a></li>
+        </ul>
+      </div>
+
+      <!-- 4. Kolon: İletişim & Kurumsal -->
+      <div class="footer-col">
+        <h4>İletişim &amp; Yasal</h4>
+        <ul>
+          <li><strong>Konum:</strong> Bursa &bull; Osmangazi</li>
+          <li><strong>Yetki:</strong> UEDAŞ Yetkili Elektrik Firması</li>
+          <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="/iletisim.html">İletişim Bilgileri</a></li>
+          <li><a href="/kvkk.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="/gizlilik.html">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; Mir Elektrik Proje Ofisi. Tüm hakları saklıdır. Yalnızca endüstriyel tesisler ve organize sanayi bölgeleri projelendirme hizmetleri sunulmaktadır.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Sabit Mobil İletişim Çubuğu -->
+<div class="mobile-action-bar" aria-label="Hızlı İletişim">
+  <div class="mobile-action-buttons">
+    <a href="tel:05462522515" class="btn-mobile btn-mobile-call" aria-label="Telefonla Arayın">&#128222; Ara</a>
+    <a href="https://wa.me/905462522515" class="btn-mobile btn-mobile-wa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp'tan Yazın">&#128172; WhatsApp</a>
+    <a href="/iletisim.html#teklif" class="btn-mobile btn-mobile-quote" aria-label="Teklif Formunu Açın">&#9997; Teklif Al</a>
+  </div>
+</div>
+
+<script src="/js/main.js" defer></script>
+
+</body>
+</html>

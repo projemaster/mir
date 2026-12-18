@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a192f">
+  <title>Endüstriyel Tesislerde Harmonik Analizi ve Filtreleme Raporu</title>
+  <meta name="description" content="Non-lineer yüklerin şebekeye etkileri, rezonans riski ve harmonik filtre seçimi.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/harmonik-analizi-filtreleme-gereklilik-raporu.html">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:title" content="Endüstriyel Tesislerde Harmonik Analizi ve Filtreleme Raporu">
+  <meta property="og:description" content="Non-lineer yüklerin şebekeye etkileri, rezonans riski ve harmonik filtre seçimi.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/harmonik-analizi-filtreleme-gereklilik-raporu.html">
+  <meta property="og:image" content="https://www.mirelektrikproje.com.tr/images/og-cover.jpg">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Mir Elektrik Proje Ofisi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Endüstriyel Tesislerde Harmonik Analizi ve Filtreleme Raporu">
+  <meta name="twitter:description" content="Non-lineer yüklerin şebekeye etkileri, rezonans riski ve harmonik filtre seçimi.">
+  <meta name="twitter:image" content="https://www.mirelektrikproje.com.tr/images/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23d97706' font-family='Arial,sans-serif' font-weight='bold' font-size='26'%3EM%C4%B0R%3C/text%3E%3C/svg%3E">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Endüstriyel Tesislerde Harmonik Analizi ve Filtreleme Raporu",
+  "description": "Non-lineer yüklerin şebekeye etkileri, rezonans riski ve harmonik filtre seçimi.",
+  "image": "https://www.mirelektrikproje.com.tr/images/og-cover.jpg",
+  "datePublished": "2026-01-15",
+  "dateModified": "2026-12-09",
+  "author": {
+    "@type": "Organization",
+    "name": "Mir Elektrik Proje Ofisi"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mir Elektrik Proje Ofisi"
+  },
+  "mainEntityOfPage": "https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/harmonik-analizi-filtreleme-gereklilik-raporu.html"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Ana Sayfa",
+      "item": "https://www.mirelektrikproje.com.tr/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Teknik Blog",
+      "item": "https://www.mirelektrikproje.com.tr/blog/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Endüstriyel Tesislerde Harmonik Analizi ve Filtreleme Raporu",
+      "item": "https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/harmonik-analizi-filtreleme-gereklilik-raporu.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a href="#ana-icerik" class="skip-link">İçeriğe Atla</a>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a href="/index.html" class="brand-logo" aria-label="Mir Elektrik Proje Ofisi Ana Sayfa">
+      <span class="logo-badge">MİR</span>
+      <div class="brand-text">
+        <span class="brand-name">MİR ELEKTRİK</span>
+        <span class="brand-tagline">Proje Ofisi &bull; UEDAŞ Yetkili</span>
+      </div>
+    </a>
+
+    <button class="menu-toggle" aria-expanded="false" aria-label="Menüyü Aç/Kapat">
+      &#9776; Menü
+    </button>
+
+    <nav class="site-nav" aria-label="Ana Menü">
+      <ul class="nav-list">
+        <li><a href="/index.html" class="nav-link">Ana Sayfa</a></li>
+        
+        <li class="has-dropdown">
+          <a href="/hizmetler/index.html" class="nav-link" aria-haspopup="true">Hizmetler &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="/hizmetler/elektrik/index.html" class="dropdown-item"><strong>Elektrik Projeleri</strong></a>
+            <a href="/hizmetler/topraklama-ve-paratoner-projesi.html" class="dropdown-item">&bull; Topraklama ve Paratoner</a>
+            <a href="/hizmetler/guc-artirimi-trafo-og.html" class="dropdown-item">&bull; Güç Artırımı, Trafo &amp; OG</a>
+            <a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html" class="dropdown-item">&bull; Fabrika Elektrik Tesisat</a>
+            <a href="/hizmetler/kompanzasyon-ve-harmonik-filtre.html" class="dropdown-item">&bull; Kompanzasyon &amp; Harmonik</a>
+            
+            <a href="/hizmetler/yangin-itfaiye/index.html" class="dropdown-item"><strong>Yangın ve İtfaiye</strong></a>
+            <a href="/hizmetler/yangin-algilama-ve-ihbar.html" class="dropdown-item">&bull; Yangın Algılama &amp; İhbar</a>
+            <a href="/hizmetler/itfaiye-onay-proje-dosyasi.html" class="dropdown-item">&bull; İtfaiye Onay Dosyası</a>
+            <a href="/hizmetler/fabrika-yangin-guvenligi-paketi.html" class="dropdown-item">&bull; Yangın Güvenliği Paketi</a>
+
+            <a href="/hizmetler/revizyon-asbuilt/index.html" class="dropdown-item"><strong>Revizyon ve As-Built</strong></a>
+            <a href="/hizmetler/as-built-projelendirme.html" class="dropdown-item">&bull; As-Built Projelendirme</a>
+            <a href="/hizmetler/revizyon-projeleri.html" class="dropdown-item">&bull; Revizyon Projeleri</a>
+            <a href="/hizmetler/makine-yerlesimi-elektrik-besleme.html" class="dropdown-item">&bull; Makine Besleme Altyapısı</a>
+
+            <a href="/hizmetler/koordinasyon/index.html" class="dropdown-item"><strong>Proje Koordinasyonu &amp; Destek</strong></a>
+            <a href="/hizmetler/elektrik-mekanik-proje-koordinasyonu.html" class="dropdown-item">&bull; Elektrik-Mekanik Koordinasyon</a>
+            <a href="/hizmetler/yurt-disi-projeler-elektrik-cizimi.html" class="dropdown-item">&bull; Yurt Dışı Proje Çizimi</a>
+            <a href="/hizmetler/bursa-disi-firmalara-proje-destegi.html" class="dropdown-item">&bull; Bursa Dışı Proje Desteği</a>
+          </div>
+        </li>
+
+        <li><a href="/osb/index.html" class="nav-link">OSB'ler</a></li>
+        <li><a href="/sektorler/index.html" class="nav-link">Sektörler</a></li>
+
+        <li class="has-dropdown">
+          <a href="/blog/index.html" class="nav-link" aria-haspopup="true">Yönetmelik &amp; Blog &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="/yonetmelik/index.html" class="dropdown-item"><strong>Yönetmelik Kütüphanesi</strong></a>
+            <a href="/blog/index.html" class="dropdown-item">Teknik Makaleler</a>
+            <a href="/blog/gerilim-dusumu-hesaplama-araci.html" class="dropdown-item">Gerilim Düşümü Hesaplayıcı</a>
+            <a href="/pid-bedeli-hesaplama.html" class="dropdown-item">PİD Bedeli Hesaplama Aracı</a>
+          </div>
+        </li>
+
+        <li><a href="/iletisim.html" class="nav-link">İletişim</a></li>
+      </ul>
+
+      <a href="/iletisim.html#teklif" class="btn-cta">Teklif Al</a>
+    </nav>
+  </div>
+</header>
+
+
+  <main id="ana-icerik">
+    
+        <section class="page-hero">
+          <div class="container">
+            <div class="badge-tag">📘 HESAPLAMALAR & ARAÇLAR &bull; MİR ELEKTRİK BİLGİ BANKASI</div>
+            <h1>Endüstriyel Tesislerde Harmonik Analizi ve Filtreleme Raporu</h1>
+            <p>Non-lineer yüklerin şebekeye etkileri, rezonans riski ve harmonik filtre seçimi.</p>
+          </div>
+        </section>
+
+        <div class="container" style="margin-top: 2.25rem;">
+          <div class="breadcrumb">
+            <a href="/index.html">Ana Sayfa</a> &raquo;
+            <a href="/blog/index.html">Teknik Blog</a> &raquo;
+            <span>Endüstriyel Tesislerde Harmonik Analizi ve Filtreleme Raporu</span>
+          </div>
+
+          <div class="kisaca-box">
+            <div class="kisaca-title">Kısaca: Bu Rehber Ne Sağlar?</div>
+            <p>
+              Non-lineer yüklerin şebekeye etkileri, rezonans riski ve harmonik filtre seçimi. Bu teknik inceleme, Bursa Organize Sanayi Bölgeleri ve endüstriyel tesis projelerinde yürürlükteki yönetmelikler çerçevesinde doğru teknik kararlar almanız için Mir Elektrik Proje Ofisi tarafından hazırlanmıştır.
+            </p>
+          </div>
+
+          
+    <nav class="toc-box" aria-label="İçindekiler">
+      <div class="toc-title">Bu Teknik Rehberde Neler Var?</div>
+      <ol class="toc-list">
+        <li><a href="#bolum-1">Harmonik Analizi ve Filtreleme Gereklilik Raporu</a></li><li><a href="#bolum-2">1. Harmoniklerin Temel Kavramları ve Matematiksel Tanımı</a></li><li><a href="#bolum-3">2. Doğrusal Olmayan Yükler ve Harmonik Kaynakları</a></li><li><a href="#bolum-4">3. Harmoniklerin Elektrik Sistemine Olumsuz Etkileri</a></li><li><a href="#bolum-5">4. Harmonik Limitleri ve İlgili Standartlar</a></li><li><a href="#bolum-6">5. Harmonik Ölçümü ve Analiz Yöntemleri</a></li><li><a href="#bolum-7">6. Harmonik Filtreleme Yöntemleri ve Filtre Tipleri</a></li><li><a href="#bolum-8">7. Filtre Tasarımı ve Hesaplama Örnekleri</a></li><li><a href="#bolum-9">8. Harmonik Filtreleme Gereklilik Raporu (Örnek Şablon)</a></li><li><a href="#bolum-10">9. Saha Uygulamaları ve Vaka Çalışmaları</a></li><li><a href="#bolum-11">10. İlgili Standartlar ve Yönetmelikler</a></li><li><a href="#bolum-12">11. Harmonik Analizi ve Filtreleme Hakkında Sık Sorulan Sorular</a></li>
+      </ol>
+    </nav>
+    
+
+          <article class="article-body">
+            
+
+
+
+
+    
+    
+
+    <main class="main-content">
+        
+        <div class="blog-cover">
+            <img src="/images/og-cover.jpg" alt="Harmonik Analizi ve Filtreleme Gereklilik Raporu" loading="lazy" decoding="async">
+        </div>
+
+        
+        <h2 id="bolum-1" class="blog-title">Harmonik Analizi ve <span>Filtreleme Gereklilik</span> Raporu</h2>
+        
+        
+
+        
+        <div class="definition-box">
+            <h4>📖 Tanım: Harmonik Nedir ve Neden Analiz Edilir?</h4>
+            <p><strong>Harmonikler</strong>, temel frekansın (50 Hz veya 60 Hz) tam sayı katları olan sinyallerdir. Doğrusal olmayan yükler (frekans konvertörleri, UPS'ler, LED sürücüler, kaynak makineleri) tarafından üretilirler ve akım ile gerilim dalga formunun bozulmasına neden olurlar. <strong>Harmonik analizi</strong>, bu bozulmaların kaynağını, genliğini ve frekans spektrumunu belirleyerek, sistemin güç kalitesini değerlendirme ve gerekli filtreleme önlemlerini belirleme sürecidir [citation:1].</p>
+        </div>
+
+        
+        <h2 id="bolum-2">1. Harmoniklerin Temel Kavramları ve Matematiksel Tanımı</h2>
+        
+        <h3>1.1. Fourier Analizi ve Harmonik Bileşenler</h3>
+        <p>Periyodik bir dalga formu, Fourier serileri ile temel frekans ve onun katları olan sinüzoidal bileşenlerin toplamı olarak ifade edilebilir [citation:2]:</p>
+        
+        <div class="formula-box">
+            <strong>f(t) = A₀ + Σ Aₙ · sin(nωt + φₙ)</strong>
+            <p>(n = 1, 2, 3, ...)</p>
+        </div>
+        
+        <p>Burada:</p>
+        <ul>
+            <li><strong>A₀</strong> = DC bileşen (genellikle 0)</li>
+            <li><strong>Aₙ</strong> = n. harmonik bileşenin genliği</li>
+            <li><strong>n</strong> = Harmonik derecesi (1: temel frekans, 2: 100 Hz, 3: 150 Hz, ...)</li>
+            <li><strong>ω</strong> = Temel açısal frekans (2πf)</li>
+            <li><strong>φₙ</strong> = n. harmoniğin faz açısı</li>
+        </ul>
+        
+        <h4>1.1.1. Tek ve Çift Dereceli Harmonikler</h4>
+        <ul>
+            <li><strong>Tek harmonikler (3., 5., 7., 9....):</strong> Simetrik dalga formlarında baskındır. Üç fazlı sistemlerde en problemli harmoniklerdir (özellikle 5. ve 7.).</li>
+            <li><strong>Çift harmonikler (2., 4., 6....):</strong> Genellikle asimetrik yükler veya arıza durumlarında oluşur. Seviyeleri düşüktür.</li>
+            <li><strong>3. harmonik ve katları (150 Hz, 300 Hz...):</strong> Üç fazlı sistemlerde nötr hattında birikir ve aşırı nötr akımına neden olur. "Üçüncü harmonik" veya "triplen" harmonikler olarak adlandırılır [citation:3].</li>
+        </ul>
+        
+        <h3>1.2. Toplam Harmonik Bozulma (THD)</h3>
+        <p>THD, dalga formundaki toplam bozulma miktarını yüzde olarak ifade eden en yaygın güç kalitesi göstergesidir [citation:4].</p>
+        
+        <div class="formula-box">
+            <strong>THD = (√(Σ Aₙ²) / A₁) · 100%</strong>
+            <p>(n ≥ 2 için)</p>
+        </div>
+        
+        <p>Burada:</p>
+        <ul>
+            <li><strong>THD</strong> = Toplam Harmonik Bozulma (Total Harmonic Distortion)</li>
+            <li><strong>Aₙ</strong> = n. harmoniğin genliği (rms)</li>
+            <li><strong>A₁</strong> = Temel bileşenin genliği (rms)</li>
+        </ul>
+        
+        <p>THD iki farklı şekilde ifade edilir:</p>
+        <ul>
+            <li><strong>THD<sub>V</sub> (Gerilim THD'si):</strong> Gerilim dalga formundaki bozulma. Genellikle %5 - %8 arası sınırlar hedeflenir.</li>
+            <li><strong>THD<sub>I</sub> (Akım THD'si):</strong> Akım dalga formundaki bozulma. Yükün tipine göre %5 ile tam + arasında değişebilir.</li>
+        </ul>
+        
+        <h3>1.3. Harmonik Spektrumu (Frekans Domeni Analizi)</h3>
+        <p>Harmonik spektrumu, her bir harmonik bileşenin genliğini gösteren bir grafiktir. Bu analiz, baskın harmoniklerin hangi frekanslarda olduğunu belirleyerek filtre tasarımına yön verir. Örneğin, 6-darbeli bir konvertör tipik olarak 5., 7., 11. ve 13. harmonikleri üretir [citation:5].</p>
+        
+        <div class="table-container">
+            <div class="table-wrap"><table>
+                <thead>
+                    <tr>
+                        <th>Harmonik Kaynağı</th>
+                        <th>Baskın Harmonikler</th>
+                        <th>Karakteristik Özellik</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>6-darbeli konvertör (VFD)</td><td>5., 7., 11., 13.</td><td>n = 6k ± 1 (k=1,2,3...)</td></tr>
+                    <tr><td>12-darbeli konvertör</td><td>11., 13., 23., 25.</td><td>Daha düşük THD, büyük güçlerde tercih edilir</td></tr>
+                    <tr><td>Ark fırınları</td><td>2., 3., 4., 5., 7.</td><td>Geniş bant, değişken, interharmonikler içerir</td></tr>
+                    <tr><td>LED sürücüler (tek faz)</td><td>3., 5., 7., 9.</td><td>THD<sub>I</sub> tam 'ü geçebilir</td></tr>
+                    <tr><td>UPS (kesintisiz güç kaynağı)</td><td>5., 7., 11., 13.</td><td>Girişte konvertör, çıkışta inverter</td></tr>
+                    <tr><td>Kaynak makineleri</td><td>2., 3., 4., 5.</td><td>Değişken yük, düzensiz harmonik spektrumu</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+        <p style="font-size: 0.9rem; text-align: center;">Tablo 1: Farklı yük tipleri için baskın harmonik spektrumları [citation:3]</p>
+        
+        
+        <h2 id="bolum-3">2. Doğrusal Olmayan Yükler ve Harmonik Kaynakları</h2>
+        
+        <h3>2.1. Endüstriyel Tesislerde Harmonik Kaynakları</h3>
+        <p>Endüstriyel tesislerde harmoniklerin başlıca kaynakları şunlardır [citation:1][citation:6]:</p>
+        <ul>
+            <li><strong>Frekans Konvertörleri (VFD - Değişken Frekans Sürücüleri):</strong> Motor hız kontrolünde kullanılır. İçlerindeki doğrultucu devreleri nedeniyle en büyük harmonik kaynaklarındandır. 6-darbeli konvertörlerde THD<sub>I</sub> %30-50 seviyelerine ulaşabilir.</li>
+            <li><strong>Kesintisiz Güç Kaynakları (UPS):</strong> Bilgisayar sistemleri, veri merkezleri ve kritik yüklerin beslenmesinde kullanılır. Çift çevrimli (online) UPS'ler hem girişte hem çıkışta harmonik üretir.</li>
+            <li><strong>Ark Fırınları ve Direnç Kaynak Makineleri:</strong> Çok yüksek akımlar çeken, değişken ve düzensiz harmonik spektrumuna sahip yüklerdir.</li>
+            <li><strong>DC Motor Sürücüleri (Tristörlü Doğrultucular):</strong> Kontrollü doğrultma işlemi sırasında harmonik üretir.</li>
+            <li><strong>Transformatörler:</strong> Doyma bölgesinde çalıştırıldıklarında (aşırı gerilim veya düşük frekansta) harmonik üretebilirler.</li>
+        </ul>
+        
+        <h3>2.2. Ticari ve Konut Binalarında Harmonik Kaynakları</h3>
+        <ul>
+            <li><strong>LED Aydınlatma Sürücüleri:</strong> Özellikle kalitesiz sürücülerde THD<sub>I</sub> tam 'ün üzerine çıkabilir. Toplu kullanımda nötr hattında aşırı akıma neden olur [citation:3].</li>
+            <li><strong>Bilgisayar Güç Kaynakları (SMPS - Switch Mode Power Supply):</strong> Ofis binalarında en yaygın harmonik kaynağıdır.</li>
+            <li><strong>Klima ve Soğutma Sistemleri:</strong> Kompresör kontrolü için kullanılan inverter sürücüler harmonik üretir.</li>
+            <li><strong>Asansör ve Yürüyen Merdiven Motor Sürücüleri:</strong> Hız kontrolü için VFD kullanır.</li>
+            <li><strong>Fotovoltaik (Güneş) İnverterler:</strong> Şebekeye bağlı sistemlerde, inverter çıkışında harmonik üretimi olabilir.</li>
+        </ul>
+        
+        <h3>2.3. Harmoniklerin Karakteristik Özellikleri</h3>
+        <ul>
+            <li><strong>5. harmonik (250 Hz):</strong> Negatif bileşenli, motorlarda ters yönde döner alan oluşturur.</li>
+            <li><strong>7. harmonik (350 Hz):</strong> Pozitif bileşenli, motorlarda aynı yönde döner alan oluşturur.</li>
+            <li><strong>11. ve 13. harmonik (550 Hz, 650 Hz):</strong> Daha yüksek frekanslı, genlikleri daha düşüktür.</li>
+            <li><strong>3. harmonik (150 Hz):</strong> Sıfır bileşenli, nötr hattında toplanır. Tek fazlı yüklerde baskındır.</li>
+        </ul>
+        
+        
+        <h2 id="bolum-4">3. Harmoniklerin Elektrik Sistemine Olumsuz Etkileri</h2>
+        
+        <h3>3.1. Trafolarda Etkiler</h3>
+        <ul>
+            <li><strong>İlave kayıplar (Eddy akımı ve histerezis kayıpları):</strong> Harmonikler nedeniyle trafo çekirdeğinde ek ısınma oluşur.</li>
+            <li><strong>Deri etkisi nedeniyle sargı direncinin artması:</strong> Yüksek frekanslı harmonikler, iletkenin etkin direncini artırır.</li>
+            <li><strong>Kapasite düşümü:</strong> Harmonikli yüklerde trafo, anma gücünün altında kullanılmalıdır (derating). K faktörlü transformatörler harmonikli yükler için tasarlanmıştır.</li>
+        </ul>
+        
+        <h3>3.2. Kablolarda Etkiler</h3>
+        <ul>
+            <li><strong>Nötr hattında aşırı akım:</strong> Özellikle 3. harmonik ve katları, üç fazlı sistemlerde nötr hattında faz akımlarından daha yüksek akımlara neden olabilir.</li>
+            <li><strong>İlave ısınma:</strong> Deri etkisi ve yakınlık etkisi nedeniyle kablolarda ek ısınma oluşur.</li>
+            <li><strong>Yalıtım ömrünün kısalması:</strong> Aşırı ısınma, yalıtım malzemesinin ömrünü azaltır [citation:9].</li>
+        </ul>
+        
+        <h3>3.3. Motor ve Jeneratörlerde Etkiler</h3>
+        <ul>
+            <li><strong>Tork dalgalanmaları:</strong> Negatif bileşenli harmonikler (5., 11., ...) motor milinde ters yönde tork oluşturarak titreşime neden olur.</li>
+            <li><strong>İlave ısınma:</strong> Harmonik akımları, motor sargılarında ek kayıplara yol açar.</li>
+            <li><strong>Verim düşüşü:</strong> Harmonikli beslemede motor verimi düşer.</li>
+        </ul>
+        
+        <h3>3.4. Kompanzasyon Sistemlerinde Rezonans Riski</h3>
+        <p>Bu, harmoniklerin en tehlikeli etkilerinden biridir. Kompanzasyon kondansatörleri ile sistem empedansı arasında paralel veya seri rezonans oluşabilir [citation:2][citation:6].</p>
+        
+        <div class="formula-box">
+            <strong>f<sub>r</sub> = 1 / (2π√(L·C))</strong>
+        </div>
+        
+        <p>Eğer rezonans frekansı, baskın bir harmonik frekansına (örneğin 250 Hz - 5. harmonik) yakınsa, akım ve gerilim aşırı derecede yükselir. Bu durum şunlara yol açabilir:</p>
+        <ul>
+            <li>Kondansatör patlamaları</li>
+            <li>Sigortaların gereksiz yere atması</li>
+            <li>Aşırı gerilimler nedeniyle diğer cihazların zarar görmesi</li>
+            <li>Sistemin tamamen devre dışı kalması</li>
+        </ul>
+        
+        <div class="warning-box">
+            <h4>KRİTİK UYARI: Rezonans Riski</h4>
+            <p>Kompanzasyon kondansatörleri, harmonik kaynakları ile rezonansa girerek yüksek akımlara ve kondansatör patlamalarına neden olabilir. Bu nedenle, harmonikli ortamlarda standart kondansatörler kullanılmamalı, reaktörlü (detune edilmiş) kondansatörler tercih edilmelidir [citation:6].</p>
+        </div>
+        
+        <h3>3.5. Elektronik Cihazlarda Etkiler</h3>
+        <ul>
+            <li>PLC, kontrol kartı ve bilgisayarlarda hatalı çalışma, reset atma.</li>
+            <li>Ölçü aletlerinde (enerji sayaçları, koruma röleleri) yanlış ölçüm ve hatalı kumanda [citation:3].</li>
+            <li>Telekomünikasyon ekipmanlarında gürültü ve parazit.</li>
+        </ul>
+        
+        <h3>3.6. Enerji Kayıpları ve Maliyet Etkileri</h3>
+        <ul>
+            <li>Harmonikler, sistemde ilave aktif güç kayıplarına neden olur (I²·R kayıpları artar).</li>
+            <li>Reaktif güç ölçüm hataları nedeniyle gereksiz reaktif ceza ödenebilir.</li>
+            <li>EPDK ve dağıtım şirketleri, harmonik limitlerini aşan tesislere cezai işlem uygulayabilir [citation:9].</li>
+        </ul>
+        
+        
+        <h2 id="bolum-5">4. Harmonik Limitleri ve İlgili Standartlar</h2>
+        
+        <h3>4.1. IEEE 519 Standardı</h3>
+        <p>IEEE 519, dünya genelinde en yaygın kullanılan harmonik sınırlama standardıdır. Gerilim ve akım harmonikleri için farklı limitler tanımlar [citation:4][citation:7].</p>
+        
+        <h4>4.1.1. Gerilim THD Limitleri (IEEE 519)</h4>
+        <div class="table-container">
+            <div class="table-wrap"><table>
+                <thead>
+                    <tr>
+                        <th>Barasal Gerilim (kV)</th>
+                        <th>Bireysel Harmonik (%)</th>
+                        <th>THD-V (%)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>V ≤ 1.0 kV</td><td>5.0</td><td>8.0</td></tr>
+                    <tr><td>1 kV < V ≤ 69 kV</td><td>3.0</td><td>5.0</td></tr>
+                    <tr><td>69 kV < V ≤ 161 kV</td><td>1.5</td><td>2.5</td></tr>
+                    <tr><td>V > 161 kV</td><td>1.0</td><td>1.5</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+        <p style="font-size: 0.9rem; text-align: center;">Tablo 2: IEEE 519 gerilim harmonik limitleri</p>
+        
+        <h4>4.1.2. Akım THD Limitleri (IEEE 519)</h4>
+        <p>Akım limitleri, sistemin kısa devre oranına (SCR - Short Circuit Ratio) bağlıdır. SCR, kısa devre akımının yük akımına oranıdır.</p>
+        
+        <div class="table-container">
+            <div class="table-wrap"><table>
+                <thead>
+                    <tr>
+                        <th>SCR = I<sub>sc</sub> / I<sub>L</sub></th>
+                        <th>Bireysel Harmonik (h<11)</th>
+                        <th>Bireysel Harmonik (11≤h<17)</th>
+                        <th>THD-I (%)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>< 20</td><td>4.0</td><td>2.0</td><td>5.0</td></tr>
+                    <tr><td>20 - 50</td><td>7.0</td><td>3.5</td><td>8.0</td></tr>
+                    <tr><td>50 - 100</td><td>10.0</td><td>4.5</td><td>12.0</td></tr>
+                    <tr><td>100 - 1000</td><td>12.0</td><td>5.5</td><td>15.0</td></tr>
+                    <tr><td>> 1000</td><td>15.0</td><td>7.0</td><td>20.0</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+        <p style="font-size: 0.9rem; text-align: center;">Tablo 3: IEEE 519 akım harmonik limitleri (120 V - 69 kV arası için)</p>
+        
+        <h3>4.2. IEC 61000 Serisi Standartlar</h3>
+        <ul>
+            <li><strong>IEC 61000-2-4:</strong> Tesis içi uyumluluk seviyelerini tanımlar. Sınıf 1 (hassas cihazlar), Sınıf 2 (genel endüstriyel), Sınıf 3 (ağır sanayi) için limitler belirler.</li>
+            <li><strong>IEC 61000-3-2:</strong> 16 A'e kadar olan cihazların harmonik emisyon limitlerini belirler. LED sürücüler, bilgisayarlar, ev aletleri için geçerlidir [citation:3].</li>
+            <li><strong>IEC 61000-3-12:</strong> 16 A - 75 A arası cihazlar için harmonik limitleri.</li>
+        </ul>
+        
+        <h3>4.3. Ulusal Mevzuat ve TEDAŞ/EPDK Kriterleri</h3>
+        <p>Elektrik Piyasası Şebeke Yönetmeliği ve TEDAŞ/EPDK kriterleri, IEEE 519 ve IEC standartlarını referans alır. Özellikle orta gerilim (OG) abonelerinde, dağıtım şirketleri (UEDAŞ, vb.) düzenli harmonik ölçümleri yapabilir ve limit aşımlarında uyarı veya ceza kesebilir [citation:9].</p>
+        
+        <div class="info-box">
+            <h4>Rapor Gerekliliği</h4>
+            <p>Büyük endüstriyel tesislerde, özellikle 2500 kVA üzeri trafo gücü olan veya çok sayıda VFD içeren tesislerde, UEDAŞ proje onay sürecinde "Harmonik Filtre Gereklilik Raporu" talep edebilir. Bu rapor, tesisin harmonik seviyesini, standartlarla uyumunu ve filtre ihtiyacını teknik olarak kanıtlamalıdır.</p>
+        </div>
+        
+        
+        <h2 id="bolum-6">5. Harmonik Ölçümü ve Analiz Yöntemleri</h2>
+        
+        <h3>5.1. Harmonik Ölçüm Cihazları ve Teknikleri</h3>
+        <p>Harmonik ölçümü, güç kalitesi analizörleri ile yapılır. Fluke, Chauvin Arnoux, Hioki gibi markaların Class-A (IEC 61000-4-30 sınıf A) cihazları en doğru sonuçları verir [citation:8].</p>
+        
+        <h4>5.1.1. Ölçüm Süreci</h4>
+        <ul>
+            <li><strong>Ölçüm noktası:</strong> Genellikle trafo çıkışı (AG veya OG barası) veya harmonik kaynağın girişi.</li>
+            <li><strong>Ölçüm süresi:</strong> En az 7 gün (bir haftalık tüm yük profillerini görmek için) veya en az 24 saat (geçici değerlendirmeler için).</li>
+            <li><strong>Örnekleme:</strong> Cihaz, her periyotta en az 128 nokta örneklemelidir (IEC 61000-4-7'ye göre).</li>
+            <li><strong>Veri toplama:</strong> Akım, gerilim, güç, THD, bireysel harmonikler (2. - 50. harmonik), fazör diyagramları kaydedilir [citation:1].</li>
+        </ul>
+        
+        <h4>5.1.2. Ölçüm Sırasında Dikkat Edilecekler</h4>
+        <ul>
+            <li>Akım probları doğru yönde ve doğru aralıkta bağlanmalıdır.</li>
+            <li>Gerilim probları (krokodiller) sağlam ve iyi temas etmelidir.</li>
+            <li>Ölçüm cihazının kalibrasyonu güncel olmalıdır [citation:8].</li>
+            <li>Yükün en yoğun olduğu saatlerde (tepe yük) ölçüm yapılmalıdır.</li>
+        </ul>
+        
+        <h3>5.2. Simülasyon ve Modelleme Yöntemleri</h3>
+        <p>Ölçüm verileri olmadan da, tesisin tek hat şeması ve yük karakteristikleri kullanılarak simülasyon yapılabilir [citation:6].</p>
+        <ul>
+            <li><strong>MATLAB/Simulink:</strong> Harmonik kaynakları modellenebilir, filtre tasarımı ve rezonans analizi yapılabilir [citation:5][citation:10].</li>
+            <li><strong>ETAP, DigSilent, PSCAD:</strong> Güç sistemleri analiz yazılımları, harmonik akışı (harmonic load flow) ve rezonans analizi yapabilir.</li>
+            <li><strong>Analitik Hesaplama:</strong> El ile yapılan yaklaşık hesaplamalar, filtre ön tasarımı için yeterlidir.</li>
+        </ul>
+        
+        <h3>5.3. Üç Farklı Yöntemin Karşılaştırması</h3>
+        <p>Selçuk Üniversitesi'nde yapılan bir yüksek lisans tezinde, fabrika beslemelerinde harmonik analizi için üç yöntem karşılaştırılmıştır: harmonik analizörü ile ölçüm, MATLAB simülasyonu ve matematiksel hesaplama. Üç yöntemin sonuçlarının birbirine çok yakın olduğu görülmüştür [citation:6].</p>
+        
+        <div class="info-box">
+            <h4>Ölçüm Sonuçlarının Yorumlanması</h4>
+            <p>Bir harmonik analizi raporunda aşağıdaki parametreler mutlaka bulunmalıdır:</p>
+            <ul>
+                <li>Her faz için gerilim THD'si (THD<sub>V</sub>)</li>
+                <li>Her faz için akım THD'si (THD<sub>I</sub>)</li>
+                <li>2. - 50. harmoniklere kadar bireysel harmonik spektrumu (faz bazında)</li>
+                <li>Nötr hattı akımı ve harmonik içeriği</li>
+                <li>Güç faktörü ve reaktif güç değerleri</li>
+                <li>Ölçüm süresi boyunca maksimum, minimum ve ortalama değerler</li>
+            </ul>
+        </div>
+        
+        
+        <h2 id="bolum-7">6. Harmonik Filtreleme Yöntemleri ve Filtre Tipleri</h2>
+        
+        <h3>6.1. Pasif Filtreler</h3>
+        <p>Pasif filtreler, belirli bir frekansa ayarlanmış (tuned) L-C devreleridir. Harmonik akımına düşük empedans yolu sunarak, harmonik akımının filtre üzerinden geçmesini ve şebekeye ulaşmasını engeller [citation:2][citation:4].</p>
+        
+        <h4>6.1.1. Tek Ayarlı (Single-Tuned) Pasif Filtre</h4>
+        <p>En yaygın pasif filtre tipidir. Belirli bir frekansa (örneğin 250 Hz - 5. harmonik) ayarlanır. Bir kondansatör, bir reaktör ve bir dirençten oluşur.</p>
+        
+        <div class="formula-box">
+            <strong>f<sub>r</sub> = 1 / (2π√(L·C))</strong>
+        </div>
+        
+        <ul>
+            <li><strong>Avantajları:</strong> Basit, düşük maliyetli, yüksek verimli.</li>
+            <li><strong>Dezavantajları:</strong> Sadece ayarlandığı frekansı süzer, sistem empedansına duyarlı, rezonans riski taşır, değişken yüklerde verimsiz.</li>
+        </ul>
+        
+        <h4>6.1.2. Çift Ayarlı ve Geniş Bantlı Pasif Filtreler</h4>
+        <ul>
+            <li><strong>Çift ayarlı (double-tuned):</strong> İki farklı frekansı (örneğin 5. ve 7. harmonik) aynı anda süzer, daha kompakt yapı.</li>
+            <li><strong>Geniş bantlı (broadband):</strong> Belirli bir frekans aralığında düşük empedans sunar, değişken yüklerde daha etkilidir.</li>
+        </ul>
+        
+        <h4>6.1.3. Damped (Sönümlü) Pasif Filtreler</h4>
+        <p>Yüksek frekanslı harmonikleri süzmek ve rezonans riskini azaltmak için direnç eklenmiş filtrelerdir. Verimleri daha düşüktür ancak kararlılıkları yüksektir.</p>
+        
+        <h3>6.2. Aktif Harmonik Filtreler (AHF)</h3>
+        <p>Aktif filtreler, sisteme harmonik akımı ile aynı genlikte ancak zıt fazda bir akım enjekte ederek harmonikleri dinamik olarak bastırır [citation:4][citation:7].</p>
+        
+        <h4>6.2.1. Çalışma Prensibi</h4>
+        <ol>
+            <li>AHF, yükün çektiği akımı sürekli olarak ölçer.</li>
+            <li>Dahili işlemcisi (DSP - Dijital Sinyal İşlemci), akımın harmonik bileşenlerini hesaplar.</li>
+            <li>Bir IGBT (Insulated Gate Bipolar Transistor) tabanlı evirici devresi, hesaplanan harmoniklerin zıt fazını üretir ve sisteme enjekte eder.</li>
+            <li>Böylece kaynak akımı (şebekeden çekilen akım) sinüs formuna yaklaşır.</li>
+        </ol>
+        
+        <h4>6.2.2. Aktif Filtre Seçim Kriterleri</h4>
+        <p>Doğru aktif filtre seçimi için aşağıdaki parametreler dikkate alınmalıdır [citation:7]:</p>
+        <ul>
+            <li><strong>Yük profili:</strong> Değişken yükler için AHF, pasif filtreye göre daha avantajlıdır.</li>
+            <li><strong>Harmonik spektrumu:</strong> Baskın harmoniklerin derecesi (5., 7., 11. vb.)</li>
+            <li><strong>THD hedefi:</strong> IEEE 519 veya diğer standartlara göre hedef THD seviyesi.</li>
+            <li><strong>Toplam harmonik akımı:</strong> Filtrelenmesi gereken toplam harmonik akım (rms değeri).</li>
+            <li><strong>Güvenlik faktörü:</strong> AHF kapasitesi, ölçülen toplam harmonik akımın en az %20 fazlası olarak seçilmelidir [citation:7].</li>
+        </ul>
+        
+        <div class="formula-box">
+            <strong>I<sub>AHF</sub> ≥ 1.2 · √(Σ I<sub>h</sub>²)</strong>
+            <p>(h ≥ 2 için)</p>
+        </div>
+        
+        <h4>6.2.3. Aktif Filtre Avantajları ve Dezavantajları</h4>
+        <ul>
+            <li><strong>Avantajları:</strong> Dinamik tepki, birden fazla harmoniği aynı anda süzer, rezonans riski yok, sistem empedansından etkilenmez, reaktif güç kompanzasyonu da yapabilir, değişken yüklere uyum sağlar.</li>
+            <li><strong>Dezavantajları:</strong> Pasif filtreye göre daha yüksek maliyet, daha karmaşık elektronik yapı, bakım gerektirir.</li>
+        </ul>
+        
+        <h3>6.3. Hibrit Filtreler</h3>
+        <p>Pasif ve aktif filtrelerin bir kombinasyonudur. Pasif filtre ana harmonikleri süzerken, aktif filtre kalan harmonikleri temizler ve rezonansı önler. Büyük güçlü tesislerde (ark fırınları, büyük VFD grupları) kullanılır [citation:4].</p>
+        
+        <h3>6.4. Harmonik Azaltma için Diğer Yöntemler</h3>
+        <ul>
+            <li><strong>Çok darbeli konvertörler:</strong> 12-darbeli veya 18-darbeli sürücüler kullanmak, düşük dereceli harmonikleri önemli ölçüde azaltır.</li>
+            <li><strong>Faz kaydırmalı transformatörler:</strong> Harmonik faz kaydırarak birbirini yok etmesini sağlar.</li>
+            <li><strong>DC beslemeli sistemler:</strong> AC/DC dönüşümü olmadığı için harmonik üretimi minimize edilir.</li>
+            <li><strong>K faktörlü transformatörler:</strong> Harmonikli yükler için özel olarak tasarlanmış, ilave kayıplara dayanıklı transformatörler.</li>
+        </ul>
+        
+        
+        <h2 id="bolum-8">7. Filtre Tasarımı ve Hesaplama Örnekleri</h2>
+        
+        <h3>7.1. Pasif Filtre Tasarımı (5. Harmonik için Örnek)</h3>
+        
+        <div class="example-box">
+            <div class="example-title">ÖRNEK 7.1 - 5. HARMONİK İÇİN TEK AYARLI PASİF FİLTRE</div>
+            <p><strong>Problem:</strong> 400 V bir sistemde 5. harmonik akımı 150 A olarak ölçülmüştür. 5. harmonik (250 Hz) için bir pasif filtre tasarlayınız. Sistemin reaktif güç ihtiyacı 200 kVAr'dır.</p>
+            
+            <h5>Adım 1: Kondansatör değerinin belirlenmesi</h5>
+            <p>Filtre aynı zamanda reaktif güç de sağlayacaktır. Kondansatörün reaktif gücü:</p>
+            <p>Q<sub>C</sub> = 200 kVAr (sistemin ihtiyacı kadar, ancak filtre frekansına göre ayarlanmalı)</p>
+            <p>Kondansatörün 50 Hz'deki kapasitif reaktansı:</p>
+            <p>X<sub>C50</sub> = V² / Q<sub>C</sub> = 400² / 200.000 = 160.000 / 200.000 = 0,8 Ω</p>
+            <p>C = 1 / (2πf X<sub>C50</sub>) = 1 / (2π·50·0,8) = 1 / 251,2 = 3.981 µF ≈ 4000 µF</p>
+            
+            <h5>Adım 2: Reaktör değerinin belirlenmesi</h5>
+            <p>5. harmonik frekansında rezonans olması için (250 Hz):</p>
+            <p>f<sub>r</sub> = 250 Hz = 1 / (2π√(L·C))</p>
+            <p>√(L·C) = 1 / (2π·250) = 1 / 1570,8 = 0,000636</p>
+            <p>L·C = (0,000636)² = 4,05·10⁻⁷</p>
+            <p>L = 4,05·10⁻⁷ / 0,004 = 1,01·10⁻⁴ H = 0,101 mH ≈ 0,1 mH</p>
+            
+            <h5>Adım 3: Reaktörün 50 Hz'deki reaktansı</h5>
+            <p>X<sub>L50</sub> = 2π·50·0,0001 = 0,0314 Ω</p>
+            
+            <h5>Adım 4: Filtrenin 50 Hz'deki toplam reaktansı</h5>
+            <p>X<sub>total50</sub> = X<sub>L50</sub> - X<sub>C50</sub> = 0,0314 - 0,8 = -0,7686 Ω (kapasitif, yani filtre 50 Hz'de reaktif güç üretir)</p>
+            
+            <h5>Adım 5: 5. harmonikteki toplam reaktans</h5>
+            <p>X<sub>L250</sub> = 5·0,0314 = 0,157 Ω</p>
+            <p>X<sub>C250</sub> = 0,8 / 5 = 0,16 Ω</p>
+            <p>X<sub>total250</sub> = X<sub>L250</sub> - X<sub>C250</sub> = 0,157 - 0,16 = -0,003 Ω (çok düşük, neredeyse sıfır)</p>
+            
+            <p><strong>Sonuç:</strong> 0,1 mH reaktör ve 4000 µF kondansatör ile 5. harmonikte düşük empedanslı bir filtre elde edilir. Bu filtre, 5. harmonik akımının büyük kısmını üzerine çekecektir.</p>
+        </div>
+        
+        <h3>7.2. Aktif Filtre Kapasite Hesabı</h3>
+        
+        <div class="example-box">
+            <div class="example-title">ÖRNEK 7.2 - AKTİF FİLTRE BOYUTLANDIRMA</div>
+            <p><strong>Problem:</strong> Bir tesiste yapılan harmonik ölçümünde, toplam harmonik akımı 320 A rms olarak bulunmuştur. 400 V sistemde THD<sub>I</sub> %28'dir. IEEE 519 limitlerine (THD<sub>I</sub> < %8) uyum sağlamak için gereken aktif filtre kapasitesini hesaplayınız.</p>
+            
+            <h5>Adım 1: Temel akımın bulunması</h5>
+            <p>THD<sub>I</sub> = (I<sub>h</sub> / I<sub>1</sub>) · 100</p>
+            <p>28 = (320 / I<sub>1</sub>) · 100 → I<sub>1</sub> = (320 · 100) / 28 = 32.000 / 28 ≈ 1143 A</p>
+            
+            <h5>Adım 2: Hedeflenen THD için izin verilen harmonik akım</h5>
+            <p>I<sub>h(yeni)</sub> = I<sub>1</sub> · (THD<sub>hedef</sub>/100) = 1143 · 0,08 = 91,4 A</p>
+            
+            <h5>Adım 3: Filtrelenmesi gereken harmonik akım</h5>
+            <p>I<sub>filtre</sub> = I<sub>h(mevcut)</sub> - I<sub>h(yeni)</sub> = 320 - 91,4 = 228,6 A</p>
+            
+            <h5>Adım 4: Güvenlik faktörü eklenmesi (%20)</h5>
+            <p>I<sub>AHF</sub> = 228,6 · 1,2 = 274,3 A ≈ 280 A</p>
+            
+            <p><strong>Sonuç:</strong> En az 300 A kapasiteli bir aktif harmonik filtre seçilmelidir (standart modüllerden 300 A uygun olacaktır).</p>
+        </div>
+        
+        <h3>7.3. MATLAB Simülasyonu ile Filtre Tasarımı</h3>
+        <p>İTÜ'de yapılan bir tez çalışmasında, Sarıyer-Çayırbaşı Karayolu Tüneli'nin elektrik sistemi için MATLAB'da pasif filtre tasarımı ve simülasyonu yapılmıştır. Simülasyon sonuçları, filtrenin sistemdeki baskın harmonikleri (5. ve 7.) başarıyla süzdüğünü göstermiştir [citation:10].</p>
+        
+        
+        <h2 id="bolum-9">8. Harmonik Filtreleme Gereklilik Raporu (Örnek Şablon)</h2>
+        
+        <div class="report-box">
+            <h4>HARMONİK FİLTRELEME GEREKLİLİK RAPORU (ÖRNEK ŞABLON)</h4>
+            
+            <h5>1. TESİS BİLGİLERİ</h5>
+            <ul>
+                <li><strong>Tesis Adı:</strong> [Tesis Adı]</li>
+                <li><strong>Adres:</strong> [Tam Adres]</li>
+                <li><strong>Abone Tipi:</strong> [Sanayi / Ticarethane]</li>
+                <li><strong>Trafo Gücü:</strong> [Örn: 1600 kVA]</li>
+                <li><strong>Bağlantı Gerilimi:</strong> [34,5 kV / 15,8 kV / 400 V]</li>
+            </ul>
+            
+            <h5>2. ÖLÇÜM BİLGİLERİ</h5>
+            <ul>
+                <li><strong>Ölçüm Cihazı:</strong> [Marka/Model, Kalibrasyon Tarihi]</li>
+                <li><strong>Ölçüm Süresi:</strong> [07.03.2026 09:00 - 14.03.2026 09:00]</li>
+                <li><strong>Ölçüm Noktası:</strong> [Trafo AG çıkışı, Ana pano]</li>
+            </ul>
+            
+            <h5>3. ÖLÇÜM SONUÇLARI (ORTALAMA DEĞERLER)</h5>
+            <div class="table-container">
+                <div class="table-wrap"><table>
+                    <thead>
+                        <tr>
+                            <th>Parametre</th>
+                            <th>Faz L1</th>
+                            <th>Faz L2</th>
+                            <th>Faz L3</th>
+                            <th>Nötr</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Akım (A)</td><td>850</td><td>820</td><td>840</td><td>320</td></tr>
+                        <tr><td>THD<sub>I</sub> (%)</td><td>32,5</td><td>30,8</td><td>31,2</td><td>145</td></tr>
+                        <tr><td>THD<sub>V</sub> (%)</td><td>6,8</td><td>6,5</td><td>6,7</td><td>-</td></tr>
+                    </tbody>
+                </table></div>
+            </div>
+            
+            <h5>4. HARMONİK SPEKTRUMU (BASKIN HARMONİKLER)</h5>
+            <div class="table-container">
+                <div class="table-wrap"><table>
+                    <thead>
+                        <tr>
+                            <th>Harmonik</th>
+                            <th>Frekans (Hz)</th>
+                            <th>Akım (A)</th>
+                            <th>IEEE 519 Limiti (A)</th>
+                            <th>Durum</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>5.</td><td>250</td><td>210</td><td>85</td><td style="color: #dc2626;">LİMİT AŞIMI</td></tr>
+                        <tr><td>7.</td><td>350</td><td>95</td><td>75</td><td style="color: #dc2626;">LİMİT AŞIMI</td></tr>
+                        <tr><td>11.</td><td>550</td><td>45</td><td>40</td><td style="color: #dc2626;">LİMİT AŞIMI</td></tr>
+                        <tr><td>13.</td><td>650</td><td>30</td><td>35</td><td style="color: #22c55e;">UYGUN</td></tr>
+                    </tbody>
+                </table></div>
+            </div>
+            
+            <h5>5. REZONANS RİSKİ ANALİZİ</h5>
+            <ul>
+                <li><strong>Mevcut kompanzasyon:</strong> 300 kVAr, standart kondansatör</li>
+                <li><strong>Rezonans frekansı hesabı:</strong> f<sub>r</sub> = 50 · √(S<sub>sc</sub> / Q<sub>c</sub>) = 50 · √(40.000 / 300) = 50 · √133,3 = 50 · 11,55 = 577 Hz</li>
+                <li><strong>Rezonans frekansına en yakın harmonik:</strong> 11. harmonik (550 Hz)</li>
+                <li><strong>Değerlendirme:</strong> Rezonans riski VAR. 11. harmonik ile rezonans noktası çakışmaktadır.</li>
+            </ul>
+            
+            <h5>6. FİLTRELEME ÖNERİSİ</h5>
+            <p>Yapılan analizler sonucunda, tesisin harmonik seviyelerinin IEEE 519 standardını aştığı ve rezonans riski bulunduğu tespit edilmiştir. Aşağıdaki filtreleme çözümü önerilmektedir:</p>
+            <ul>
+                <li><strong>Filtre tipi:</strong> Aktif Harmonik Filtre (AHF) - dinamik yükler ve rezonans riski nedeniyle</li>
+                <li><strong>Filtre kapasitesi:</strong> 400 A (hesaplanan 328 A + %20 güvenlik)</li>
+                <li><strong>Bağlantı şekli:</strong> Ana panoya paralel (şönt tipi)</li>
+                <li><strong>Filtrelenecek harmonikler:</strong> 2. - 50. harmonik (özellikle 5., 7., 11.)</li>
+                <li><strong>Ek öneri:</strong> Mevcut kompanzasyon kondansatörlerinin reaktörlü (detune edilmiş) tip ile değiştirilmesi (p=7 veya p=14)</li>
+            </ul>
+            
+            <h5>7. SONUÇ</h5>
+            <p>Tesisin elektrik sisteminde ölçülen harmonik seviyeleri, ilgili standartların izin verdiği sınırların üzerindedir. Ayrıca rezonans riski bulunmaktadır. Önerilen aktif harmonik filtre ve kompanzasyon revizyonu ile:</p>
+            <ul>
+                <li>THD<sub>I</sub> değeri %8'in altına düşürülecek,</li>
+                <li>Rezonans riski ortadan kalkacak,</li>
+                <li>Trafo, kablo ve motorlarda aşırı ısınma önlenecek,</li>
+                <li>Enerji verimliliği artacak,</li>
+                <li>EPDK/UEDAŞ harmonik cezalarından kaçınılacaktır.</li>
+            </ul>
+            
+            <p style="margin-top: 30px;"><strong>Raporu Hazırlayan:</strong> Ebru Annak Tanış<br>Elektrik Yetkili Fen Adamı<br>Mir Elektrik Proje Ofisi</p>
+            <p><strong>Tarih:</strong> 07.03.2026</p>
+        </div>
+        
+        
+        <h2 id="bolum-10">9. Saha Uygulamaları ve Vaka Çalışmaları</h2>
+        
+        <h3>9.1. Endüstriyel Park Vakası (Coepower)</h3>
+        <p>Zhejiang'da bulunan büyük bir endüstriyel parkta 25 adet VFD (frekans konvertörü) kullanılmaktaydı. Sistemin THD<sub>I</sub> seviyesi %35'in üzerine çıkmıştı. Bu durum, ekipmanlarda aşırı ısınmaya ve PLC'lerde hatalı alarmlara neden oluyordu. Altı adet 300 A aktif harmonik filtre devreye alındıktan sonra THD<sub>I</sub> %6'ya düşmüş, ekipman arıza oranı %50 azalmış ve yıllık elektrik maliyetinde yaklaşık 280.000 RMB (yaklaşık 40.000 USD) tasarruf sağlanmıştır [citation:7].</p>
+        
+        <h3>9.2. Selçuk Üniversitesi Tez Çalışması</h3>
+        <p>Selçuk Üniversitesi'nde yapılan bir yüksek lisans tezinde, 1250 kVA ve 1600 kVA trafolarla beslenen bir fabrikada üç farklı durumda harmonik ölçümü yapılmıştır: filtresiz, kompanzasyon önüne harmonik filtre reaktörü bağlı ve pasif harmonik filtreli. Sonuçlar:</p>
+        <ul>
+            <li><strong>Filtresiz:</strong> Harmonik güç oranı %31,92</li>
+            <li><strong>Filtre reaktörlü (detune edilmiş kompanzasyon):</strong> %13,82</li>
+            <li><strong>Pasif harmonik filtreli:</strong> %8,81</li>
+        </ul>
+        <p>Bu çalışma, uygun filtreleme ile harmonik seviyelerinin önemli ölçüde azaltılabileceğini göstermektedir [citation:9].</p>
+        
+        <h3>9.3. Sarıyer-Çayırbaşı Tüneli</h3>
+        <p>2012 yılında açılan Sarıyer-Çayırbaşı Karayolu Tüneli'nin elektrik sisteminde yapılan harmonik analizinde, düşük mertebeli harmonikler (5. ve 7.) tespit edilmiştir. MATLAB simülasyonu ile tek ayarlı pasif filtre tasarlanmış ve filtrenin harmonikleri başarıyla bastırdığı doğrulanmıştır. Ayrıca tünelin SCADA sistemi incelenerek tüm elektromekanik sistemlerin entegre çalışmasının faydaları değerlendirilmiştir [citation:10].</p>
+        
+        
+        <h2 id="bolum-11">10. İlgili Standartlar ve Yönetmelikler</h2>
+        
+        <div class="references">
+            <h3>📜 Uluslararası Standartlar</h3>
+            <ul>
+                <li><strong>IEEE 519:</strong> IEEE Recommended Practice and Requirements for Harmonic Control in Electric Power Systems (en yaygın kullanılan harmonik sınırlama standardı)</li>
+                <li><strong>IEC 61000-2-4:</strong> Electromagnetic compatibility (EMC) - Environment - Compatibility levels in industrial plants for low-frequency conducted disturbances</li>
+                <li><strong>IEC 61000-3-2:</strong> EMC - Limits - Limits for harmonic current emissions (equipment input current ≤ 16 A per phase)</li>
+                <li><strong>IEC 61000-3-12:</strong> EMC - Limits - Limits for harmonic currents produced by equipment connected to public low-voltage systems with input current > 16 A and ≤ 75 A per phase</li>
+                <li><strong>IEC 61000-4-7:</strong> EMC - Testing and measurement techniques - General guide on harmonics and interharmonics measurements and instrumentation</li>
+                <li><strong>IEC 61000-4-30:</strong> EMC - Testing and measurement techniques - Power quality measurement methods</li>
+                <li><strong>EN 50160:</strong> Voltage characteristics of electricity supplied by public electricity networks</li>
+            </ul>
+            
+            <h3>📘 Ulusal Mevzuat</h3>
+            <ul>
+                <li><strong>Elektrik Piyasası Şebeke Yönetmeliği:</strong> Şebekeye bağlı tesislerin uyması gereken güç kalitesi kriterleri</li>
+                <li><strong>EPDK Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği:</strong> Tüketicilerin güç kalitesi ile ilgili hak ve yükümlülükleri</li>
+                <li><strong>TEDAŞ Dağıtım Sisteminde Bağlantı ve Sistem Kullanım Kuralları:</strong> Harmonik limitleri ve cezai işlemler</li>
+                <li><strong>Elektrik Tesislerinde Topraklamalar Yönetmeliği:</strong> Topraklama sistemlerinin harmoniklerden etkilenmesi</li>
+            </ul>
+        </div>
+        
+        
+        <div class="summary-box">
+            <h3>Yazının Kısa Özeti</h3>
+            <p>Bu yazıda, harmoniklerin tanımı, Fourier analizi, THD hesaplamaları, harmonik kaynakları (VFD, UPS, LED sürücüler, ark fırınları), harmoniklerin olumsuz etkileri (trafo, kablo, motor ısınması, rezonans, elektronik cihaz arızaları), IEEE 519 ve IEC 61000 standartları, harmonik ölçüm yöntemleri, pasif ve aktif filtrelerin çalışma prensipleri, filtre tasarımı ve hesaplama örnekleri, detaylı bir filtreleme gereklilik raporu şablonu ve saha uygulamaları detaylı olarak ele alınmıştır. Harmonik filtreleme, sadece standartlara uyum için değil, aynı zamanda enerji verimliliği, ekipman ömrü ve işletme güvenliği için kritik bir gerekliliktir.</p>
+        </div>
+        
+        
+        <h2 id="bolum-12">11. Harmonik Analizi ve Filtreleme Hakkında Sık Sorulan Sorular</h2>
+        
+        <div class="faq-section">
+            <details class="faq-item"><summary class="faq-question">1. Harmonik nedir ve neden zararlıdır?</summary><div class="faq-answer">Harmonik, temel frekansın (50 Hz) tam sayı katları olan sinyallerdir. Doğrusal olmayan yükler tarafından üretilirler. Trafo, kablo ve motorlarda aşırı ısınmaya, kompanzasyon kondansatörlerinde patlamalara (rezonans), elektronik cihazlarda hatalı çalışmaya ve enerji kayıplarına neden olurlar [citation:2][citation:3].</div></details>
+            
+            <details class="faq-item"><summary class="faq-question">2. THD nedir? İdeal değeri kaç olmalıdır?</summary><div class="faq-answer">THD (Toplam Harmonik Bozulma), dalga formundaki toplam bozulma miktarının yüzdesel ifadesidir. IEEE 519 standardına göre, alçak gerilim sistemlerinde gerilim THD'sinin %8'in altında olması önerilir. Akım THD'si için limit, sistemin kısa devre oranına bağlı olarak %5 ile %20 arasında değişir [citation:4].</div></details>
+            
+            <details class="faq-item"><summary class="faq-question">3. Hangi cihazlar harmonik üretir?</summary><div class="faq-answer">Frekans konvertörleri (VFD), kesintisiz güç kaynakları (UPS), LED aydınlatma sürücüleri, bilgisayar güç kaynakları (SMPS), ark fırınları, kaynak makineleri, fotovoltaik (güneş) inverterler, asansör motor sürücüleri en yaygın harmonik kaynaklarıdır [citation:1][citation:3].</div></details>
+            
+            <details class="faq-item"><summary class="faq-question">4. Nötr hattında neden aşırı akım oluşur?</summary><div class="faq-answer">Özellikle 3. harmonik (150 Hz) ve katları (triplen harmonikler), üç fazlı sistemlerde fazörleri aynı yönde olduğu için nötr hattında toplanır. Bu nedenle nötr akımı, faz akımlarını geçebilir. Bu durum yangın riski oluşturur [citation:3].</div></details>
+            
+            <details class="faq-item"><summary class="faq-question">5. Rezonans nedir ve neden tehlikelidir?</summary><div class="faq-answer">Rezonans, kompanzasyon kondansatörleri ile sistem empedansının belirli bir frekansta eşleşmesi durumudur. Eğer bu frekans, bir harmonik frekansına (örneğin 250 Hz) yakınsa, akım ve gerilim aşırı derecede yükselir. Bu durum kondansatör patlamalarına, sigortaların atmasına ve sistemin devre dışı kalmasına neden olabilir [citation:2][citation:6].</div></details>
+            
+            <details class="faq-item"><summary class="faq-question">6. Pasif filtre ile aktif filtre arasındaki fark nedir?</summary><div class="faq-answer">Pasif filtreler, L-C devreleri ile belirli frekanslara ayarlanmış sabit elemanlardır. Sadece ayarlandıkları frekansı süzerler ve rezonans riski taşırlar. Aktif filtreler ise, sisteme zıt fazda akım enjekte ederek dinamik olarak harmonikleri bastırır. Tüm harmonikleri süzer, rezonans riski yoktur ve değişken yüklere uyum sağlar [citation:4][citation:7].</div></details>
+            
+            <details class="faq-item"><summary class="faq-question">7. Harmonik ölçümü ne kadar süre yapılmalıdır?</summary><div class="faq-answer">Kesin bir analiz için en az 7 günlük ölçüm önerilir. Bu süre, tüm yük profillerini (hafta içi, hafta sonu, gece, gündüz) görmek için yeterlidir. Ön değerlendirme için 24 saatlik ölçüm de yapılabilir, ancak kesin filtre tasarımı için 7 günlük veri gereklidir [citation:8].</div></details>
+            
+            <details class="faq-item"><summary class="faq-question">8. Kompanzasyon kondansatörleri neden patlar?</summary><div class="faq-answer">En yaygın neden, harmoniklerle oluşan rezonanstır. Rezonans sonucu kondansatör üzerinden anma akımının çok üzerinde akımlar geçer, iç basınç artar ve kondansatör patlar. Ayrıca harmonikli ortamlarda standart kondansatör kullanımı da ömrü kısaltır. Çözüm, reaktörlü (detune edilmiş) kondansatör kullanmaktır [citation:6][citation:9].</div></details>
+            
+            <details class="faq-item"><summary class="faq-question">9. Harmonikler enerji faturasını nasıl etkiler?</summary><div class="faq-answer">Harmonikler, sistemde ilave kayıplara neden olarak aktif enerji tüketimini artırır. Ayrıca, reaktif güç ölçüm hatalarına yol açarak gereksiz reaktif ceza ödenmesine neden olabilir. Limit aşımlarında, dağıtım şirketleri (UEDAŞ vb.) cezai işlem uygulayabilir [citation:3][citation:9].</div></details>
+            
+            <details class="faq-item"><summary class="faq-question">10. Harmonik filtre taktırmak zorunlu mudur?</summary><div class="faq-answer">Yönetmeliklerde belirtilen harmonik limitleri aşılıyorsa, teknik ve idari olarak filtre taktırmak zorunlu hale gelir. Ayrıca, rezonans riski varsa veya hassas cihazlar sürekli arıza yapıyorsa, filtreleme bir zorunluluk değil, işletme güvenliği ve verimliliği için gerekliliktir. Büyük tesislerde UEDAŞ proje onayı sırasında "Harmonik Filtre Gereklilik Raporu" talep edebilir.</div></details>
+        </div>
+        
+        
+        <div class="contribution-box">
+            <h3>Harmonik Analizi ve Filtreleme Raporunun Hazırlanmasına Katkı Sağlayan</h3>
+            <p style="font-size: 1.2rem; font-weight: 600;">Ebru ANNAK TANIŞ</p>
+            <p>Elektrik Yetkili Fen Adamı (2007)</p>
+            <p style="margin-top: 20px;"><strong>Mir Elektrik Proje Ofisi</strong><br>Bursa Yetkili Elektrik Firması (UEDAŞ)</p>
+            
+            <div class="contact-line">Doğanbey Mah. Doğanbey Cd. Burçin 3 İş Hanı Kat 9 No: 906 Osmangazi – BURSA</div>
+            <div class="contact-line"><a href="tel:05462522515">0546 252 25 15</a> – <a href="tel:05462522516">0546 252 25 16</a></div>
+            <div class="contact-line"><a href="mailto:ebru@mirelektrikproje.com.tr">ebru@mirelektrikproje.com.tr</a></div>
+        </div>
+        
+        
+        <div class="footer-card">
+            <h3>Harmonik Analizi ve Filtre Projeleriniz İçin Destek Alın</h3>
+            <p>Endüstriyel tesisinizde harmonik ölçümü, analiz, raporlama ve filtre projelendirmesi hizmetlerimiz için Mir Elektrik Proje Ofisi ile iletişime geçin.</p>
+            <a href="/iletisim.html" class="footer-button">
+                Hemen Danışın
+            </a>
+        </div>
+        
+    </main>
+    
+
+
+    
+    
+
+    
+
+
+          </article>
+
+          <section style="margin: 3rem 0;">
+            <h2>İlgili Endüstriyel Proje Hizmetlerimiz</h2>
+            <div class="grid-2col">
+              
+            <div class="card-item">
+              <h3 class="card-title" style="font-size: 1.1rem;">Güç Artırımı, Trafo ve OG Projeleri</h3>
+              <p class="card-desc">Sözleşme gücü artırımı, trafo merkezi revizyonu ve UEDAŞ/OSB bağlantı projeleri.</p>
+              <a href="/hizmetler/guc-artirimi-trafo-og.html" class="card-link">Hizmet Detaylarını İnceleyin &rarr;</a>
+            </div>
+            
+            <div class="card-item">
+              <h3 class="card-title" style="font-size: 1.1rem;">Kompanzasyon ve Harmonik Filtre</h3>
+              <p class="card-desc">Reaktif ceza ve kondansatör rezonans riskine karşı filtreli kompanzasyon projesi.</p>
+              <a href="/hizmetler/kompanzasyon-ve-harmonik-filtre.html" class="card-link">Hizmet Detaylarını İnceleyin &rarr;</a>
+            </div>
+            
+            </div>
+          </section>
+
+          
+    <section class="sources-box" aria-label="Resmî Kaynaklar ve Yasal Dayanaklar">
+      <div class="sources-title">Resmî Kaynaklar ve Yasal Dayanaklar</div>
+      <ul class="sources-list">
+        <li><strong>Elektrik Tesisleri Proje Yönetmeliği</strong> (Enerji ve Tabii Kaynaklar Bakanlığı &ndash; 16.12.2009 / 27434) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12989&MevzuatTur=7&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>Elektrik Kuvvetli Akım Tesisleri Yönetmeliği</strong> (Resmî Gazete &ndash; 30.11.2000 / 24246) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4947&MevzuatTur=7&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>Binaların Yangından Korunması Hakkında Yönetmelik</strong> (Resmî Gazete / Çevre, Şehircilik ve İklim Değişikliği Bakanlığı &ndash; 19.12.2007 / 26735 (ve güncel değişiklikleri)) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=200712937&MevzuatTur=3&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>TS HD 60364 Alçak Gerilim Elektrik Tesisleri Standartları</strong> (Türk Standardları Enstitüsü (TSE) &ndash; TSE Teknik Standardı) &mdash; <a href="https://www.tse.org.tr" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li>
+      </ul>
+    </section>
+    
+
+          <section style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff; padding: 2.5rem 1.75rem; border-radius: var(--radius-lg); text-align: center; margin: 3rem 0;">
+            <h2 style="color: #ffffff; margin-top: 0;">Fabrikanız İçin Yerinde Teknik Keşif Talep Edin</h2>
+            <p style="color: #cbd5e1; max-width: 650px; margin: 0 auto 1.5rem;">
+              Tesisinizin revizyon, güç artırımı, as-built veya yangın algılama projeleri için doğrudan UEDAŞ yetkili proje ofisimizle görüşün.
+            </p>
+            <a href="/iletisim.html#teklif" class="btn-cta">Ücretsiz Keşif ve Teklif İsteyin &rarr;</a>
+          </section>
+        </div>
+        
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- 1. Kolon: Kurumsal Kimlik -->
+      <div class="footer-col">
+        <h4>Mir Elektrik Proje Ofisi</h4>
+        <p>Mevcut ve çalışan sanayi tesisleri, fabrikalar ve organize sanayi bölgeleri için UEDAŞ yetkili elektrik tesisat, güç artırımı, yangın algılama ve as-built revizyon proje ofisi.</p>
+        <p><em>Paket proje kapsamında elektrik, mekanik ve yangın söndürme projeleri uzman iş ortaklarımızla tek elden koordine edilir.</em></p>
+      </div>
+
+      <!-- 2. Kolon: Ana Hizmetler -->
+      <div class="footer-col">
+        <h4>Temel Proje Hizmetleri</h4>
+        <ul>
+          <li><a href="/hizmetler/topraklama-ve-paratoner-projesi.html">Topraklama ve Paratoner Projesi</a></li>
+          <li><a href="/hizmetler/guc-artirimi-trafo-og.html">Güç Artırımı, Trafo ve OG</a></li>
+          <li><a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html">Fabrika Elektrik Tesisat Projeleri</a></li>
+          <li><a href="/hizmetler/yangin-algilama-ve-ihbar.html">Yangın Algılama ve İhbar Projesi</a></li>
+          <li><a href="/hizmetler/itfaiye-onay-proje-dosyasi.html">İtfaiye Onay Proje Dosyası</a></li>
+          <li><a href="/hizmetler/as-built-projelendirme.html">As-Built Projelendirme</a></li>
+          <li><a href="/hizmetler/revizyon-projeleri.html">Revizyon Projeleri</a></li>
+          <li><a href="/hizmetler/makine-yerlesimi-elektrik-besleme.html">Makine Besleme Altyapısı</a></li>
+        </ul>
+      </div>
+
+      <!-- 3. Kolon: Sanayi & Bölge -->
+      <div class="footer-col">
+        <h4>OSB &amp; Mevzuat</h4>
+        <ul>
+          <li><a href="/osb/index.html">Hizmet Verilen Tüm OSB'ler</a></li>
+          <li><a href="/sektorler/index.html">Endüstriyel Sektörler</a></li>
+          <li><a href="/yonetmelik/index.html">Yönetmelik Kütüphanesi</a></li>
+          <li><a href="/blog/gerilim-dusumu-hesaplama-araci.html">Gerilim Düşümü Hesaplayıcı</a></li>
+          <li><a href="/pid-bedeli-hesaplama.html">PİD Bedeli Hesaplama Aracı</a></li>
+          <li><a href="/referanslar.html">Referans Projeler</a></li>
+        </ul>
+      </div>
+
+      <!-- 4. Kolon: İletişim & Kurumsal -->
+      <div class="footer-col">
+        <h4>İletişim &amp; Yasal</h4>
+        <ul>
+          <li><strong>Konum:</strong> Bursa &bull; Osmangazi</li>
+          <li><strong>Yetki:</strong> UEDAŞ Yetkili Elektrik Firması</li>
+          <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="/iletisim.html">İletişim Bilgileri</a></li>
+          <li><a href="/kvkk.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="/gizlilik.html">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; Mir Elektrik Proje Ofisi. Tüm hakları saklıdır. Yalnızca endüstriyel tesisler ve organize sanayi bölgeleri projelendirme hizmetleri sunulmaktadır.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Sabit Mobil İletişim Çubuğu -->
+<div class="mobile-action-bar" aria-label="Hızlı İletişim">
+  <div class="mobile-action-buttons">
+    <a href="tel:05462522515" class="btn-mobile btn-mobile-call" aria-label="Telefonla Arayın">&#128222; Ara</a>
+    <a href="https://wa.me/905462522515" class="btn-mobile btn-mobile-wa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp'tan Yazın">&#128172; WhatsApp</a>
+    <a href="/iletisim.html#teklif" class="btn-mobile btn-mobile-quote" aria-label="Teklif Formunu Açın">&#9997; Teklif Al</a>
+  </div>
+</div>
+
+<script src="/js/main.js" defer></script>
+
+</body>
+</html>

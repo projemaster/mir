@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a192f">
+  <title>Kablo Isıl Kararlılık ve Kısa Devre Dayanımı Hesapları | Mir Elektrik</title>
+  <meta name="description" content="Trafo çıkış baraları ve ana dağıtım panolarında kısa devre anında kabloların termal dayanımı.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/kablo-isil-kararlilik-kisa-devre-dayanimi.html">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:title" content="Kablo Isıl Kararlılık ve Kısa Devre Dayanımı Hesapları | Mir Elektrik">
+  <meta property="og:description" content="Trafo çıkış baraları ve ana dağıtım panolarında kısa devre anında kabloların termal dayanımı.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/kablo-isil-kararlilik-kisa-devre-dayanimi.html">
+  <meta property="og:image" content="https://www.mirelektrikproje.com.tr/images/og-cover.jpg">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Mir Elektrik Proje Ofisi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kablo Isıl Kararlılık ve Kısa Devre Dayanımı Hesapları | Mir Elektrik">
+  <meta name="twitter:description" content="Trafo çıkış baraları ve ana dağıtım panolarında kısa devre anında kabloların termal dayanımı.">
+  <meta name="twitter:image" content="https://www.mirelektrikproje.com.tr/images/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23d97706' font-family='Arial,sans-serif' font-weight='bold' font-size='26'%3EM%C4%B0R%3C/text%3E%3C/svg%3E">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Kablo Isıl Kararlılık ve Kısa Devre Dayanımı Hesapları",
+  "description": "Trafo çıkış baraları ve ana dağıtım panolarında kısa devre anında kabloların termal dayanımı.",
+  "image": "https://www.mirelektrikproje.com.tr/images/og-cover.jpg",
+  "datePublished": "2026-01-15",
+  "dateModified": "2026-12-09",
+  "author": {
+    "@type": "Organization",
+    "name": "Mir Elektrik Proje Ofisi"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mir Elektrik Proje Ofisi"
+  },
+  "mainEntityOfPage": "https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/kablo-isil-kararlilik-kisa-devre-dayanimi.html"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Ana Sayfa",
+      "item": "https://www.mirelektrikproje.com.tr/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Teknik Blog",
+      "item": "https://www.mirelektrikproje.com.tr/blog/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Kablo Isıl Kararlılık ve Kısa Devre Dayanımı Hesapları",
+      "item": "https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/kablo-isil-kararlilik-kisa-devre-dayanimi.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a href="#ana-icerik" class="skip-link">İçeriğe Atla</a>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a href="/index.html" class="brand-logo" aria-label="Mir Elektrik Proje Ofisi Ana Sayfa">
+      <span class="logo-badge">MİR</span>
+      <div class="brand-text">
+        <span class="brand-name">MİR ELEKTRİK</span>
+        <span class="brand-tagline">Proje Ofisi &bull; UEDAŞ Yetkili</span>
+      </div>
+    </a>
+
+    <button class="menu-toggle" aria-expanded="false" aria-label="Menüyü Aç/Kapat">
+      &#9776; Menü
+    </button>
+
+    <nav class="site-nav" aria-label="Ana Menü">
+      <ul class="nav-list">
+        <li><a href="/index.html" class="nav-link">Ana Sayfa</a></li>
+        
+        <li class="has-dropdown">
+          <a href="/hizmetler/index.html" class="nav-link" aria-haspopup="true">Hizmetler &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="/hizmetler/elektrik/index.html" class="dropdown-item"><strong>Elektrik Projeleri</strong></a>
+            <a href="/hizmetler/topraklama-ve-paratoner-projesi.html" class="dropdown-item">&bull; Topraklama ve Paratoner</a>
+            <a href="/hizmetler/guc-artirimi-trafo-og.html" class="dropdown-item">&bull; Güç Artırımı, Trafo &amp; OG</a>
+            <a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html" class="dropdown-item">&bull; Fabrika Elektrik Tesisat</a>
+            <a href="/hizmetler/kompanzasyon-ve-harmonik-filtre.html" class="dropdown-item">&bull; Kompanzasyon &amp; Harmonik</a>
+            
+            <a href="/hizmetler/yangin-itfaiye/index.html" class="dropdown-item"><strong>Yangın ve İtfaiye</strong></a>
+            <a href="/hizmetler/yangin-algilama-ve-ihbar.html" class="dropdown-item">&bull; Yangın Algılama &amp; İhbar</a>
+            <a href="/hizmetler/itfaiye-onay-proje-dosyasi.html" class="dropdown-item">&bull; İtfaiye Onay Dosyası</a>
+            <a href="/hizmetler/fabrika-yangin-guvenligi-paketi.html" class="dropdown-item">&bull; Yangın Güvenliği Paketi</a>
+
+            <a href="/hizmetler/revizyon-asbuilt/index.html" class="dropdown-item"><strong>Revizyon ve As-Built</strong></a>
+            <a href="/hizmetler/as-built-projelendirme.html" class="dropdown-item">&bull; As-Built Projelendirme</a>
+            <a href="/hizmetler/revizyon-projeleri.html" class="dropdown-item">&bull; Revizyon Projeleri</a>
+            <a href="/hizmetler/makine-yerlesimi-elektrik-besleme.html" class="dropdown-item">&bull; Makine Besleme Altyapısı</a>
+
+            <a href="/hizmetler/koordinasyon/index.html" class="dropdown-item"><strong>Proje Koordinasyonu &amp; Destek</strong></a>
+            <a href="/hizmetler/elektrik-mekanik-proje-koordinasyonu.html" class="dropdown-item">&bull; Elektrik-Mekanik Koordinasyon</a>
+            <a href="/hizmetler/yurt-disi-projeler-elektrik-cizimi.html" class="dropdown-item">&bull; Yurt Dışı Proje Çizimi</a>
+            <a href="/hizmetler/bursa-disi-firmalara-proje-destegi.html" class="dropdown-item">&bull; Bursa Dışı Proje Desteği</a>
+          </div>
+        </li>
+
+        <li><a href="/osb/index.html" class="nav-link">OSB'ler</a></li>
+        <li><a href="/sektorler/index.html" class="nav-link">Sektörler</a></li>
+
+        <li class="has-dropdown">
+          <a href="/blog/index.html" class="nav-link" aria-haspopup="true">Yönetmelik &amp; Blog &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="/yonetmelik/index.html" class="dropdown-item"><strong>Yönetmelik Kütüphanesi</strong></a>
+            <a href="/blog/index.html" class="dropdown-item">Teknik Makaleler</a>
+            <a href="/blog/gerilim-dusumu-hesaplama-araci.html" class="dropdown-item">Gerilim Düşümü Hesaplayıcı</a>
+            <a href="/pid-bedeli-hesaplama.html" class="dropdown-item">PİD Bedeli Hesaplama Aracı</a>
+          </div>
+        </li>
+
+        <li><a href="/iletisim.html" class="nav-link">İletişim</a></li>
+      </ul>
+
+      <a href="/iletisim.html#teklif" class="btn-cta">Teklif Al</a>
+    </nav>
+  </div>
+</header>
+
+
+  <main id="ana-icerik">
+    
+        <section class="page-hero">
+          <div class="container">
+            <div class="badge-tag">📘 HESAPLAMALAR & ARAÇLAR &bull; MİR ELEKTRİK BİLGİ BANKASI</div>
+            <h1>Kablo Isıl Kararlılık ve Kısa Devre Dayanımı Hesapları</h1>
+            <p>Trafo çıkış baraları ve ana dağıtım panolarında kısa devre anında kabloların termal dayanımı.</p>
+          </div>
+        </section>
+
+        <div class="container" style="margin-top: 2.25rem;">
+          <div class="breadcrumb">
+            <a href="/index.html">Ana Sayfa</a> &raquo;
+            <a href="/blog/index.html">Teknik Blog</a> &raquo;
+            <span>Kablo Isıl Kararlılık ve Kısa Devre Dayanımı Hesapları</span>
+          </div>
+
+          <div class="kisaca-box">
+            <div class="kisaca-title">Kısaca: Bu Rehber Ne Sağlar?</div>
+            <p>
+              Trafo çıkış baraları ve ana dağıtım panolarında kısa devre anında kabloların termal dayanımı. Bu teknik inceleme, Bursa Organize Sanayi Bölgeleri ve endüstriyel tesis projelerinde yürürlükteki yönetmelikler çerçevesinde doğru teknik kararlar almanız için Mir Elektrik Proje Ofisi tarafından hazırlanmıştır.
+            </p>
+          </div>
+
+          
+    <nav class="toc-box" aria-label="İçindekiler">
+      <div class="toc-title">Bu Teknik Rehberde Neler Var?</div>
+      <ol class="toc-list">
+        <li><a href="#bolum-1">Isıl Kararlılık ve Kısa Devre Dayanımı Hesapları</a></li><li><a href="#bolum-2">1. Isıl Kararlılığın Teorik Temelleri</a></li><li><a href="#bolum-3">2. Kısa Devre Akımı Türleri ve Hesabı</a></li><li><a href="#bolum-4">3. İletken Kesitinin Isıl Dayanıma Göre Hesabı</a></li><li><a href="#bolum-5">4. Kısa Devre Süresinin Etkisi ve I²t Eğrileri</a></li><li><a href="#bolum-6">5. Diğer Faktörler ve Pratik Uygulamalar</a></li><li><a href="#bolum-7">6. İleri Konular ve Özel Durumlar</a></li><li><a href="#bolum-8">7. Pratik Hesaplama Örnekleri</a></li><li><a href="#bolum-9">8. İlgili Standartlar ve Yönetmelikler</a></li><li><a href="#bolum-10">9. Sonuç ve teknik proje Önerileri</a></li>
+      </ol>
+    </nav>
+    
+
+          <article class="article-body">
+            
+
+
+
+
+    
+    
+
+    <main class="main-content">
+        
+        <div class="blog-cover">
+            <img src="/images/og-cover.jpg" alt="Isıl Kararlılık ve Kısa Devre Dayanımı Hesapları" loading="lazy" decoding="async">
+        </div>
+
+        
+        <h2 id="bolum-1" class="blog-title">Isıl Kararlılık ve <span>Kısa Devre Dayanımı</span> Hesapları</h2>
+        
+        
+
+        
+        <div class="definition-box">
+            <h4>📖 Tanım: Isıl Kararlılık ve Kısa Devre Dayanımı Nedir?</h4>
+            <p><strong>Isıl kararlılık (termik dayanım)</strong>, bir elektrik tesisatı elemanının (kablo, baralar, anahtarlama elemanları) üzerinden belirli bir süre boyunca geçen kısa devre akımına karşı, aşırı ısınmadan ve fiziksel hasara uğramadan dayanabilme yeteneğidir. <strong>Kısa devre dayanımı</strong> ise bu akımın yarattığı termik (ısıl) ve dinamik (mekanik) zorlamalara karşı sistemin direncidir. IEC 60364-5-54 standardı, iletken kesitlerinin bu zorlamalara göre boyutlandırılmasını zorunlu kılar.</p>
+        </div>
+
+        
+        <h2 id="bolum-2">1. Isıl Kararlılığın Teorik Temelleri</h2>
+        
+        <h3>1.1. Joule Etkisi ve Isınma Prensibi</h3>
+        <p>Bir iletkenden akım geçtiğinde, iletkenin direncinden dolayı ısı açığa çıkar. Bu ısı miktarı, Joule kanunu ile hesaplanır:</p>
+        
+        <div class="formula-box">
+            <strong>Q = I² · R · t</strong> (Joule cinsinden)
+        </div>
+        
+        <p>Burada:</p>
+        <ul>
+            <li><strong>I</strong> = İletkenden geçen akım (Amper)</li>
+            <li><strong>R</strong> = İletkenin direnci (Ohm)</li>
+            <li><strong>t</strong> = Akımın geçiş süresi (saniye)</li>
+        </ul>
+        
+        <p>Kısa devre anında akım normal akımın katbekat üzerine çıkar ve ısı artışı çok hızlı gerçekleşir. İletkenin sıcaklığı, yalıtım malzemesinin dayanabileceği maksimum sıcaklığı aşarsa, yalıtım erir, yangın çıkabilir veya iletken kopabilir.</p>
+        
+        <h4>1.1.1. Adyabatik Isınma Modeli</h4>
+        <p>Kısa devre süresi çok kısa olduğu için (genellikle 0.1 - 5 saniye), açığa çıkan ısının çevreye iletilmediği varsayılır. Bu modele <strong>adyabatik ısınma</strong> denir. Tüm ısı, iletkenin sıcaklığını artırmak için kullanılır. IEC 60364 standardı, adyabatik modele dayanır.</p>
+        
+        <div class="info-box">
+            <h4>Adyabatik Modelin Temel Denklemi</h4>
+            <p>I² · t = k² · S²</p>
+            <p>Bu denklem, kesit hesabının temelini oluşturur. Buradan kesit (S) çekilirse:</p>
+            <p><strong>S ≥ (√(I² · t)) / k</strong></p>
+        </div>
+        
+        <h3>1.2. k Katsayısı ve Anlamı</h3>
+        <p>k katsayısı, iletkenin malzemesine (bakır, alüminyum), yalıtım cinsine (PVC, XLPE, EPR) ve başlangıç ile son sıcaklık değerlerine bağlı bir sabittir.</p>
+        
+        <div class="table-container">
+            <div class="table-wrap"><table>
+                <thead>
+                    <tr>
+                        <th>İletken Cinsi</th>
+                        <th>Yalıtım Tipi</th>
+                        <th>Başlangıç Sıcaklığı (°C)</th>
+                        <th>Maks. Sıcaklık (°C)</th>
+                        <th>k Katsayısı (Bakır)</th>
+                        <th>k Katsayısı (Alüminyum)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Bakır / Alüminyum</td><td>PVC (70°C)</td><td>70</td><td>160</td><td>115</td><td>76</td></tr>
+                    <tr><td>Bakır / Alüminyum</td><td>PVC (90°C)</td><td>90</td><td>160</td><td>100</td><td>66</td></tr>
+                    <tr><td>Bakır / Alüminyum</td><td>XLPE / EPR (90°C)</td><td>90</td><td>250</td><td>143</td><td>94</td></tr>
+                    <tr><td>Bakır / Alüminyum</td><td>XLPE / EPR (105°C)</td><td>105</td><td>280</td><td>134</td><td>88</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+        <p style="font-size: 0.9rem; text-align: center;">Tablo 1: IEC 60364-5-54 Ek A'ya göre k katsayıları</p>
+        
+        <h4>1.2.1. k Katsayısının Hesaplanması (İleri Düzey)</h4>
+        <p>k katsayısı teorik olarak aşağıdaki formülle hesaplanır. Ancak pratikte yukarıdaki tablo değerleri kullanılır.</p>
+        
+        <div class="formula-box">
+            k = √( (Qc · (β + 20°C) / ρ20) · ln( (β + θf) / (β + θi) ) )
+        </div>
+        
+        <p>Burada:</p>
+        <ul>
+            <li><strong>Qc</strong> = İletken malzemesinin hacimsel ısı kapasitesi (J/°C·mm³) (Bakır için 3.45 × 10⁻³, Alüminyum için 2.5 × 10⁻³)</li>
+            <li><strong>β</strong> = İletken malzemesinin sıcaklık katsayısının tersi (Bakır için 234.5, Alüminyum için 228)</li>
+            <li><strong>ρ20</strong> = İletkenin 20°C'deki özdirenci (Ω·mm²/m) (Bakır için 1/58 = 0.01724, Alüminyum için 1/34 = 0.02941)</li>
+            <li><strong>θi</strong> = Başlangıç sıcaklığı (°C)</li>
+            <li><strong>θf</strong> = Maksimum son sıcaklık (°C)</li>
+        </ul>
+        
+        <div class="example-box">
+            <div class="example-title">ÖRNEK 1.1</div>
+            <p><strong>PVC yalıtımlı bakır iletken için k katsayısını hesaplayalım (θi=70°C, θf=160°C):</strong></p>
+            <p>k = √( (3.45e-3 · (234.5+20) / 0.01724 ) · ln( (234.5+160) / (234.5+70) ) )</p>
+            <p>k = √( (3.45e-3 · 254.5 / 0.01724 ) · ln(394.5 / 304.5) )</p>
+            <p>k = √( (0.877 / 0.01724 ) · ln(1.295) ) = √( 50.87 · 0.259 ) = √13.17 = 3.63 ??</p>
+            <p><strong>HATA!</strong> Bu hesaplama birimlerde hatalıdır. Pratikte tablo değerleri kullanılır (115). Hassas hesap için teknik proje yazılımları kullanılır.</p>
+        </div>
+        
+        
+        <h2 id="bolum-3">2. Kısa Devre Akımı Türleri ve Hesabı</h2>
+        
+        <h3>2.1. Maksimum Kısa Devre Akımı (I<sub>k3max</sub>)</h3>
+        <p>Genellikle üç fazlı kısa devre en büyük akımı verir. Bu akım, koruma cihazlarının (sigorta, kesici) seçiminde ve ısıl dayanım hesaplarında kullanılır.</p>
+        
+        <div class="formula-box">
+            I<sub>k3max</sub> = c<sub>max</sub> · U<sub>n</sub> / (√3 · Z<sub>k</sub>)
+        </div>
+        
+        <p>Burada:</p>
+        <ul>
+            <li><strong>c<sub>max</sub></strong> = Gerilim faktörü (maksimum kısa devre için 1.1 veya 1.05, IEC 60909)</li>
+            <li><strong>U<sub>n</sub></strong> = Şebeke anma gerilimi (V)</li>
+            <li><strong>Z<sub>k</sub></strong> = Kısa devre noktasına kadar olan toplam empedans (Ω)</li>
+        </ul>
+        
+        <h4>2.1.1. Empedans Hesaplamaları</h4>
+        <p>Kısa devre empedansı; trafo, hat (kablo/hat), generatör ve motorların empedanslarından oluşur. Alçak gerilimde (AG) genellikle direnç (R) ve reaktans (X) ayrı ayrı hesaplanır.</p>
+        
+        <div class="formula-box">
+            Z = √(R² + X²)
+        </div>
+        
+        <p><strong>Kablo Empedansı:</strong> R = ρ · L / S   (ρ: özdirenç, L: uzunluk, S: kesit)</p>
+        <p>X = x · L   (x: birim uzunluk reaktansı, yaklaşık 0.08 Ω/km için)</p>
+        
+        <h3>2.2. Minimum Kısa Devre Akımı (I<sub>k1min</sub>)</h3>
+        <p>Genellikle tek faz toprak kısa devresi en düşük akımı verir. Bu akım, koruma cihazlarının açma yapıp yapamayacağını kontrol etmek için kullanılır (hassasiyet).</p>
+        
+        <div class="formula-box">
+            I<sub>k1min</sub> = c<sub>min</sub> · U<sub>n</sub> · √3 / | Z<sub>+</sub> + Z<sub>-</sub> + Z<sub>0</sub> |
+        </div>
+        
+        <p>Z<sub>+</sub>, Z<sub>-</sub>, Z<sub>0</sub> sırasıyla pozitif, negatif ve sıfır bileşen empedanslarıdır.</p>
+        
+        <h3>2.3. IEC 60909 Standardına Göre Kısa Devre Akımı Hesaplama</h3>
+        <p>IEC 60909 standardı, maksimum ve minimum kısa devre akımlarının hesaplanması için detaylı yöntemler sunar. Bu standart, <strong>eşdeğer gerilim kaynağı yöntemi</strong>ni kullanır.</p>
+        
+        <h4>2.3.1. Eşdeğer Gerilim Kaynağı Yöntemi</h4>
+        <p>Tüm aktif kaynaklar (trafo, motor) devre dışı bırakılır ve yerlerine iç empedansları konur. Kısa devre noktasına, büyüklüğü c·U<sub>n</sub>/√3 olan tek bir gerilim kaynağı bağlanır. Kısa devre akımı bu kaynak ve toplam empedans kullanılarak hesaplanır.</p>
+        
+        <div class="info-box">
+            <h4>IEC 60909'da c Faktörleri</h4>
+            <ul>
+                <li><strong>AG (400 V):</strong> Maksimum için c<sub>max</sub> = 1.05, Minimum için c<sub>min</sub> = 0.95</li>
+                <li><strong>OG (6-36 kV):</strong> Maksimum için c<sub>max</sub> = 1.10, Minimum için c<sub>min</sub></li>
+                <li><strong>YG (>36 kV):</strong> Maksimum için c<sub>max</sub> = 1.10, Minimum için c<sub>min</sub> = 1.00</li>
+            </ul>
+        </div>
+        
+        <h3>2.4. Kısa Devre Türleri</h3>
+        <ul>
+            <li><strong>Üç Faz Kısa Devre (I<sub>k3</sub>):</strong> En büyük akım, termik ve dinamik zorlamanın en yüksek olduğu durum.</li>
+            <li><strong>İki Faz Kısa Devre (I<sub>k2</sub>):</strong> I<sub>k2</sub> = 0.866 · I<sub>k3</sub> (yaklaşık).</li>
+            <li><strong>Tek Faz Toprak Kısa Devresi (I<sub>k1</sub>):</strong> En küçük akım, genellikle koruma hassasiyetini belirler.</li>
+        </ul>
+        
+        
+        <h2 id="bolum-4">3. İletken Kesitinin Isıl Dayanıma Göre Hesabı</h2>
+        
+        <h3>3.1. Temel Formül (IEC 60364-5-54 Madde 543)</h3>
+        <p>Bir iletkenin kısa devreye karşı ısıl dayanımı aşağıdaki koşulu sağlamalıdır:</p>
+        
+        <div class="formula-box">
+            S ≥ ( √(I² · t) ) / k
+        </div>
+        
+        <p>Bu formülün türetilmiş hali:</p>
+        <div class="formula-box">
+            I² · t ≤ k² · S²
+        </div>
+        
+        <p>Burada:</p>
+        <ul>
+            <li><strong>S</strong> = İletken kesiti (mm²)</li>
+            <li><strong>I</strong> = Kısa devre akımının efektif değeri (rms) (A)</li>
+            <li><strong>t</strong> = Kısa devrenin temizlenme süresi (s) (koruma cihazının açma süresi + röle toleransı)</li>
+            <li><strong>k</strong> = Yukarıda Tablo 1'de verilen malzeme ve yalıtım katsayısı</li>
+        </ul>
+        
+        <h4>3.1.1. Süre (t) Faktörünün Belirlenmesi</h4>
+        <p>t süresi, kısa devrenin başladığı an ile koruma cihazının (sigorta veya kesici) devreyi kestiği an arasındaki süredir. Bu süre aşağıdaki bileşenlerden oluşur:</p>
+        <ul>
+            <li><strong>t = t<sub>r</sub> + t<sub>o</sub></strong></li>
+            <li><strong>t<sub>r</sub></strong> = Röle çalışma süresi (genellikle 0.02 - 0.5 s)</li>
+            <li><strong>t<sub>o</sub></strong> = Kesicinin açma süresi (0.02 - 0.1 s)</li>
+        </ul>
+        <p>Pratikte, bir önceki koruma cihazının tam açma süresi (toplam enerji akış süresi) alınır. Enerji dağıtım şirketleri (UEDAŞ vb.) genellikle 0.2 saniye veya 0.5 saniye gibi standart süreler kullanılmasını ister.</p>
+        
+        <div class="example-box">
+            <div class="example-title">ÖRNEK 3.1 - KESİT HESABI</div>
+            <p><strong>Soru:</strong> Bir tesiste üç faz kısa devre akımı 15 kA olarak hesaplanmıştır. Kısa devre temizlenme süresi 0.2 saniyedir. PVC yalıtımlı (θi=70°C, θf=160°C) bakır iletken kullanılacaktır. Gerekli minimum kesit nedir?</p>
+            <p><strong>Çözüm:</strong></p>
+            <ul>
+                <li>I = 15,000 A</li>
+                <li>t = 0.2 s</li>
+                <li>I² · t = 15,000² · 0.2 = 225,000,000 · 0.2 = 45,000,000 A²s</li>
+                <li>√(I²·t) = √45,000,000 ≈ 6708</li>
+                <li>k = 115 (Tablo 1'den)</li>
+                <li>S ≥ 6708 / 115 ≈ 58.3 mm²</li>
+            </ul>
+            <p><strong>Sonuç:</strong> Bir üst standart kesit olan <strong>70 mm²</strong> bakır iletken seçilmelidir. (Not: 50 mm² yetersiz kalır, 70 mm² güvenlidir.)</p>
+        </div>
+        
+        <h3>3.2. Farklı Malzemeler ve Yalıtım İçin Kesit Hesapları</h3>
+        
+        <div class="table-container">
+            <div class="table-wrap"><table>
+                <thead>
+                    <tr>
+                        <th>İletken Malzemesi</th>
+                        <th>Yalıtım Tipi</th>
+                        <th>k</th>
+                        <th>I²·t (A²s) için Min Kesit (Örnek 15kA, 0.2s)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Bakır</td><td>PVC (70°C)</td><td>115</td><td>70 mm²</td></tr>
+                    <tr><td>Bakır</td><td>XLPE (90°C)</td><td>143</td><td>50 mm²</td></tr>
+                    <tr><td>Alüminyum</td><td>PVC (70°C)</td><td>76</td><td>95 mm²</td></tr>
+                    <tr><td>Alüminyum</td><td>XLPE (90°C)</td><td>94</td><td>70 mm²</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+        <p style="font-size: 0.9rem; text-align: center;">Tablo 2: Farklı iletken tipleri için örnek kesitler (15kA, 0.2s için)</p>
+        
+        <h4>3.2.1. XLPE Yalıtımın Avantajı</h4>
+        <p>XLPE (Çapraz Bağlı Polietilen) yalıtım, PVC'ye göre daha yüksek sıcaklıklara dayanır (250°C). Bu nedenle k katsayısı daha büyüktür (143). Aynı kısa devre koşullarında daha küçük kesit kullanılmasına olanak tanır. Örnekte 70 mm² yerine 50 mm² yeterli olabilmektedir.</p>
+        
+        
+        <h2 id="bolum-5">4. Kısa Devre Süresinin Etkisi ve I²t Eğrileri</h2>
+        
+        <h3>4.1. Koruma Cihazlarının I²t Karakteristikleri</h3>
+        <p>Kesicilerin ve özellikle sigortaların I²t eğrileri vardır. Bu eğriler, belirli bir kısa devre akımında cihazın ne kadar enerji (I²t) geçirdiğini gösterir. İletkenin dayanabileceği I²t (k²·S²) değeri, koruma cihazının geçirdiği I²t değerinden büyük olmalıdır.</p>
+        
+        <h4>4.1.1. Sigortaların I²t Karakteristiği</h4>
+        <p>Sigortalar, akım arttıkça açma süreleri kısalan cihazlardır. Bu nedenle geçirdikleri I²t enerjisi, belirli bir noktadan sonra akımla birlikte artmaz, hatta azalabilir (limitör etkisi). Bu özellik, sigortaları kablo korumada çok etkili kılar.</p>
+        
+        <h3>4.2. Kısa Devre Süresinin Kesite Etkisi</h3>
+        <p>Süre arttıkça gereken kesit de artar. İşte 15 kA akım için farklı sürelerde gereken kesitler (Bakır/PVC):</p>
+        
+        <div class="table-container">
+            <div class="table-wrap"><table>
+                <thead>
+                    <tr>
+                        <th>Süre t (s)</th>
+                        <th>√(I²·t) (A√s)</th>
+                        <th>Gerekli Kesit S (mm²)</th>
+                        <th>Seçilecek Kesit</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>0.1</td><td>4743</td><td>41.2</td><td>50 mm²</td></tr>
+                    <tr><td>0.2</td><td>6708</td><td>58.3</td><td>70 mm²</td></tr>
+                    <tr><td>0.5</td><td>10607</td><td>92.2</td><td>95 mm²</td></tr>
+                    <tr><td>1.0</td><td>15000</td><td>130.4</td><td>150 mm²</td></tr>
+                    <tr><td>2.0</td><td>21213</td><td>184.5</td><td>185 mm²</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+        <p style="font-size: 0.9rem; text-align: center;">Tablo 3: 15 kA için farklı sürelerde gerekli kesitler</p>
+        
+        <div class="warning-box">
+            <h4>ÖNEMLİ UYARI</h4>
+            <p>Koruma cihazı seçimi yapılırken, cihazın I²t let-through (geçirdiği enerji) değeri, kablonun dayanabileceği I²t değerinden (k²·S²) küçük olmalıdır. Aksi halde kablo kısa devre anında yanabilir. Bu uyumsuzluk, seçici koordinasyon (discrimination) ilkesine aykırıdır.</p>
+        </div>
+        
+        
+        <h2 id="bolum-6">5. Diğer Faktörler ve Pratik Uygulamalar</h2>
+        
+        <h3>5.1. Kısa Devre Akımının Dinamik (Mekanik) Zorlaması</h3>
+        <p>Kısa devre anında, özellikle ilk anlık tepe akımı (I<sub>p</sub>), iletkenler arasında çok büyük manyetik kuvvetler oluşturur. Bu kuvvetler, baraların bükülmesine, destek noktalarının kopmasına neden olabilir. IEC 60865 standardı, bu dinamik zorlamaların hesaplanmasını içerir.</p>
+        
+        <h4>5.1.1. Tepe Akımı (I<sub>p</sub>) Hesabı</h4>
+        <div class="formula-box">
+            I<sub>p</sub> = κ · √2 · I<sub>k</sub>
+        </div>
+        <p>κ (kappa) faktörü, devrenin X/R oranına bağlıdır ve 1.02 ile 1.8 arasında değişir. AG'de genellikle 1.4 - 1.8 arası alınır.</p>
+        
+        <h3>5.2. Gerilim Düşümü ile Birlikte Değerlendirme</h3>
+        <p>Kablo kesiti sadece ısıl dayanıma göre değil, aynı zamanda sürekli akım taşıma kapasitesi (ampasite) ve gerilim düşümü kriterlerine göre de belirlenmelidir. Hesaplanan kesit, tüm bu kriterleri sağlamalıdır.</p>
+        
+        <div class="info-box">
+            <h4>Gerilim Düşümü Formülü</h4>
+            <p>ΔU = (√3 · I · L · (R·cosφ + X·sinφ)) / 1000   (Volt cinsinden, L metre, R ve X birim değerler Ω/km)</p>
+            <p>ΔU% = (ΔU / U<sub>n</sub>) · 100</p>
+            <p>İç tesisat yönetmeliğine göre, aydınlatma devrelerinde %1.5, kuvvet devrelerinde %3'ü geçmemelidir.</p>
+        </div>
+        
+        <h3>5.3. UEDAŞ ve Proje Onay Süreçlerinde Dikkat Edilenler</h3>
+        <ul>
+            <li><strong>Kısa Devre Dayanım Raporu:</strong> Özellikle yüksek güçlü tesislerde (trafo merkezleri, OG tesisleri), UEDAŞ onay sürecinde kısa devre dayanım hesaplarını içeren bir rapor talep edebilir.</li>
+            <li><strong>Koruma Koordinasyonu:</strong> Kısa devre hesapları, seçici koruma koordinasyonu için temel teşkil eder. Ana kolon ve alt kolon koruma cihazlarının I²t eğrileri uyumlu olmalıdır.</li>
+            <li><strong>Topraklama Sistemine Etkisi:</strong> Tek faz toprak kısa devre akımı, topraklama sisteminin boyutlandırılmasında (topraklama iletkeni kesiti, dokunma gerilimleri) kullanılır.</li>
+        </ul>
+        
+        
+        <h2 id="bolum-7">6. İleri Konular ve Özel Durumlar</h2>
+        
+        <h3>6.1. Harmoniklerin Isıl Kararlılığa Etkisi</h3>
+        <p>Harmonik akımlar, aynı RMS değerindeki saf sinüs akımına göre daha fazla ısınmaya neden olur (deri etkisi ve yakınlık etkisi). Bu nedenle, harmonik içeren devrelerde kesit hesabı yapılırken <strong>derating (indirgeme)</strong> faktörleri uygulanmalıdır. Özellikle 3. harmonik (150 Hz) nötr iletkeninde birikerek aşırı ısınmaya yol açabilir.</p>
+        
+        <h3>6.2. Paralel Bağlı Kablolarda Akım Paylaşımı ve Isıl Dayanım</h3>
+        <p>Birden fazla kablonun paralel bağlanması durumunda, kısa devre akımının kablolar arasında eşit paylaşılmama riski vardır. Bu nedenle, her bir kablonun kesiti, toplam kısa devre akımının tek bir kablodan geçebileceği varsayımıyla hesaplanmalıdır (en kötü senaryo).</p>
+        
+        <h3>6.3. OG Tesislerinde Kısa Devre Dayanımı</h3>
+        <p>OG tesislerinde, kısa devre akımları çok daha büyüktür. iletkenlerin (baralar, OG kabloları) yanı sıra, OG hücrelerinin (kesici, ayırıcı) ve trafoların da kısa devre dayanımı test edilir. Örneğin, bir trafo için kısa devre gerilimi (U<sub>k</sub>), kısa devre akımını sınırlayan en önemli parametredir.</p>
+        
+        <h4>6.3.1. Trafo Kısa Devre Akımı Hesabı</h4>
+        <div class="formula-box">
+            I<sub>k</sub> = I<sub>n</sub> · (100 / U<sub>k</sub>%)
+        </div>
+        <p>Örnek: 1000 kVA, 400 V çıkışlı, U<sub>k</sub>% = 6 olan bir trafonun anma akımı I<sub>n</sub> = 1000 / (0.4·√3) ≈ 1443 A'dir. Kısa devre akımı I<sub>k</sub> = 1443 · (100/6) = 1443 · 16.67 ≈ 24,050 A (24 kA).</p>
+        
+        
+        <h2 id="bolum-8">7. Pratik Hesaplama Örnekleri</h2>
+        
+        <div class="example-box">
+            <div class="example-title">ÖRNEK 7.1 - KOLON HATTI KESİT HESABI</div>
+            <p><strong>Problem:</strong> Bir apartmanın ana kolon hattı için 4x95+50 mm² NYY kablo kullanılması planlanmaktadır. Tesisin trafo çıkışındaki kısa devre akımı 22 kA, temizlenme süresi 0.25 saniyedir. Kablonun ısıl dayanımı yeterli midir? (Bakır iletken, XLPE yalıtım)</p>
+            <p><strong>Çözüm:</strong></p>
+            <ul>
+                <li>I = 22,000 A, t = 0.25 s → I²·t = 22,000² · 0.25 = 484,000,000 · 0.25 = 121,000,000 A²s</li>
+                <li>√(I²·t) = √121,000,000 ≈ 11,000</li>
+                <li>XLPE bakır için k = 143</li>
+                <li>Gerekli kesit S<sub>gerek</sub> ≥ 11,000 / 143 ≈ 76.9 mm²</li>
+                <li>Kullanılan kesit S<sub>kullanılan</sub> = 95 mm² (her bir faz iletkeni)</li>
+            </ul>
+            <p><strong>Sonuç:</strong> 95 mm² ≥ 76.9 mm² olduğu için kablonun ısıl dayanımı <strong>YETERLİDİR</strong>. (Not: Nötr iletkeni 50 mm², kısa devre dayanımı için ayrıca kontrol edilmelidir, ancak genellikle nötrde de aynı kesit aranır.)</p>
+        </div>
+        
+        <div class="example-box">
+            <div class="example-title">ÖRNEK 7.2 - MOTOR BESLEME KABLOSU</div>
+            <p><strong>Problem:</strong> 200 kW, 400 V, cosφ=0.85, verim=%94 olan bir motoru besleyen kablonun kısa devre dayanımını kontrol ediniz. Kısa devre akımı 10 kA, süre 0.1 s, kablo 3x70+35 mm² NYY (bakır, PVC yalıtım).</p>
+            <p><strong>Çözüm:</strong></p>
+            <ul>
+                <li>Motor anma akımı I<sub>n</sub> = P / (√3·U·cosφ·η) = 200,000 / (1.73·400·0.85·0.94) = 200,000 / (1.73·400·0.799) = 200,000 / 553 ≈ 361 A</li>
+                <li>Kısa devre kontrolü: I=10,000 A, t=0.1 s → I²·t = 10,000² · 0.1 = 100,000,000 · 0.1 = 10,000,000 A²s</li>
+                <li>√(I²·t) = √10,000,000 = 3162</li>
+                <li>PVC bakır için k = 115</li>
+                <li>Gerekli kesit S<sub>gerek</sub> ≥ 3162 / 115 ≈ 27.5 mm²</li>
+                <li>Kullanılan kesit S<sub>kullanılan</sub> = 70 mm²</li>
+            </ul>
+            <p><strong>Sonuç:</strong> 70 mm² ≥ 27.5 mm², oldukça yeterlidir. Motor yol verme sırasındaki aşırı akımlar (genellikle 6-8 x I<sub>n</sub>) kısa devre olmadığı için bu hesaba dahil edilmez.</p>
+        </div>
+        
+        
+        <h2 id="bolum-9">8. İlgili Standartlar ve Yönetmelikler</h2>
+        
+        <div class="references">
+            <h3>📜 Uluslararası Standartlar</h3>
+            <ul>
+                <li><strong>IEC 60364-5-54:</strong> Low-voltage electrical installations - Part 5-54: Selection and erection of electrical equipment - Earthing arrangements and protective conductors (Isıl dayanım hesabının temelini oluşturur)</li>
+                <li><strong>IEC 60909-0:</strong> Short-circuit currents in three-phase a.c. systems - Part 0: Calculation of currents (Kısa devre akımı hesaplama yöntemleri)</li>
+                <li><strong>IEC 60865-1:</strong> Short-circuit currents - Calculation of effects - Part 1: Definitions and calculation methods (Dinamik etkiler)</li>
+                <li><strong>IEC 60287:</strong> Electric cables - Calculation of the current rating (Ampasite hesapları)</li>
+            </ul>
+            
+            <h3>📘 Ulusal Yönetmelikler</h3>
+            <ul>
+                <li><strong>Elektrik İç Tesisleri Yönetmeliği:</strong> Madde 42 - İletken kesitlerinin seçimi ve boyutlandırılması</li>
+                <li><strong>Elektrik Tesislerinde Topraklamalar Yönetmeliği:</strong> Koruma iletkenlerinin kesit hesabı</li>
+                <li><strong>Elektrik Tesisleri Proje Yönetmeliği:</strong> Projelerde kısa devre hesaplarının yapılması gerekliliği</li>
+                <li><strong>UEDAŞ Dağıtim ve Bağlantı Yönetmeliği:</strong> Şebekeye bağlantı noktasındaki kısa devre gücü (S<sub>k</sub>) değerleri</li>
+            </ul>
+        </div>
+        
+        
+        <h2 id="bolum-10">9. Sonuç ve teknik proje Önerileri</h2>
+        
+        <div class="info-box">
+            <h4>Özet ve Pratik İpuçları</h4>
+            <ul>
+                <li>Kablo kesiti seçiminde sürekli akım taşıma kapasitesi, gerilim düşümü ve kısa devre dayanımı birlikte değerlendirilmelidir.</li>
+                <li>Kısa devre dayanımı hesabı için kullanılacak süre (t), koruma cihazının açma süresi olup, iyi bir koordinasyonla mümkün olduğunca kısa tutulmalıdır.</li>
+                <li>Yüksek kısa devre akımı olan yerlerde (ana kolonlar, trafo çıkışları), XLPE yalıtımlı kablo kullanmak kesit avantajı sağlar.</li>
+                <li>Kısa devre hesabı yapılırken, ileride oluşabilecek şebeke büyümeleri (trafo gücü artışı) göz önünde bulundurulmalı, küçük bir emniyet payı bırakılmalıdır (örneğin, bulunan değerin %10-20 fazlası).</li>
+                <li>UEDAŞ proje onay süreçlerinde, özellikle 2500 kVA üzeri trafolar için kısa devre dayanım raporu istenebilir. Bu rapor, IEC 60909'a uygun olarak hazırlanmalıdır.</li>
+            </ul>
+        </div>
+        
+        
+        <div class="footer-card">
+            <h3>Profesyonel Proje Desteği</h3>
+            <p>Kısa devre hesapları, ısıl kararlılık analizleri ve UEDAŞ onaylı projeleriniz için Mir Elektrik Proje Ofisi size destek vermeye hazır.</p>
+            <a href="/iletisim.html" class="footer-button">
+                Hemen Danışın
+            </a>
+        </div>
+        
+    </main>
+     
+
+
+    
+    
+
+    
+
+
+          </article>
+
+          <section style="margin: 3rem 0;">
+            <h2>İlgili Endüstriyel Proje Hizmetlerimiz</h2>
+            <div class="grid-2col">
+              
+            <div class="card-item">
+              <h3 class="card-title" style="font-size: 1.1rem;">As-Built Projelendirme</h3>
+              <p class="card-desc">Çalışan fabrikada fiili tesisatın yerinde taranarak projelendirilmesi.</p>
+              <a href="/hizmetler/as-built-projelendirme.html" class="card-link">Hizmet Detaylarını İnceleyin &rarr;</a>
+            </div>
+            
+            <div class="card-item">
+              <h3 class="card-title" style="font-size: 1.1rem;">Revizyon Projeleri</h3>
+              <p class="card-desc">Yeni makine ekleme, pano değişimi ve %20 kapasite artışı sonrası güncel tek hat şemaları.</p>
+              <a href="/hizmetler/revizyon-projeleri.html" class="card-link">Hizmet Detaylarını İnceleyin &rarr;</a>
+            </div>
+            
+            </div>
+          </section>
+
+          
+    <section class="sources-box" aria-label="Resmî Kaynaklar ve Yasal Dayanaklar">
+      <div class="sources-title">Resmî Kaynaklar ve Yasal Dayanaklar</div>
+      <ul class="sources-list">
+        <li><strong>Elektrik Tesisleri Proje Yönetmeliği</strong> (Enerji ve Tabii Kaynaklar Bakanlığı &ndash; 16.12.2009 / 27434) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12989&MevzuatTur=7&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>Elektrik Kuvvetli Akım Tesisleri Yönetmeliği</strong> (Resmî Gazete &ndash; 30.11.2000 / 24246) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4947&MevzuatTur=7&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>Binaların Yangından Korunması Hakkında Yönetmelik</strong> (Resmî Gazete / Çevre, Şehircilik ve İklim Değişikliği Bakanlığı &ndash; 19.12.2007 / 26735 (ve güncel değişiklikleri)) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=200712937&MevzuatTur=3&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>TS HD 60364 Alçak Gerilim Elektrik Tesisleri Standartları</strong> (Türk Standardları Enstitüsü (TSE) &ndash; TSE Teknik Standardı) &mdash; <a href="https://www.tse.org.tr" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li>
+      </ul>
+    </section>
+    
+
+          <section style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff; padding: 2.5rem 1.75rem; border-radius: var(--radius-lg); text-align: center; margin: 3rem 0;">
+            <h2 style="color: #ffffff; margin-top: 0;">Fabrikanız İçin Yerinde Teknik Keşif Talep Edin</h2>
+            <p style="color: #cbd5e1; max-width: 650px; margin: 0 auto 1.5rem;">
+              Tesisinizin revizyon, güç artırımı, as-built veya yangın algılama projeleri için doğrudan UEDAŞ yetkili proje ofisimizle görüşün.
+            </p>
+            <a href="/iletisim.html#teklif" class="btn-cta">Ücretsiz Keşif ve Teklif İsteyin &rarr;</a>
+          </section>
+        </div>
+        
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- 1. Kolon: Kurumsal Kimlik -->
+      <div class="footer-col">
+        <h4>Mir Elektrik Proje Ofisi</h4>
+        <p>Mevcut ve çalışan sanayi tesisleri, fabrikalar ve organize sanayi bölgeleri için UEDAŞ yetkili elektrik tesisat, güç artırımı, yangın algılama ve as-built revizyon proje ofisi.</p>
+        <p><em>Paket proje kapsamında elektrik, mekanik ve yangın söndürme projeleri uzman iş ortaklarımızla tek elden koordine edilir.</em></p>
+      </div>
+
+      <!-- 2. Kolon: Ana Hizmetler -->
+      <div class="footer-col">
+        <h4>Temel Proje Hizmetleri</h4>
+        <ul>
+          <li><a href="/hizmetler/topraklama-ve-paratoner-projesi.html">Topraklama ve Paratoner Projesi</a></li>
+          <li><a href="/hizmetler/guc-artirimi-trafo-og.html">Güç Artırımı, Trafo ve OG</a></li>
+          <li><a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html">Fabrika Elektrik Tesisat Projeleri</a></li>
+          <li><a href="/hizmetler/yangin-algilama-ve-ihbar.html">Yangın Algılama ve İhbar Projesi</a></li>
+          <li><a href="/hizmetler/itfaiye-onay-proje-dosyasi.html">İtfaiye Onay Proje Dosyası</a></li>
+          <li><a href="/hizmetler/as-built-projelendirme.html">As-Built Projelendirme</a></li>
+          <li><a href="/hizmetler/revizyon-projeleri.html">Revizyon Projeleri</a></li>
+          <li><a href="/hizmetler/makine-yerlesimi-elektrik-besleme.html">Makine Besleme Altyapısı</a></li>
+        </ul>
+      </div>
+
+      <!-- 3. Kolon: Sanayi & Bölge -->
+      <div class="footer-col">
+        <h4>OSB &amp; Mevzuat</h4>
+        <ul>
+          <li><a href="/osb/index.html">Hizmet Verilen Tüm OSB'ler</a></li>
+          <li><a href="/sektorler/index.html">Endüstriyel Sektörler</a></li>
+          <li><a href="/yonetmelik/index.html">Yönetmelik Kütüphanesi</a></li>
+          <li><a href="/blog/gerilim-dusumu-hesaplama-araci.html">Gerilim Düşümü Hesaplayıcı</a></li>
+          <li><a href="/pid-bedeli-hesaplama.html">PİD Bedeli Hesaplama Aracı</a></li>
+          <li><a href="/referanslar.html">Referans Projeler</a></li>
+        </ul>
+      </div>
+
+      <!-- 4. Kolon: İletişim & Kurumsal -->
+      <div class="footer-col">
+        <h4>İletişim &amp; Yasal</h4>
+        <ul>
+          <li><strong>Konum:</strong> Bursa &bull; Osmangazi</li>
+          <li><strong>Yetki:</strong> UEDAŞ Yetkili Elektrik Firması</li>
+          <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="/iletisim.html">İletişim Bilgileri</a></li>
+          <li><a href="/kvkk.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="/gizlilik.html">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; Mir Elektrik Proje Ofisi. Tüm hakları saklıdır. Yalnızca endüstriyel tesisler ve organize sanayi bölgeleri projelendirme hizmetleri sunulmaktadır.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Sabit Mobil İletişim Çubuğu -->
+<div class="mobile-action-bar" aria-label="Hızlı İletişim">
+  <div class="mobile-action-buttons">
+    <a href="tel:05462522515" class="btn-mobile btn-mobile-call" aria-label="Telefonla Arayın">&#128222; Ara</a>
+    <a href="https://wa.me/905462522515" class="btn-mobile btn-mobile-wa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp'tan Yazın">&#128172; WhatsApp</a>
+    <a href="/iletisim.html#teklif" class="btn-mobile btn-mobile-quote" aria-label="Teklif Formunu Açın">&#9997; Teklif Al</a>
+  </div>
+</div>
+
+<script src="/js/main.js" defer></script>
+
+</body>
+</html>

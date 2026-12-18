@@ -1,0 +1,87 @@
+RewriteEngine On
+
+# sitemap.xml ve robots.txt istisnasi
+RewriteCond %{REQUEST_URI} ^/(sitemap\.xml|robots\.txt)$ [NC]
+RewriteRule ^ - [L]
+
+# HTTPS ve www kanonik yonlendirme
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteRule ^(.*)$ https://www.mirelektrikproje.com.tr/$1 [R=301,L]
+
+# Eski ve kaldirilan konut/ticari/ilce/abone sayfalari (410 Gone)
+RewriteRule ^blog/elektrik-ruhsat/engelli-erisimi-ergonomi\.html$ - [G,L]
+RewriteRule ^ilceler(?:/|$) - [G,L]
+RewriteRule ^hizmetler/abone(?:/|$) - [G,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/konut(?:/|$) - [G,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/is-yeri(?:/|$) - [G,L]
+
+# Eski endustriyel URL'ler -> Yeni 301 yonlendirmeler
+RewriteRule ^hizmetler\.html$ /hizmetler/index.html [R=301,L]
+RewriteRule ^hizmetlerimiz$ /hizmetler/index.html [R=301,L]
+RewriteRule ^blog\.html$ /blog/index.html [R=301,L]
+RewriteRule ^blog$ /blog/index.html [R=301,L]
+RewriteRule ^teklif\.html$ /iletisim.html#teklif [R=301,L]
+RewriteRule ^iletisim$ /iletisim.html [R=301,L]
+RewriteRule ^hizmetler/elektrik-ruhsat-projeleri\.html$ /hizmetler/fabrika-elektrik-tesisat-projeleri.html [R=301,L]
+RewriteRule ^hizmetler/elektrik-guc-artirimi\.html$ /hizmetler/guc-artirimi-trafo-og.html [R=301,L]
+RewriteRule ^hizmetler/fabrika-as-built-revizyon\.html$ /hizmetler/as-built-projelendirme.html [R=301,L]
+RewriteRule ^hizmetler/denetim-oncesi-kesif\.html$ /hizmetler/topraklama-ve-paratoner-projesi.html [R=301,L]
+RewriteRule ^hizmetler/paratoner-projeleri\.html$ /hizmetler/topraklama-ve-paratoner-projesi.html [R=301,L]
+RewriteRule ^hizmetler/yangin-algilama-projeleri\.html$ /hizmetler/yangin-algilama-ve-ihbar.html [R=301,L]
+RewriteRule ^hizmetler/yangin-uyum-rehberi\.html$ /hizmetler/itfaiye-onay-proje-dosyasi.html [R=301,L]
+RewriteRule ^hizmetler/elektrik-abone-projeleri\.html$ /hizmetler/guc-artirimi-trafo-og.html [R=301,L]
+RewriteRule ^hizmetler/abonelik-islemleri\.html$ /hizmetler/guc-artirimi-trafo-og.html [R=301,L]
+RewriteRule ^hizmetler/elektrikli-arac-sarj\.html$ /hizmetler/fabrika-elektrik-tesisat-projeleri.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/elektrik-guc-artirimi\.html$ /hizmetler/guc-artirimi-trafo-og.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/dosab\.html$ /osb/dosab.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/bursa-osb\.html$ /osb/bursa-osb.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/nilufer-osb\.html$ /osb/nilufer-osb.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/hasanaga-osb\.html$ /osb/hasanaga-osb.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/kayapa-osb\.html$ /osb/kayapa-osb.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/kestel-osb\.html$ /osb/kestel-osb.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/barakfakih-osb\.html$ /osb/barakfakih-osb.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/uludag-osb\.html$ /osb/uludag-osb.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/bursa-deri-osb\.html$ /osb/bursa-deri-osb.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/tosab\.html$ /osb/tosab.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/bursa-teknoloji-osb\.html$ /osb/bursa-teknoloji-osb.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/inegol-osb\.html$ /osb/inegol-osb.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/inegol-mobilya-osb\.html$ /osb/inegol-mobilya-osb.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/yenice-osb\.html$ /osb/yenice-osb.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/mustafakemalpasa-osb\.html$ /osb/mustafakemalpasa-osb.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/mustafakemalpasa-mermerciler-osb\.html$ /osb/mustafakemalpasa-mermerciler-osb.html [R=301,L]
+RewriteRule ^hizmetler/bursa-elektrik-guc-artirimi/fabrika/yenisehir-osb\.html$ /osb/yenisehir-osb.html [R=301,L]
+RewriteRule ^hizmetler/yangin-algilama-projeleri/fabrika/barakfakih-osb\.html$ /osb/barakfakih-osb.html [R=301,L]
+RewriteRule ^hizmetler/yangin-algilama-projeleri/fabrika/bursa-bosb-yangin-projesi\.html$ /osb/bursa-osb.html [R=301,L]
+RewriteRule ^hizmetler/yangin-algilama-projeleri/fabrika/bursa-osb\.html$ /osb/bursa-osb.html [R=301,L]
+RewriteRule ^hizmetler/yangin-algilama-projeleri/fabrika/bursa-teknoloji-osb\.html$ /osb/bursa-teknoloji-osb.html [R=301,L]
+RewriteRule ^hizmetler/yangin-algilama-projeleri/fabrika/demirtas-osb\.html$ /osb/dosab.html [R=301,L]
+RewriteRule ^hizmetler/yangin-algilama-projeleri/fabrika/hasanaga-osb\.html$ /osb/hasanaga-osb.html [R=301,L]
+RewriteRule ^hizmetler/yangin-algilama-projeleri/fabrika/inegol-mobilya-osb\.html$ /osb/inegol-mobilya-osb.html [R=301,L]
+RewriteRule ^hizmetler/yangin-algilama-projeleri/fabrika/inegol-osb\.html$ /osb/inegol-osb.html [R=301,L]
+RewriteRule ^hizmetler/yangin-algilama-projeleri/fabrika/kayapa-osb\.html$ /osb/kayapa-osb.html [R=301,L]
+RewriteRule ^hizmetler/yangin-algilama-projeleri/fabrika/kestel-osb\.html$ /osb/kestel-osb.html [R=301,L]
+RewriteRule ^hizmetler/yangin-algilama-projeleri/fabrika/nilufer-osb\.html$ /osb/nilufer-osb.html [R=301,L]
+RewriteRule ^hizmetler/yangin-algilama-projeleri/fabrika/uludag-osb\.html$ /osb/uludag-osb.html [R=301,L]
+RewriteRule ^blog/kategori/elektrik-ruhsat$ /blog/index.html [R=301,L]
+
+# Ozel 404 sayfasi
+ErrorDocument 404 /404.html
+
+# GZIP Sikistirma
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/xml
+</IfModule>
+
+# Tarayici Onbellekleme
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpg "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+</IfModule>
+
+DirectoryIndex index.html

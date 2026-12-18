@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a192f">
+  <title>Kablo Akım Taşıma Kapasitesi ve Çevresel Düzeltme Faktörleri</title>
+  <meta name="description" content="Endüstriyel kablo tavalarında derating faktörleri, ortam sıcaklığı ve gruplama hesapları.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/akim-tasima-kapasitesi-cevresel-faktorler.html">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:title" content="Kablo Akım Taşıma Kapasitesi ve Çevresel Düzeltme Faktörleri">
+  <meta property="og:description" content="Endüstriyel kablo tavalarında derating faktörleri, ortam sıcaklığı ve gruplama hesapları.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/akim-tasima-kapasitesi-cevresel-faktorler.html">
+  <meta property="og:image" content="https://www.mirelektrikproje.com.tr/images/og-cover.jpg">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Mir Elektrik Proje Ofisi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kablo Akım Taşıma Kapasitesi ve Çevresel Düzeltme Faktörleri">
+  <meta name="twitter:description" content="Endüstriyel kablo tavalarında derating faktörleri, ortam sıcaklığı ve gruplama hesapları.">
+  <meta name="twitter:image" content="https://www.mirelektrikproje.com.tr/images/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23d97706' font-family='Arial,sans-serif' font-weight='bold' font-size='26'%3EM%C4%B0R%3C/text%3E%3C/svg%3E">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Kablo Akım Taşıma Kapasitesi ve Çevresel Düzeltme Faktörleri",
+  "description": "Endüstriyel kablo tavalarında derating faktörleri, ortam sıcaklığı ve gruplama hesapları.",
+  "image": "https://www.mirelektrikproje.com.tr/images/og-cover.jpg",
+  "datePublished": "2026-01-15",
+  "dateModified": "2026-12-09",
+  "author": {
+    "@type": "Organization",
+    "name": "Mir Elektrik Proje Ofisi"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mir Elektrik Proje Ofisi"
+  },
+  "mainEntityOfPage": "https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/akim-tasima-kapasitesi-cevresel-faktorler.html"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Ana Sayfa",
+      "item": "https://www.mirelektrikproje.com.tr/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Teknik Blog",
+      "item": "https://www.mirelektrikproje.com.tr/blog/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Kablo Akım Taşıma Kapasitesi ve Çevresel Düzeltme Faktörleri",
+      "item": "https://www.mirelektrikproje.com.tr/blog/elektrik-ruhsat/akim-tasima-kapasitesi-cevresel-faktorler.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a href="#ana-icerik" class="skip-link">İçeriğe Atla</a>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a href="/index.html" class="brand-logo" aria-label="Mir Elektrik Proje Ofisi Ana Sayfa">
+      <span class="logo-badge">MİR</span>
+      <div class="brand-text">
+        <span class="brand-name">MİR ELEKTRİK</span>
+        <span class="brand-tagline">Proje Ofisi &bull; UEDAŞ Yetkili</span>
+      </div>
+    </a>
+
+    <button class="menu-toggle" aria-expanded="false" aria-label="Menüyü Aç/Kapat">
+      &#9776; Menü
+    </button>
+
+    <nav class="site-nav" aria-label="Ana Menü">
+      <ul class="nav-list">
+        <li><a href="/index.html" class="nav-link">Ana Sayfa</a></li>
+        
+        <li class="has-dropdown">
+          <a href="/hizmetler/index.html" class="nav-link" aria-haspopup="true">Hizmetler &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="/hizmetler/elektrik/index.html" class="dropdown-item"><strong>Elektrik Projeleri</strong></a>
+            <a href="/hizmetler/topraklama-ve-paratoner-projesi.html" class="dropdown-item">&bull; Topraklama ve Paratoner</a>
+            <a href="/hizmetler/guc-artirimi-trafo-og.html" class="dropdown-item">&bull; Güç Artırımı, Trafo &amp; OG</a>
+            <a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html" class="dropdown-item">&bull; Fabrika Elektrik Tesisat</a>
+            <a href="/hizmetler/kompanzasyon-ve-harmonik-filtre.html" class="dropdown-item">&bull; Kompanzasyon &amp; Harmonik</a>
+            
+            <a href="/hizmetler/yangin-itfaiye/index.html" class="dropdown-item"><strong>Yangın ve İtfaiye</strong></a>
+            <a href="/hizmetler/yangin-algilama-ve-ihbar.html" class="dropdown-item">&bull; Yangın Algılama &amp; İhbar</a>
+            <a href="/hizmetler/itfaiye-onay-proje-dosyasi.html" class="dropdown-item">&bull; İtfaiye Onay Dosyası</a>
+            <a href="/hizmetler/fabrika-yangin-guvenligi-paketi.html" class="dropdown-item">&bull; Yangın Güvenliği Paketi</a>
+
+            <a href="/hizmetler/revizyon-asbuilt/index.html" class="dropdown-item"><strong>Revizyon ve As-Built</strong></a>
+            <a href="/hizmetler/as-built-projelendirme.html" class="dropdown-item">&bull; As-Built Projelendirme</a>
+            <a href="/hizmetler/revizyon-projeleri.html" class="dropdown-item">&bull; Revizyon Projeleri</a>
+            <a href="/hizmetler/makine-yerlesimi-elektrik-besleme.html" class="dropdown-item">&bull; Makine Besleme Altyapısı</a>
+
+            <a href="/hizmetler/koordinasyon/index.html" class="dropdown-item"><strong>Proje Koordinasyonu &amp; Destek</strong></a>
+            <a href="/hizmetler/elektrik-mekanik-proje-koordinasyonu.html" class="dropdown-item">&bull; Elektrik-Mekanik Koordinasyon</a>
+            <a href="/hizmetler/yurt-disi-projeler-elektrik-cizimi.html" class="dropdown-item">&bull; Yurt Dışı Proje Çizimi</a>
+            <a href="/hizmetler/bursa-disi-firmalara-proje-destegi.html" class="dropdown-item">&bull; Bursa Dışı Proje Desteği</a>
+          </div>
+        </li>
+
+        <li><a href="/osb/index.html" class="nav-link">OSB'ler</a></li>
+        <li><a href="/sektorler/index.html" class="nav-link">Sektörler</a></li>
+
+        <li class="has-dropdown">
+          <a href="/blog/index.html" class="nav-link" aria-haspopup="true">Yönetmelik &amp; Blog &#9662;</a>
+          <div class="dropdown-menu">
+            <a href="/yonetmelik/index.html" class="dropdown-item"><strong>Yönetmelik Kütüphanesi</strong></a>
+            <a href="/blog/index.html" class="dropdown-item">Teknik Makaleler</a>
+            <a href="/blog/gerilim-dusumu-hesaplama-araci.html" class="dropdown-item">Gerilim Düşümü Hesaplayıcı</a>
+            <a href="/pid-bedeli-hesaplama.html" class="dropdown-item">PİD Bedeli Hesaplama Aracı</a>
+          </div>
+        </li>
+
+        <li><a href="/iletisim.html" class="nav-link">İletişim</a></li>
+      </ul>
+
+      <a href="/iletisim.html#teklif" class="btn-cta">Teklif Al</a>
+    </nav>
+  </div>
+</header>
+
+
+  <main id="ana-icerik">
+    
+        <section class="page-hero">
+          <div class="container">
+            <div class="badge-tag">📘 HESAPLAMALAR & ARAÇLAR &bull; MİR ELEKTRİK BİLGİ BANKASI</div>
+            <h1>Kablo Akım Taşıma Kapasitesi ve Çevresel Düzeltme Faktörleri</h1>
+            <p>Endüstriyel kablo tavalarında derating faktörleri, ortam sıcaklığı ve gruplama hesapları.</p>
+          </div>
+        </section>
+
+        <div class="container" style="margin-top: 2.25rem;">
+          <div class="breadcrumb">
+            <a href="/index.html">Ana Sayfa</a> &raquo;
+            <a href="/blog/index.html">Teknik Blog</a> &raquo;
+            <span>Kablo Akım Taşıma Kapasitesi ve Çevresel Düzeltme Faktörleri</span>
+          </div>
+
+          <div class="kisaca-box">
+            <div class="kisaca-title">Kısaca: Bu Rehber Ne Sağlar?</div>
+            <p>
+              Endüstriyel kablo tavalarında derating faktörleri, ortam sıcaklığı ve gruplama hesapları. Bu teknik inceleme, Bursa Organize Sanayi Bölgeleri ve endüstriyel tesis projelerinde yürürlükteki yönetmelikler çerçevesinde doğru teknik kararlar almanız için Mir Elektrik Proje Ofisi tarafından hazırlanmıştır.
+            </p>
+          </div>
+
+          
+    <nav class="toc-box" aria-label="İçindekiler">
+      <div class="toc-title">Bu Teknik Rehberde Neler Var?</div>
+      <ol class="toc-list">
+        <li><a href="#bolum-1">Bölüm 1: Temel Kavramlar ve Tanımlar</a></li><li><a href="#bolum-2">Bölüm 2: Kurulum Metotları (Installation Methods)</a></li><li><a href="#bolum-3">Bölüm 3: Çevresel Düzeltme Faktörleri (Derating)</a></li><li><a href="#bolum-4">Bölüm 4: Kablo Tipi ve Malzemeye Göre Düzeltme</a></li><li><a href="#bolum-5">Bölüm 5: Özel Durumlar ve Geçici Yükler</a></li><li><a href="#bolum-6">Bölüm 6: Pratik Örnekler</a></li><li><a href="#bolum-7">Bölüm 7: Sık Yapılan Hatalar</a></li><li><a href="#bolum-8">Bölüm 8: Yazılım ve Excel Kullanımı</a></li><li><a href="#bolum-9">Bölüm 9: Güncel Gelişmeler ve 2026 Uygulamaları</a></li><li><a href="#bolum-10">Bölüm 10: Özet Tablo ve Karar Ağacı</a></li>
+      </ol>
+    </nav>
+    
+
+          <article class="article-body">
+            
+
+
+
+    <div class="container">
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <div style="background: white; border-radius: 32px; padding: 40px; margin: 40px 0; box-shadow: 0 15px 35px rgba(0,0,0,0.05); border-left: 6px solid #ffb347;">
+            <p style="font-size: 1.15rem; margin-bottom: 20px; color: #0a2a44; font-weight: 500;">🌡️ Bir kablonun akım taşıma kapasitesi (ampasite), yalnızca iletken kesitine ve malzemesine bağlı değildir. Ortam sıcaklığı, döşeme şekli, yan yana kablo sayısı, toprak termik direnci, güneş ışınımı, rüzgar, nem ve daha birçok çevresel faktör, kablonun ne kadar akım taşıyabileceğini doğrudan etkiler.</p>
+            
+            <p style="font-size: 1.05rem; margin-bottom: 15px;"><strong>IEC 60364-5-52</strong> standardı, farklı kurulum metotları (A1-G) için akım taşıma kapasitesi tabloları ve tüm çevresel faktörler için düzeltme katsayıları (derating faktörleri) tanımlar. Bu faktörler uygulanmadan yapılan kesit seçimleri, kabloların aşırı ısınmasına, yalıtımın bozulmasına, yangın riskine ve sistem arızalarına yol açar.</p>
+            
+            <p style="font-size: 1.05rem; margin-bottom: 0;">Bu teknik rehberde, <strong>50 maddede</strong> akım taşıma kapasitesi tanımından başlayarak, tüm kurulum metotlarını, çevresel düzeltme faktörlerini, pratik örnekleri, sık yapılan hataları, yazılım kullanımını, güncel gelişmeleri ve karar ağacını bulacaksınız.</p>
+        </div>
+        
+        
+        
+        
+        
+        <h2 id="bolum-1" class="section-title"><i class="fas fa-bolt" style="margin-right: 10px;"></i> Bölüm 1: Temel Kavramlar ve Tanımlar</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Akım Taşıma Kapasitesi (Current-Carrying Capacity) Tanımı</h3>
+                <p>İletkenin, üzerinden geçen akım nedeniyle oluşan sıcaklığın, yalıtım malzemesinin maksimum çalışma sıcaklığını aşmadan sürekli olarak taşıyabileceği en büyük akım değeridir. Bu değer, kablonun kesiti, malzemesi, yalıtım tipi ve çevre koşullarına bağlıdır. Birimi amper (A)'dir.</p>
+                <span class="badge">Temel</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Referans Koşulları (Reference Conditions)</h3>
+                <p>IEC 60364-5-52 standart tablolarındaki akım taşıma kapasiteleri belirli referans koşullar için geçerlidir: Ortam sıcaklığı havada 30°C, toprakta 20°C, tek devre, serbest hava akışı, toprak termik direnci 1.0 K·m/W, gömülme derinliği 0.7 m. Farklı koşullarda düzeltme faktörleri uygulanır.</p>
+                <span class="badge">Referans</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>İletken Maksimum Çalışma Sıcaklıkları</h3>
+                <p>PVC izolasyonlu kablolar maksimum 70°C'de çalışabilir. XLPE veya EPR izolasyonlu kablolar 90°C'ye dayanır. Mineral izolasyonlu kablolar 105°C'ye kadar çalışabilir. Bu sıcaklıklar, iletkenin üzerindeki yalıtımın bozulmadan dayanabileceği maksimum sıcaklıklardır. Aşılması yalıtım ömrünü kısaltır.</p>
+                <span class="badge">Sıcaklık</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Akım Taşıma Kapasitesi Tablolarının Kaynakları</h3>
+                <p>IEC 60364-5-52 Tablo B.52.x serisi uluslararası referanstır. TS HD 60364-5-52 Türk standardı olarak birebir uyarlanmıştır. Kablo üreticilerinin katalogları da pratik hesaplar için kullanılır. Bu tablolar, farklı kurulum metotları, kablo tipleri ve kesitler için baz akım değerlerini verir.</p>
+                <span class="badge">Kaynak</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-2" class="section-title"><i class="fas fa-tools" style="margin-right: 10px;"></i> Bölüm 2: Kurulum Metotları (Installation Methods)</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Kurulum Metotları Genel Sınıflandırma (A1–G)</h3>
+                <p>IEC Tablo A.52.1 / B.52.1'de 8 ana kurulum metodu tanımlanır: A1 (yalıtımlı duvar içi boru), A2 (çok damarlı kablo duvar içi boru), B1 (kanal içi), B2 (kanalet içi), C (havada klipsli), D (toprakta gömülü), E (raf/askı), F/G (çok katlı/çoklu devre). Her metodun ısı dağılımı farklıdır.</p>
+                <span class="badge">Metot</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Havada Serbest (Method C – klipsli duvar, tavan)</h3>
+                <p>Kabloların duvar veya tavana klipslerle tutturulduğu, hava ile serbestçe temas ettiği montaj şeklidir. Tek katmanlı ve iyi havalandırma sağlandığı için en yüksek akım taşıma kapasitesini verir. Isı, kablo yüzeyinden havaya rahatça dağılır. Özellikle pano içi kablolamada tercih edilir.</p>
+                <span class="badge">Metod C</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Havada Tek Katmanlı Dik veya Yatay (Method E)</h3>
+                <p>Kabloların raflar veya askılar üzerinde tek katmanlı olarak döşendiği, ancak birbirine tam temas etmediği (aralıklı) montaj şeklidir. Metod C'den biraz daha düşük kapasite verir. Endüstriyel tesislerde kablo rafları yaygındır. Isı dağılımı iyidir ancak tam serbest değildir.</p>
+                <span class="badge">Metod E</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Havada Çok Katmanlı / Demet (Method F/G)</h3>
+                <p>Kabloların üst üste yığıldığı veya sıkı demetler halinde bağlandığı montaj şeklidir. Isı birikimi en fazla bu metotta olur. Kapasite %30-50 düşer. Genelde kablo merdivenlerinde çok katlı döşemelerde veya kablo demetlerinde görülür. Kesinlikle derating uygulanmalıdır.</p>
+                <span class="badge">Metod F/G</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Kanallarda / Kanaletlerde (Method B1/B2)</h3>
+                <p>Kabloların plastik veya metal kanallar içinde döşendiği montaj şeklidir. Kanal içinde hava sirkülasyonu sınırlıdır, ısı birikir. Özellikle ofislerde, ticari binalarda duvar tipi kanaletler yaygındır. Kanalın boyutu, doluluk oranı ve kapalı/açık olması kapasiteyi etkiler.</p>
+                <span class="badge">Metod B</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Toprakta Doğrudan Gömülü (Method D)</h3>
+                <p>Kabloların doğrudan toprak içine gömüldüğü montaj şeklidir. Toprak termik direnci, ısı dağılımını belirler. En yaygın dış saha uygulamasıdır. Gömülme derinliği, toprak tipi (kuru/ıslak), yan yana kablo sayısı kapasiteyi etkiler. Standart derinlik 0.7 m kabul edilir.</p>
+                <span class="badge">Metod D</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Toprakta Boru/Kanal İçinde (Method D1/D2)</h3>
+                <p>Kabloların toprak altında koruyucu borular (PE, PVC, çelik) içinde döşendiği montaj şeklidir. Boru içinde hava boşluğu veya dolgu malzemesi olabilir. Isı dağılımı doğrudan gömülüye göre daha zordur, kapasite düşer. Özellikle yol geçişlerinde, şartnamelerde istenir.</p>
+                <span class="badge">Metod D1/D2</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-3" class="section-title"><i class="fas fa-sliders-h" style="margin-right: 10px;"></i> Bölüm 3: Çevresel Düzeltme Faktörleri (Derating)</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Çevresel Düzeltme Faktörleri Genel</h3>
+                <p>Toplam düzeltme faktörü, tüm etkilerin çarpımıdır: I_efektif = I_tablo × K1 × K2 × K3 × K4 × ... Bu faktörler uygulanmazsa kablo aşırı ısınır. En önemli faktörler: ortam sıcaklığı, gruplandırma, toprak termik direnci, gömülme derinliği, güneş ışınımı, rüzgar.</p>
+                <div class="formula">I_z = I_tablo × K1 × K2 × K3 × K4 × K5</div>
+                <span class="badge">Derating</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Ortam Sıcaklığı Düzeltme Faktörü – Hava (K1)</h3>
+                <p>IEC 60364-5-52 Tablo A.52.14'te hava sıcaklığı düzeltme faktörleri verilir. Referans 30°C'dir. 35°C'de PVC kablo için K1=0.94, XLPE için 0.96. 40°C'de PVC 0.87, XLPE 0.91. 45°C'de PVC 0.79, XLPE 0.87. Sıcaklık arttıkça kapasite düşer.</p>
+                <div class="example">Örnek: 40°C ortamda PVC kablo baz kapasitesi ×0.87</div>
+                <span class="badge">K1</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Ortam Sıcaklığı Düzeltme Faktörü – Toprak (K2)</h3>
+                <p>Tablo A.52.15'te toprak sıcaklığı düzeltme faktörleri verilir. Referans 20°C'dir. 25°C'de PVC için K2=0.94, XLPE için 0.96. 30°C'de PVC 0.88, XLPE 0.93. 35°C'de PVC 0.80, XLPE 0.89. Toprak sıcaklığı arttıkça kapasite düşer.</p>
+                <span class="badge">K2</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Toprak Termik Direnci (Soil Thermal Resistivity) Düzeltme Faktörü (K3)</h3>
+                <p>Toprağın ısı iletim kabiliyetidir. Standart 1.0 K·m/W kabul edilir. Kuru kumlu toprakta 2.5'e çıkabilir, ıslak killi toprakta 0.7'ye düşer. Tablo A.52.16'da düzeltme faktörleri: 1.5 için 0.90, 2.0 için 0.82, 2.5 için 0.76. Kuru toprakta kapasite yarıya inebilir!</p>
+                <span class="badge">K3</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Gömülme Derinliği Etkisi</h3>
+                <p>Toprak altında kablo derinliği arttıkça ısı dağılımı zorlaşır. IEC standardı 0.7 m derinliği referans alır. Daha derin gömülen kablolarda (1.0-1.5 m) ek düzeltme faktörü uygulanmalıdır. Genelde derinlik arttıkça kapasite %5-10 düşer.</p>
+                <span class="badge">Derinlik</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Gruplandırma / Demet Etkisi (Grouping Factor – K4)</h3>
+                <p>Birden fazla kablonun yan yana veya üst üste döşenmesi durumunda ısı birikimi olur. Tablo A.52.17'de gruplandırma faktörleri verilir. 3 kablo yan yana: 0.70, 6 kablo: 0.55, 9 kablo: 0.45. Bu faktör, kablo sayısı, döşeme şekli ve aralığa bağlıdır.</p>
+                <div class="example">Örnek: 5 kablo yan yana K4≈0.60, kapasite %40 düşer!</div>
+                <span class="badge">K4</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Tek Devre / Çok Devre Ayrımı</h3>
+                <p>Gruplandırma faktörü, bir devredeki kablo sayısından bağımsız olarak, aynı anda akım taşıyan kablo sayısına göre uygulanır. Tek devrede üç faz + nötr olsa bile, dört kablo yan yana ise gruplandırma faktörü uygulanır. Çok devreli sistemlerde faktör daha düşüktür.</p>
+                <span class="badge">Devre</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Yatay / Dikey Yerleşimde Gruplandırma Farkı</h3>
+                <p>Kablolar yatay döşendiğinde ısı birikimi daha fazladır, dikey döşendiğinde sıcak hava yükseldiği için ısı dağılımı biraz daha iyidir. IEC tabloları genelde en kötü durumu (yatay) dikkate alır. Dikey döşemede faktör biraz yükselebilir ancak genelde aynı kabul edilir.</p>
+                <span class="badge">Yatay/Dikey</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Aralıklı / Bitişik Yerleşim Farkı</h3>
+                <p>Kablolar arasında bir kablo çapı kadar aralık bırakılırsa gruplandırma faktörü iyileşir. Örneğin bitişik 3 kablo için faktör 0.70 iken, aralıklı 3 kablo için 0.85'e çıkabilir. Minimum aralık kurallarına uyulmalıdır.</p>
+                <span class="badge">Aralık</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Güneş Işınımı (Solar Radiation) Etkisi</h3>
+                <p>Dış mekanda, güneşe maruz kalan kablolar ek ısı yükü altındadır. Güneş ışınımı (1000 W/m²'ye kadar) kablo yüzey sıcaklığını 15-25°C artırabilir. Bu durumda kapasite %10-20 daha düşürülmelidir. Özellikle çatı üstü kablolar, fotovoltaik sistemlerde dikkate alınır.</p>
+                <span class="badge">Güneş</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Rüzgar Etkisi ve Serbest Hava Akışı</h3>
+                <p>Rüzgar, kabloların soğumasına yardımcı olur. Kapalı alanlarda, kanallarda hava akışı sınırlıdır, kapasite düşer. Açık havada, rüzgarlı bölgelerde kapasite tablo değerlerinden biraz yüksek olabilir. Ancak standartlar rüzgar etkisini genelde ihmal eder.</p>
+                <span class="badge">Rüzgar</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Nem ve Su Birikimi Etkisi</h3>
+                <p>Islak toprak, kuru toprağa göre ısıyı daha iyi iletir. Bu nedenle ıslak toprakta akım taşıma kapasitesi %10-20 daha yüksek olabilir. Ancak nem sürekliliği güvence edilemediği için genelde kuru toprak koşulları baz alınır. Su içindeki kablolarda (sualtı) kapasite artar.</p>
+                <span class="badge">Nem</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-4" class="section-title"><i class="fas fa-cable-car" style="margin-right: 10px;"></i> Bölüm 4: Kablo Tipi ve Malzemeye Göre Düzeltme</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Kablo Yalıtım Tipine Göre Düzeltme (PVC vs XLPE)</h3>
+                <p>XLPE (90°C) kablolar, PVC (70°C) kablolara göre aynı kesitte yaklaşık %15-20 daha yüksek akım taşıyabilir. Çünkü daha yüksek sıcaklığa izin verir. Örneğin 3×2.5 mm² kablo havada PVC 27 A, XLPE 32 A taşır. XLPE ayrıca kısa devre sıcaklığına (250°C) daha iyi dayanır.</p>
+                <span class="badge">PVC vs XLPE</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>İletken Malzemesine Göre Fark (Cu vs Al)</h3>
+                <p>Alüminyum iletkenin iletkenliği bakırın %61'i kadardır. Aynı kesitte alüminyum kablo, bakıra göre yaklaşık %20-25 daha düşük akım taşır. Örneğin 3×50 mm² havada bakır 190 A, alüminyum 140 A taşır. Alüminyum seçiminde bir üst kesite geçmek gerekebilir.</p>
+                <span class="badge">Cu vs Al</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Tek Damarlı vs Çok Damarlı Kablo Farkı</h3>
+                <p>Çok damarlı kablolarda (örneğin 3+1 damar) iletkenler birbirine yakın olduğu için ısı birikimi fazladır. Aynı kesitte tek damarlı kablolar daha yüksek akım taşıyabilir. Tablolarda tek damarlı ve çok damarlı ayrımı yapılır. Çok damarlıda ek düzeltme gerekebilir.</p>
+                <span class="badge">Tek/Çok Damar</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Zırhlı vs Zırhsız Kablo Etkisi</h3>
+                <p>Çelik zırhlı kablolar (SWA), zırhın ısıl iletkenliği sayesinde ısı dağılımına yardımcı olabilir. Ancak manyetik etkiler (tek damarlı AC'de) ek kayıp yaratır. Zırhlı kablolar için tablolarda ayrı değerler vardır. Genelde zırhlı kablolar zırhsıza göre %5-10 daha düşük kapasiteye sahiptir.</p>
+                <span class="badge">Zırhlı</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Manyetik Alan ve Endüksiyon Etkisi</h3>
+                <p>Çelik zırhlı tek damarlı kablolarda, zırhtan geçen manyetik akı nedeniyle ek ısınma (histerezis ve girdap akımı kayıpları) oluşur. Bu durumda kapasite %20-30 düşebilir. Bu nedenle tek damarlı AC kablolarda çelik zırh kullanılmaz, alüminyum zırh veya manyetik olmayan malzeme tercih edilir.</p>
+                <span class="badge">Manyetik</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Harmonik Akımlar Etkisi</h3>
+                <p>Harmonikli yüklerde (led aydınlatma, bilgisayar, UPS) nötr iletkeninden faz akımı kadar, hatta 3. harmonik varsa daha fazla akım geçebilir. Toplam harmonik distorsiyonu (THD) %33'ü geçiyorsa nötr kesiti fazla eşit veya bir büyük seçilmelidir. Kapasite hesaplarında harmonik faktörü uygulanır.</p>
+                <span class="badge">Harmonik</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-5" class="section-title"><i class="fas fa-exclamation-triangle" style="margin-right: 10px;"></i> Bölüm 5: Özel Durumlar ve Geçici Yükler</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Geçici Aşırı Yük (Overload) Durumunda Kapasite</h3>
+                <p>Kablolar kısa süreli aşırı yüklere dayanabilir. Örneğin motor kalkışında akım 5-7 kat artsa bile kablo termik zaman sabiti nedeniyle hemen ısınmaz. Ancak sürekli aşırı yük (1 saatten fazla) kapasite hesabına dahil edilmelidir. IEC 60364, aşırı yük korumasını ayrı düzenler.</p>
+                <span class="badge">Aşırı Yük</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Kısa Devre Akım Dayanımı ile İlişki</h3>
+                <p>Akım taşıma kapasitesi sürekli çalışma içindir. Kısa devre dayanımı ise çok kısa süreli (0.1-5 s) yüksek akımlara dayanımı ifade eder. Ayrı hesaplanır: S_min = (I_k × √t) / k. Seçilen kesit, hem akım taşıma kapasitesini hem de kısa devre dayanımını sağlamalıdır.</p>
+                <div class="formula">S_min = (I_k × √t) / k</div>
+                <span class="badge">Kısa Devre</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Gerilim Düşümü Hesabında Akım Taşıma Etkisi</h3>
+                <p>Kablo kesit seçiminde genellikle iki kriterden büyük olanı belirler: akım taşıma kapasitesinin gerektirdiği kesit veya gerilim düşümünün gerektirdiği kesit. Uzun hatlarda gerilim düşümü, kısa hatlarda ampasite belirleyicidir. Her ikisi de kontrol edilmelidir.</p>
+                <span class="badge">Gerilim Düşümü</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Yangın Davranışı ve Kapasite İlişkisi</h3>
+                <p>Yangına dayanıklı (FR) ve düşük dumanlı halojensiz (LSZH) kabloların termal özellikleri standart PVC'den farklı olabilir. LSZH kablolar genelde daha düşük akım taşıma kapasitesine sahiptir (%5-10). Üretici kataloglarına bakılmalıdır.</p>
+                <span class="badge">Yangın</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-6" class="section-title"><i class="fas fa-calculator" style="margin-right: 10px;"></i> Bölüm 6: Pratik Örnekler</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Pratik Örnek 1: Ofis Kanalet İçinde 5 Devre</h3>
+                <p>Bir ofiste 3×2.5 mm² NYM kablo kanalet içinde döşenecek. Ortam sıcaklığı 35°C, aynı kanalet içinde 5 devre var. Baz kapasite (Method B1) 21 A. K1 (35°C PVC) = 0.94, K4 (5 kablo yan yana) = 0.60. Efektif kapasite = 21 × 0.94 × 0.60 = 11.8 A. Bu devre maksimum 11.8 A çekebilir.</p>
+                <div class="example">Sonuç: 5 devre yan yana → kapasite %40 düştü!</div>
+                <span class="badge">Örnek 1</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Pratik Örnek 2: Dış Mekan Güneşe Maruz 3 Faz Kablo</h3>
+                <p>3×4 mm² NYY kablo dış duvarda klipsli (Method C). Ortam sıcaklığı 40°C, güneş ışınımı var. Baz kapasite 32 A. K1 (40°C PVC) = 0.87. Güneş etkisi için ek %10 düşüş: K5 = 0.90. Efektif kapasite = 32 × 0.87 × 0.90 = 25.1 A.</p>
+                <span class="badge">Örnek 2</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Pratik Örnek 3: Toprakta 70 cm Derinlikte 4 Kablo Demeti</h3>
+                <p>3×16 mm² XLPE kablo toprakta doğrudan gömülü (Method D). Toprak sıcaklığı 25°C, toprak termik direnci 2.0 K·m/W, yan yana 4 kablo. Baz kapasite 85 A. K2 (25°C XLPE) = 0.96, K3 (2.0) = 0.82, K4 (4 kablo) = 0.65. Efektif = 85 × 0.96 × 0.82 × 0.65 = 43.5 A. Kapasite yarıya indi!</p>
+                <span class="badge">Örnek 3</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Pratik Örnek 4: GES DC Kablo (Güneşe Maruz)</h3>
+                <p>6 mm² güneş paneli kablosu (H1Z2Z2-K) çatıda güneşe maruz. Ortam sıcaklığı 50°C (siyah çatı). Baz kapasite (gölgede) 44 A. Güneş etkisi + sıcaklık: K1 (90°C kablo) 0.84, güneş için K5=0.85. Efektif = 44 × 0.84 × 0.85 = 31.4 A. DC akım buna göre sınırlanmalı.</p>
+                <span class="badge">Örnek 4</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-7" class="section-title"><i class="fas fa-exclamation-circle" style="margin-right: 10px;"></i> Bölüm 7: Sık Yapılan Hatalar</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>En Yaygın Hata 1: Sadece Baz Tablo Kullanmak</h3>
+                <p>Projelerde en sık yapılan hata, kablo kesitini doğrudan baz tablodan seçip çevresel faktörleri (sıcaklık, gruplandırma, toprak direnci) uygulamamaktır. Bu durumda kablo aşırı ısınır, yalıtım bozulur, yangın riski oluşur. Tüm düzeltme faktörleri mutlaka uygulanmalıdır.</p>
+                <span class="badge">Hata 1</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>En Yaygın Hata 2: Gruplandırma Faktörünü Unutmak</h3>
+                <p>Birkaç kablo yan yana döşendiğinde gruplandırma faktörü uygulanmazsa gerçek kapasite %40-60 düşer. Örneğin 10 kablo yan yana faktör 0.45'tir, yani kablo kapasitesi yarıdan fazla azalır. Bu hata en sık karşılaşılan ve en tehlikeli hatalardan biridir.</p>
+                <span class="badge">Hata 2</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>En Yaygın Hata 3: Toprak Termik Direncini 1.0 Kabul Etmek</h3>
+                <p>Kuru, kumlu bölgelerde toprak termik direnci 2.5'e kadar çıkabilir. Bu durumda kapasite %30-40 düşer. Standart 1.0 kabulü yapılıp proje hazırlanırsa, uygulamada kablo aşırı ısınır. Toprak analizi yapılmalı, bilinmiyorsa 2.0 gibi daha güvenli bir değer alınmalıdır.</p>
+                <span class="badge">Hata 3</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>En Yaygın Hata 4: Harmonik Etkisini İhmal Etmek</h3>
+                <p>LED aydınlatma, bilgisayar, UPS gibi harmonik üreten yüklerde nötr akımı faz akımını geçebilir. Nötr kesiti fazla eşit seçilmezse nötr kablosu aşırı ısınır. Ayrıca harmonikler faz iletkenlerinde de ek ısınma yaratır.</p>
+                <span class="badge">Hata 4</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-8" class="section-title"><i class="fas fa-laptop-code" style="margin-right: 10px;"></i> Bölüm 8: Yazılım ve Excel Kullanımı</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>Yazılım Kullanımı (Simaris, Caneco, Ecodial vb.)</h3>
+                <p>Profesyonel yazılımlar, kurulum metodu ve tüm çevresel faktörleri otomatik uygulayarak kesit seçer. Ayrıca gerilim düşümü, kısa devre, selektivite hesaplarını entegre yapar. Özellikle büyük projelerde hız ve doğruluk sağlar. Simaris (Siemens), Ecodial (Schneider), Caneco (AMEV) en yaygın yazılımlardır.</p>
+                <span class="badge">Yazılım</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Excel ile Basit Akım Taşıma Hesap Tablosu</h3>
+                <p>Excel'de yük akımı, kesit, kurulum metodu, düzeltme faktörleri girilerek efektif kapasite hesaplanır. Kesit seçimi için IEC tabloları Excel'e gömülebilir. Makrolarla otomatik uyarı sistemleri eklenebilir. PDF'te indireceğiniz Excel dosyası buna örnektir.</p>
+                <span class="badge">Excel</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-9" class="section-title"><i class="fas fa-calendar-alt" style="margin-right: 10px;"></i> Bölüm 9: Güncel Gelişmeler ve 2026 Uygulamaları</h2>
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>2026 Güncel Değişiklikler ve Taslaklar</h3>
+                <p>TS HD 60364-5-52 revizyon çalışmaları devam etmektedir. Yeni taslakta, elektrikli araç şarj istasyonları, yenilenebilir enerji sistemleri ve yüksek harmonikli yükler için özel düzenlemeler beklenmektedir. Ortalama ortam sıcaklıklarının artması nedeniyle referans sıcaklıkların 35°C'ye çıkarılması tartışılmaktadır.</p>
+                <span class="badge">2026</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Elektrikli Araç Şarj İstasyonlarında Özel Durum</h3>
+                <p>EV şarj istasyonları, uzun süre yüksek akım çeker. Genelde birden çok şarj ünitesi yan yana bulunur. Gruplandırma faktörü ve sıcaklık etkisi çok önemlidir. Ayrıca harmonik içerik yüksektir. Kesit seçiminde normalden bir büyük kesit tercih edilmelidir.</p>
+                <span class="badge">EV</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Güneş Enerji Sistemlerinde DC Kablo Kapasitesi</h3>
+                <p>GES'lerde DC kablolar yüksek sıcaklık ve güneşe maruz kalır. Ayrıca uzun hatlar ve gruplama etkisi vardır. DC kablolar için genelde %1.5 gerilim düşümü hedefi kesiti belirler. Sıcaklık etkisi için XLPE kablo tercih edilir, güneşe dayanıklı dış kılıf (H1Z2Z2-K) kullanılır.</p>
+                <span class="badge">GES</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Isı Pompası ve Klima Dış Ünite Kabloları</h3>
+                <p>Dış üniteler güneşe maruz kalır, ortam sıcaklığı yazın 45-50°C'yi bulur. Kablolar genelde dış duvarda klipsli veya kanal içindedir. Sıcaklık + güneş etkisiyle kapasite %30-40 düşer. Kesit seçiminde bu mutlaka dikkate alınmalıdır.</p>
+                <span class="badge">Isı Pompası</span>
+            </div>
+        </div>
+        
+        
+        <h2 id="bolum-10" class="section-title"><i class="fas fa-sitemap" style="margin-right: 10px;"></i> Bölüm 10: Özet Tablo ve Karar Ağacı</h2>
+        
+        
+        <div class="comparison-table">
+            <h3 style="margin-bottom: 20px; color: #0a2a44;">📊 Tipik Düzeltme Faktörleri Özet Tablosu</h3>
+            <div class="table-wrap"><table>
+                <thead>
+                    <tr>
+                        <th>Faktör</th>
+                        <th>Durum</th>
+                        <th>PVC Kablo</th>
+                        <th>XLPE Kablo</th>
+                        <th>Notlar</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><strong>K1 (Hava Sıcaklığı)</strong></td><td>35°C</td><td>0.94</td><td>0.96</td><td>30°C referans</td></tr>
+                    <tr><td></td><td>40°C</td><td>0.87</td><td>0.91</td><td></td></tr>
+                    <tr><td></td><td>45°C</td><td>0.79</td><td>0.87</td><td></td></tr>
+                    <tr><td><strong>K2 (Toprak Sıcaklığı)</strong></td><td>25°C</td><td>0.94</td><td>0.96</td><td>20°C referans</td></tr>
+                    <tr><td></td><td>30°C</td><td>0.88</td><td>0.93</td><td></td></tr>
+                    <tr><td><strong>K3 (Toprak Termik)</strong></td><td>1.5 K·m/W</td><td>0.90</td><td>0.90</td><td>1.0 referans</td></tr>
+                    <tr><td></td><td>2.0 K·m/W</td><td>0.82</td><td>0.82</td><td></td></tr>
+                    <tr><td></td><td>2.5 K·m/W</td><td>0.76</td><td>0.76</td><td></td></tr>
+                    <tr><td><strong>K4 (Gruplandırma)</strong></td><td>3 kablo yan yana</td><td>0.70</td><td>0.70</td><td>Aralıksız</td></tr>
+                    <tr><td></td><td>6 kablo yan yana</td><td>0.55</td><td>0.55</td><td></td></tr>
+                    <tr><td></td><td>9 kablo yan yana</td><td>0.45</td><td>0.45</td><td></td></tr>
+                    <tr><td><strong>K5 (Güneş Işınımı)</strong></td><td>Açık alan</td><td>0.85-0.90</td><td>0.90-0.95</td><td>Ek faktör</td></tr>
+                </tbody>
+            </table></div>
+            <p style="margin-top: 15px; font-size: 0.9rem; color: #64748b;">* Kesin değerler için IEC 60364-5-52 tabloları kullanılmalıdır.</p>
+        </div>
+        
+        
+        <div class="summary-box">
+            <h3 style="margin-bottom: 20px; color: #0a2a44;">🌳 Akım Taşıma Kapasitesine Göre Kesit Seçimi Karar Ağacı</h3>
+            
+            <div class="flow-chart">
+                <div class="flow-step">
+                    <div class="step-number">1</div>
+                    <div class="step-text">Yük akımını hesapla (I_b)</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">2</div>
+                    <div class="step-text">Kurulum metodunu belirle (A1-G / Tablo A.52.1)</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">3</div>
+                    <div class="step-text">Baz akım taşıma kapasitesini bul (I_tablo, kesit seç)</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">4</div>
+                    <div class="step-text">Tüm düzeltme faktörlerini belirle: K1 (sıcaklık), K2 (toprak sıcaklığı), K3 (toprak termik), K4 (gruplandırma), K5 (güneş), K6 (diğer)</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">5</div>
+                    <div class="step-text">Efektif kapasiteyi hesapla: I_z = I_tablo × (K1 × K2 × K3 × K4 × K5 × K6)</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">6</div>
+                    <div class="step-text">Kontrol: I_b ≤ I_z ? (yük akımı efektif kapasiteden küçük mü?)</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">7</div>
+                    <div class="step-text">Değilse bir üst kesite geç, adım 3'ten tekrarla</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">8</div>
+                    <div class="step-text">Gerilim düşümü kontrolü yap (ayrı hesap)</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">9</div>
+                    <div class="step-text">Kısa devre dayanımı kontrolü yap</div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-number">10</div>
+                    <div class="step-text">Kesit seçimini onayla ve raporla</div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <div class="qa-grid">
+            
+            <div class="qa-card">
+                <h3>EMO Denetiminde Akım Taşıma Kontrolü</h3>
+                <p>EMO proje denetimlerinde, akım taşıma kapasitesi hesapları ve düzeltme faktörlerinin uygulanıp uygulanmadığı kontrol edilir. Proje raporunda tüm faktörlerin belgelenmesi, ilgili standartlara atıf yapılması istenir. Eksiklik durumunda proje onaylanmaz.</p>
+                <span class="badge">EMO</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>UEDAŞ / Diğer Dağıtım Şirketi Özel Şartnameleri</h3>
+                <p>UEDAŞ, AYEDAŞ, BEDAŞ gibi dağıtım şirketleri, kendi bölgelerindeki özel koşullara göre ek kısıtlamalar getirebilir. Örneğin UEDAŞ, toprak termik direnci için 2.0 K·m/W kullanılmasını isteyebilir. Proje onay sürecinde ilgili dağıtım şirketinin güncel şartnamesi dikkate alınmalıdır.</p>
+                <span class="badge">Dağıtım</span>
+            </div>
+            
+            
+            <div class="qa-card">
+                <h3>Gelecek Trendler: Daha Yüksek Ortam Sıcaklıkları</h3>
+                <p>İklim değişikliği nedeniyle yaz aylarında ortam sıcaklıkları artmaktadır. Birçok ülkede referans sıcaklığın 35°C'ye çıkarılması tartışılmaktadır. Projelerde, özellikle dış mekan uygulamalarında, gelecekteki sıcaklık artışları da dikkate alınarak kesit seçimi yapılmalıdır.</p>
+                <span class="badge">Gelecek</span>
+            </div>
+        </div>
+        
+       
+
+        
+        
+        <section style="margin: 50px 0; text-align: center;">
+            <p style="font-style: italic; font-size: 1.2rem; color: #0a2a44;">"Akım taşıma kapasitesi, sadece bir tablo değil, çevresel faktörlerle şekillenen bir teknik proje hesabıdır."</p>
+            <p style="margin-top: 30px;"><strong>Mir Elektrik Proje</strong> - 2007'den beri Bursa, Balıkesir, Çanakkale ve Yalova'da yetkili elektrik proje hizmeti.</p>
+            <div style="margin-top: 20px;">
+                <a href="https://wa.me/905462522515" style="color: #0a2a44; margin: 0 10px; font-size: 1.5rem;"></a>
+                <a href="mailto:ebru@mirelektrikproje.com.tr" style="color: #0a2a44; margin: 0 10px; font-size: 1.5rem;"></a>
+                <a href="https://www.linkedin.com/in/mirelektrikbursa" style="color: #0a2a44; margin: 0 10px; font-size: 1.5rem;"></a>
+                <a href="https://www.instagram.com/mirelektrik" style="color: #0a2a44; margin: 0 10px; font-size: 1.5rem;"></a>
+            </div>
+        </section>
+    </div>
+
+
+          </article>
+
+          <section style="margin: 3rem 0;">
+            <h2>İlgili Endüstriyel Proje Hizmetlerimiz</h2>
+            <div class="grid-2col">
+              
+            <div class="card-item">
+              <h3 class="card-title" style="font-size: 1.1rem;">As-Built Projelendirme</h3>
+              <p class="card-desc">Çalışan fabrikada fiili tesisatın yerinde taranarak projelendirilmesi.</p>
+              <a href="/hizmetler/as-built-projelendirme.html" class="card-link">Hizmet Detaylarını İnceleyin &rarr;</a>
+            </div>
+            
+            <div class="card-item">
+              <h3 class="card-title" style="font-size: 1.1rem;">Revizyon Projeleri</h3>
+              <p class="card-desc">Yeni makine ekleme, pano değişimi ve %20 kapasite artışı sonrası güncel tek hat şemaları.</p>
+              <a href="/hizmetler/revizyon-projeleri.html" class="card-link">Hizmet Detaylarını İnceleyin &rarr;</a>
+            </div>
+            
+            </div>
+          </section>
+
+          
+    <section class="sources-box" aria-label="Resmî Kaynaklar ve Yasal Dayanaklar">
+      <div class="sources-title">Resmî Kaynaklar ve Yasal Dayanaklar</div>
+      <ul class="sources-list">
+        <li><strong>Elektrik Tesisleri Proje Yönetmeliği</strong> (Enerji ve Tabii Kaynaklar Bakanlığı &ndash; 16.12.2009 / 27434) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12989&MevzuatTur=7&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>Elektrik Kuvvetli Akım Tesisleri Yönetmeliği</strong> (Resmî Gazete &ndash; 30.11.2000 / 24246) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4947&MevzuatTur=7&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>Binaların Yangından Korunması Hakkında Yönetmelik</strong> (Resmî Gazete / Çevre, Şehircilik ve İklim Değişikliği Bakanlığı &ndash; 19.12.2007 / 26735 (ve güncel değişiklikleri)) &mdash; <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=200712937&MevzuatTur=3&MevzuatTertip=5" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li><li><strong>TS HD 60364 Alçak Gerilim Elektrik Tesisleri Standartları</strong> (Türk Standardları Enstitüsü (TSE) &ndash; TSE Teknik Standardı) &mdash; <a href="https://www.tse.org.tr" target="_blank" rel="noopener noreferrer">Resmî Kaynak</a></li>
+      </ul>
+    </section>
+    
+
+          <section style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff; padding: 2.5rem 1.75rem; border-radius: var(--radius-lg); text-align: center; margin: 3rem 0;">
+            <h2 style="color: #ffffff; margin-top: 0;">Fabrikanız İçin Yerinde Teknik Keşif Talep Edin</h2>
+            <p style="color: #cbd5e1; max-width: 650px; margin: 0 auto 1.5rem;">
+              Tesisinizin revizyon, güç artırımı, as-built veya yangın algılama projeleri için doğrudan UEDAŞ yetkili proje ofisimizle görüşün.
+            </p>
+            <a href="/iletisim.html#teklif" class="btn-cta">Ücretsiz Keşif ve Teklif İsteyin &rarr;</a>
+          </section>
+        </div>
+        
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- 1. Kolon: Kurumsal Kimlik -->
+      <div class="footer-col">
+        <h4>Mir Elektrik Proje Ofisi</h4>
+        <p>Mevcut ve çalışan sanayi tesisleri, fabrikalar ve organize sanayi bölgeleri için UEDAŞ yetkili elektrik tesisat, güç artırımı, yangın algılama ve as-built revizyon proje ofisi.</p>
+        <p><em>Paket proje kapsamında elektrik, mekanik ve yangın söndürme projeleri uzman iş ortaklarımızla tek elden koordine edilir.</em></p>
+      </div>
+
+      <!-- 2. Kolon: Ana Hizmetler -->
+      <div class="footer-col">
+        <h4>Temel Proje Hizmetleri</h4>
+        <ul>
+          <li><a href="/hizmetler/topraklama-ve-paratoner-projesi.html">Topraklama ve Paratoner Projesi</a></li>
+          <li><a href="/hizmetler/guc-artirimi-trafo-og.html">Güç Artırımı, Trafo ve OG</a></li>
+          <li><a href="/hizmetler/fabrika-elektrik-tesisat-projeleri.html">Fabrika Elektrik Tesisat Projeleri</a></li>
+          <li><a href="/hizmetler/yangin-algilama-ve-ihbar.html">Yangın Algılama ve İhbar Projesi</a></li>
+          <li><a href="/hizmetler/itfaiye-onay-proje-dosyasi.html">İtfaiye Onay Proje Dosyası</a></li>
+          <li><a href="/hizmetler/as-built-projelendirme.html">As-Built Projelendirme</a></li>
+          <li><a href="/hizmetler/revizyon-projeleri.html">Revizyon Projeleri</a></li>
+          <li><a href="/hizmetler/makine-yerlesimi-elektrik-besleme.html">Makine Besleme Altyapısı</a></li>
+        </ul>
+      </div>
+
+      <!-- 3. Kolon: Sanayi & Bölge -->
+      <div class="footer-col">
+        <h4>OSB &amp; Mevzuat</h4>
+        <ul>
+          <li><a href="/osb/index.html">Hizmet Verilen Tüm OSB'ler</a></li>
+          <li><a href="/sektorler/index.html">Endüstriyel Sektörler</a></li>
+          <li><a href="/yonetmelik/index.html">Yönetmelik Kütüphanesi</a></li>
+          <li><a href="/blog/gerilim-dusumu-hesaplama-araci.html">Gerilim Düşümü Hesaplayıcı</a></li>
+          <li><a href="/pid-bedeli-hesaplama.html">PİD Bedeli Hesaplama Aracı</a></li>
+          <li><a href="/referanslar.html">Referans Projeler</a></li>
+        </ul>
+      </div>
+
+      <!-- 4. Kolon: İletişim & Kurumsal -->
+      <div class="footer-col">
+        <h4>İletişim &amp; Yasal</h4>
+        <ul>
+          <li><strong>Konum:</strong> Bursa &bull; Osmangazi</li>
+          <li><strong>Yetki:</strong> UEDAŞ Yetkili Elektrik Firması</li>
+          <li><a href="/hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="/iletisim.html">İletişim Bilgileri</a></li>
+          <li><a href="/kvkk.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="/gizlilik.html">Gizlilik Politikası</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; Mir Elektrik Proje Ofisi. Tüm hakları saklıdır. Yalnızca endüstriyel tesisler ve organize sanayi bölgeleri projelendirme hizmetleri sunulmaktadır.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Sabit Mobil İletişim Çubuğu -->
+<div class="mobile-action-bar" aria-label="Hızlı İletişim">
+  <div class="mobile-action-buttons">
+    <a href="tel:05462522515" class="btn-mobile btn-mobile-call" aria-label="Telefonla Arayın">&#128222; Ara</a>
+    <a href="https://wa.me/905462522515" class="btn-mobile btn-mobile-wa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp'tan Yazın">&#128172; WhatsApp</a>
+    <a href="/iletisim.html#teklif" class="btn-mobile btn-mobile-quote" aria-label="Teklif Formunu Açın">&#9997; Teklif Al</a>
+  </div>
+</div>
+
+<script src="/js/main.js" defer></script>
+
+</body>
+</html>
